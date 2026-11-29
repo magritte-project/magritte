@@ -3,6 +3,7 @@ import type { ReactNode } from "react"
 
 const TREATMENTS = {
     large: { titleClassName: "font-medium", subtitleClassName: "text-sm truncate" },
+    medium: { titleClassName: "font-medium text-sm", subtitleClassName: "text-xs truncate" },
 } as const
 
 export type PlayableItemDetailsTreatment = keyof typeof TREATMENTS

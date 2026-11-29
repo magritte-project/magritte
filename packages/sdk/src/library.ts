@@ -98,6 +98,13 @@ const LIBRARY_SONG_SORT_KEYS = {
 export const LibrarySongSortKeySchema = z4.enum(LIBRARY_SONG_SORT_KEYS)
 export type LibrarySongSortKey = z4.infer<typeof LibrarySongSortKeySchema>
 
+export const DEFAULT_LIBRARY_SONG_SORT_KEY: readonly LibrarySongSortKey[] = [
+    "+artist_name",
+    "+album_title",
+    "+disc_number",
+    "+track_number",
+]
+
 export const LibrarySongsQuerySchema = LibraryPageQuerySchema.extend({
     /** Only read songs on this album */
     albumId: z4.number().optional(),
