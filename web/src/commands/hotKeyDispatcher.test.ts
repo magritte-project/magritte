@@ -21,6 +21,7 @@ describe("HotKeyDispatcher", () => {
         it.each([
             ["MacIntel", "meta"],
             ["iPhone", "meta"],
+            ["iPad", "meta"],
             ["Win32", "ctrl"],
             ["Linux x86_64", "ctrl"],
         ])("should be determined from platform %s", (platform, expected) => {

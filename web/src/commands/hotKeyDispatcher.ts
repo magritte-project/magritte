@@ -15,7 +15,9 @@ export class HotKeyDispatcher {
     constructor() {
         this._handlers = []
         this.modifierKey =
-            navigator.platform.startsWith("Mac") || navigator.platform === "iPhone"
+            navigator.platform.startsWith("Mac") ||
+            navigator.platform === "iPhone" ||
+            navigator.platform === "iPad"
                 ? ("meta" as const)
                 : ("ctrl" as const)
     }
