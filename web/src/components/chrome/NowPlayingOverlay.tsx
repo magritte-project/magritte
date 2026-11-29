@@ -5,6 +5,7 @@ import PlayerScrubber from "@/components/player/PlayerScrubber"
 import PlayerTransportControls from "@/components/player/PlayerTransportControls"
 import PlayerVolume from "@/components/player/PlayerVolume"
 import ArtworkImage from "@/components/reusable/ArtworkImage"
+import PlayableItemDetails from "@/components/reusable/PlayableItemDetails"
 import ThemedHeader from "@/components/theme/ThemedHeader"
 import ThemedSubtleButton from "@/components/theme/ThemedSubtleButton"
 import usePlayingItem from "@/hooks/playingItemHook"
@@ -55,16 +56,12 @@ function NowPlayingContent() {
                 artworks={playingItem?.artworks}
                 itemTitle={playingItem?.title}
             />
-            <div className="font-medium" title={playingItem?.title ?? "Nothing Playing"}>
-                {playingItem ? (playingItem.title ?? "--") : "Nothing Playing"}
-            </div>
-            <div
-                className="text-sm truncate"
-                title={`${playingItem?.collection ?? "--"} by ${playingItem?.creator ?? "--"}`}
-            >
-                {playingItem?.collection ?? "--"} <span className="text-on-secondary">by</span>{" "}
-                {playingItem?.creator ?? "--"}
-            </div>
+            <PlayableItemDetails
+                treatment="large"
+                title={playingItem ? playingItem.title : "Nothing Playing"}
+                collection={playingItem?.collection}
+                creator={playingItem?.creator}
+            />
             <div className="w-full px-lg">
                 <PlayerScrubber />
             </div>

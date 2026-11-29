@@ -8,6 +8,7 @@ import PlayerScrubber from "@/components/player/PlayerScrubber"
 import PlayerTransportControls from "@/components/player/PlayerTransportControls"
 import PlayerVolume from "@/components/player/PlayerVolume"
 import ArtworkImage from "@/components/reusable/ArtworkImage"
+import PlayableItemDetails from "@/components/reusable/PlayableItemDetails"
 import useHotKey from "@/hooks/hotKeyHook"
 import usePlayer from "@/hooks/playerHook"
 import usePlayingItem from "@/hooks/playingItemHook"
@@ -106,26 +107,14 @@ export default function PageFooter() {
                                     className="min-w-0 flex-1 flex flex-col gap-xs text-shadow-lg text-shadow-high-contrast"
                                 >
                                     <AnimatePresence initial={false}>
-                                        <motion.div
-                                            key="nowPlayingTitle"
-                                            layout
-                                            className="font-medium"
-                                            title={playingItem?.title ?? "Nothing Playing"}
-                                        >
-                                            {playingItem
-                                                ? (playingItem.title ?? "--")
-                                                : "Nothing Playing"}
-                                        </motion.div>
-                                        <motion.div
-                                            key="nowPlayingDetails"
-                                            layout
-                                            className="text-sm truncate"
-                                            title={`${playingItem?.collection ?? "--"} by ${playingItem?.creator ?? "--"}`}
-                                        >
-                                            {playingItem?.collection ?? "--"}{" "}
-                                            <span className="text-on-secondary">by</span>{" "}
-                                            {playingItem?.creator ?? "--"}
-                                        </motion.div>
+                                        <PlayableItemDetails
+                                            treatment="large"
+                                            title={
+                                                playingItem ? playingItem.title : "Nothing Playing"
+                                            }
+                                            collection={playingItem?.collection}
+                                            creator={playingItem?.creator}
+                                        />
                                         {(isMouseOver || isPrimarilyTouch) && (
                                             <motion.div
                                                 key="nowPlayingScrubber"
