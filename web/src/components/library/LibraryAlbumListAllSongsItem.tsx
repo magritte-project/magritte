@@ -14,7 +14,7 @@ export default function LibraryAlbumListAllSongsItem({
             to="/libraries/$libraryId/songs"
             params={{ libraryId }}
             search={{ artist_id: artistId }}
-            className="px-md py-1 hover:bg-key-subtle"
+            className="px-md py-1 hover:bg-key-subtle rounded-li"
         >
             All Songs
         </Link>

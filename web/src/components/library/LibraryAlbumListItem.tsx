@@ -1,6 +1,5 @@
 import type { AlbumRead } from "@magritte/api"
 import { Link } from "@tanstack/react-router"
-import classNames from "classnames"
 
 import ArtworkImage from "@/components/reusable/ArtworkImage"
 import ThemedCheckbox from "@/components/theme/ThemedCheckbox"
@@ -20,13 +19,12 @@ export default function LibraryAlbumListItem({
     libraryId,
     artistId,
     album,
-    className,
     selected,
     onToggleSelected,
     ...rest
 }: LibraryAlbumListItemProps) {
     return (
-        <li className={classNames("w-36 h-47 hover:bg-key-subtle rounded-li", className)} {...rest}>
+        <li {...rest}>
             <Link
                 to="/libraries/$libraryId/songs"
                 params={{ libraryId }}
@@ -35,9 +33,10 @@ export default function LibraryAlbumListItem({
                     album_id: album.id,
                 }}
                 title={album.title}
+                className="flex flex-col gap-sm"
             >
                 <ArtworkImage
-                    className="h-36 w-36 shadow-md"
+                    className="aspect-square w-full shadow-md"
                     artworks={album.artworks}
                     itemTitle={album.title}
                     accessory={
@@ -51,7 +50,7 @@ export default function LibraryAlbumListItem({
                         />
                     }
                 />
-                <span className="line-clamp-2 text-sm" title={album.title}>
+                <span className="text-sm truncate" title={album.title}>
                     {album.title}
                 </span>
             </Link>
