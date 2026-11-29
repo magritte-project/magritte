@@ -21,7 +21,7 @@ export default function ThemedHeader({
                 className,
             )}
         >
-            <div className="absolute inset-x-0 top-0 -bottom-full backdrop-blur-lg mask-[linear-gradient(to_bottom,black,transparent)] pointer-events-none -z-10" />
+            <div className="absolute inset-x-0 top-0 -bottom-2/3 backdrop-blur-lg mask-[linear-gradient(to_bottom,black,transparent)] pointer-events-none -z-10" />
             {supplementaryStart}
             <div className="flex-1 flex items-center gap-lg">{children}</div>
             {supplementaryEnd}

@@ -65,7 +65,7 @@ export default function UserNotificationsButton() {
                 </ThemedSubtleButton>
                 <PopoverPanel
                     anchor="bottom end"
-                    className="w-2xs bg-primary rounded-panel shadow-sm flex flex-col items-center"
+                    className="w-2xs bg-secondary rounded-panel shadow-sm flex flex-col items-center"
                 >
                     {notifications.length === 0 ? (
                         <div className="p-lg flex flex-col items-center text-on-secondary text-sm font-medium">

@@ -25,7 +25,7 @@ export default function ThemedTabItemLabel({
     return (
         <div
             className={classNames(
-                "flex items-center gap-sm px-lg py-sm",
+                "flex items-center gap-sm px-lg py-md",
                 "group-first:rounded-l-button group-last:rounded-r-button",
                 "not-group-last:border-r border-separator",
                 "bg-secondary active:bg-secondary-active",
@@ -37,13 +37,7 @@ export default function ThemedTabItemLabel({
             title={typeof label === "string" ? label : undefined}
             {...rest}
         >
-            <Icon
-                className={classNames({
-                    "text-[24px] md:text-[28px]": !alwaysInline,
-                    "text-[28px]": alwaysInline,
-                })}
-                weight="light"
-            />
+            <Icon size="1.2rem" weight="light" />
             <span
                 className={classNames("text-nowrap", {
                     "text-xs md:text-sm": !alwaysInline,

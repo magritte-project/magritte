@@ -49,39 +49,35 @@ export default function LibrariesButton() {
         <ThemedPopUpMenu
             anchor="bottom start"
             button={
-                <ThemedSubtleButton
-                    buttonComponent={MenuButton}
-                    className="flex items-center gap-sm"
-                    title="Libraries"
-                >
-                    <BooksIcon size="2em" weight="light" />
+                <ThemedSubtleButton buttonComponent={MenuButton} title="Libraries">
+                    <BooksIcon size="1.2rem" weight="light" />
                     <span className="text-nowrap">{selectedLibrary?.name ?? "All"}</span>
                     <CaretDownIcon />
                 </ThemedSubtleButton>
             }
             items={[
                 {
+                    key: "libraries.manage",
+                    label: "Manage This Library",
+                    disabled: libraryId === undefined,
+                    onClick: navigateToManage,
+                },
+                { isSeparator: true },
+                ...items,
+                {
                     key: "libraries.all",
                     label: (
                         <LibraryLabel
-                            name="All"
+                            name="Show All"
                             selected={libraryId === undefined && !!matchRoute({ to: "/libraries" })}
                         />
                     ),
                     onClick: navigateToAll,
                 },
                 { isSeparator: true },
-                ...items,
-                { isSeparator: true },
-                {
-                    key: "libraries.manage",
-                    label: <>Manage {selectedLibrary?.name}</>,
-                    disabled: libraryId === undefined,
-                    onClick: navigateToManage,
-                },
                 {
                     key: "libraries.add",
-                    label: "New Library",
+                    label: "Add Library",
                     onClick: navigateToAdd,
                 },
             ]}

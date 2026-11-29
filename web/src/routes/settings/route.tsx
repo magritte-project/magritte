@@ -3,20 +3,39 @@ import {
     GearIcon,
     PaletteIcon,
     PuzzlePieceIcon,
+    SignOutIcon,
     UsersThreeIcon,
 } from "@phosphor-icons/react"
 import { WarningCircleIcon } from "@phosphor-icons/react/dist/ssr"
 import { createFileRoute, Outlet } from "@tanstack/react-router"
+import { useCallback } from "react"
 
 import PrimaryDetail from "@/components/chrome/PrimaryDetail"
+import AsyncButton from "@/components/reusable/AsyncButton"
 import ThemedContentUnavailable from "@/components/theme/ThemedContentUnavailable"
+import ThemedSidebarItemLabel from "@/components/theme/ThemedSidebarItemLabel"
 import ThemedSidebarItemLink from "@/components/theme/ThemedSidebarItemLabelThemedSidebarItemLink"
 import ThemedSidebarSectionHeader from "@/components/theme/ThemedSidebarSectionHeader"
+import useNotificationCenter from "@/hooks/notificationCenterHook"
 import useUserSession from "@/hooks/userSessionHook"
 
 export const Route = createFileRoute("/settings")({
     component: function Settings() {
         const userSession = useUserSession()
+        const notificationCenter = useNotificationCenter()
+        const handleSignOut = useCallback(async () => {
+            const confirmed = await notificationCenter.confirm({
+                title: "Are you sure you want to sign out?",
+                message: "You can sign back in at a later time.",
+                confirmButtonLabel: "Sign Out",
+                destructive: true,
+            })
+            if (!confirmed) {
+                return
+            }
+            await userSession.signOut()
+        }, [notificationCenter, userSession])
+
         return (
             <>
                 <PrimaryDetail
@@ -65,6 +84,18 @@ export const Route = createFileRoute("/settings")({
                                     />
                                 </>
                             )}
+                            <ThemedSidebarSectionHeader>Session</ThemedSidebarSectionHeader>
+                            <AsyncButton
+                                type="button"
+                                className="cursor-pointer"
+                                onClick={handleSignOut}
+                            >
+                                <ThemedSidebarItemLabel
+                                    isActive={false}
+                                    icon={SignOutIcon}
+                                    label="Sign Out"
+                                />
+                            </AsyncButton>
                         </>
                     }
                 >
