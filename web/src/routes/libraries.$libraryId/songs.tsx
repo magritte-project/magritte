@@ -1,7 +1,6 @@
 import { TAG_MAX_LENGTH } from "@magritte/api"
 import {
     DEFAULT_LIBRARY_SONG_SORT_KEY,
-    LibrarySongSortKeySchema,
     type LibrarySongInput,
     type LibrarySongSortKey,
 } from "@magritte/sdk"
@@ -31,6 +30,7 @@ import usePresentation from "@/hooks/presentationHook"
 import useQueryChangeEffect from "@/hooks/queryChangeEffectHook"
 import useQueueContext from "@/hooks/queueContextHook"
 import useSelection from "@/hooks/selectionHook"
+import useStorageValue from "@/hooks/storageValueHook"
 import { createSongPlayableItemId, songToPlayableItem } from "@/playback/items"
 import LibraryQueue from "@/playback/queue/library"
 
@@ -39,11 +39,13 @@ export const Route = createFileRoute("/libraries/$libraryId/songs")({
         query: z.string().optional(),
         album_id: z.number().optional(),
         artist_id: z.number().optional(),
-        sort_by: z.array(LibrarySongSortKeySchema).optional(),
     }),
     component: function LibrarySongsComponent() {
         const { libraryId } = Route.useParams()
-        const { query, album_id: albumId, artist_id: artistId, sort_by: sortBy } = Route.useSearch()
+        const { query, album_id: albumId, artist_id: artistId } = Route.useSearch()
+        const [sortBy, setSortBy] = useStorageValue("librarySongsSortOrder", () => [
+            ...DEFAULT_LIBRARY_SONG_SORT_KEY,
+        ])
         const navigate = Route.useNavigate()
         const api = useAPI()
         const { data: firstPage } = useSuspenseQuery(
@@ -91,18 +93,16 @@ export const Route = createFileRoute("/libraries/$libraryId/songs")({
                         displayName: "library: songs: edit sort order",
                     }),
                     execute: async () => {
-                        const oldOrder = sortBy ?? DEFAULT_LIBRARY_SONG_SORT_KEY
-                        const newOrder = await presentEditSortOrder(oldOrder)
-                        if (newOrder.every((newKey, index) => newKey === oldOrder[index])) {
+                        const oldSortOrder = sortBy ?? DEFAULT_LIBRARY_SONG_SORT_KEY
+                        const newSortOrder = await presentEditSortOrder(oldSortOrder)
+                        if (newSortOrder.every((newKey, index) => newKey === oldSortOrder[index])) {
                             return
                         }
-                        navigate({
-                            search: (oldValue) => ({ ...oldValue, sort_by: newOrder }),
-                        })
+                        setSortBy(newSortOrder)
                     },
                 } satisfies Command,
             ],
-            [presentEditSortOrder, sortBy, navigate],
+            [presentEditSortOrder, sortBy, setSortBy],
         )
 
         const facetForm = useAppForm({
@@ -171,6 +171,7 @@ export const Route = createFileRoute("/libraries/$libraryId/songs")({
                             {pageOffsets.map((offset, index) => (
                                 <SongPageFragment
                                     key={`songs.pages[${index}]`}
+                                    sortBy={sortBy}
                                     isSelected={isSelected}
                                     toggle={toggle}
                                     offset={offset}
@@ -192,6 +193,7 @@ export const Route = createFileRoute("/libraries/$libraryId/songs")({
 })
 
 interface SongPageFragmentProps {
+    readonly sortBy: LibrarySongSortKey[]
     readonly query?: string
     readonly isSelected: (id: number) => boolean
     readonly toggle: (id: number) => void
@@ -199,9 +201,9 @@ interface SongPageFragmentProps {
     readonly limit: number
 }
 
-function SongPageFragment({ isSelected, toggle, offset, limit }: SongPageFragmentProps) {
+function SongPageFragment({ sortBy, isSelected, toggle, offset, limit }: SongPageFragmentProps) {
     const { libraryId } = Route.useParams()
-    const { query, album_id: albumId, artist_id: artistId, sort_by: sortBy } = Route.useSearch()
+    const { query, album_id: albumId, artist_id: artistId } = Route.useSearch()
 
     const moreRef = useRef<HTMLTableRowElement | null>(null)
     const isMoreInView = useInView(moreRef)
