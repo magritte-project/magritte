@@ -1,6 +1,6 @@
 {
     "name": "@magritte/sdk",
-    "version": "0.2.3",
+    "version": "0.2.4",
     "description": "SDK for developing Magritte extensions",
     "keywords": [
         "extensions",

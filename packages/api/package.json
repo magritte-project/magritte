@@ -1,6 +1,6 @@
 {
     "name": "@magritte/api",
-    "version": "0.2.3",
+    "version": "0.2.4",
     "description": "API client and schemas for interacting with Magritte instances",
     "keywords": [
         "api",
