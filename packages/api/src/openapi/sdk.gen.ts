@@ -11,204 +11,204 @@ import {
 } from "./client"
 import { client } from "./client.gen"
 import type {
-    CreateArtworkArtworksCreatePostData,
-    CreateArtworkArtworksCreatePostErrors,
-    CreateArtworkArtworksCreatePostResponses,
-    CreateLibraryLibrariesCreatePostData,
-    CreateLibraryLibrariesCreatePostErrors,
-    CreateLibraryLibrariesCreatePostResponses,
-    CreateLibraryPermissionLibrariesLibraryIdPermissionCreatePostData,
-    CreateLibraryPermissionLibrariesLibraryIdPermissionCreatePostErrors,
-    CreateLibraryPermissionLibrariesLibraryIdPermissionCreatePostResponses,
-    CreateSourceSourcesCreatePostData,
-    CreateSourceSourcesCreatePostErrors,
-    CreateSourceSourcesCreatePostResponses,
-    DeleteArtworkArtworksArtworkIdDeleteData,
-    DeleteArtworkArtworksArtworkIdDeleteErrors,
-    DeleteArtworkArtworksArtworkIdDeleteResponses,
-    DeleteExtensionExtensionsAvailableExtensionIdDeleteData,
-    DeleteExtensionExtensionsAvailableExtensionIdDeleteErrors,
-    DeleteExtensionExtensionsAvailableExtensionIdDeleteResponses,
-    DeleteLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdDeleteData,
-    DeleteLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdDeleteErrors,
-    DeleteLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdDeleteResponses,
-    DeleteLibraryArtistLibrariesLibraryIdArtistsArtistIdDeleteData,
-    DeleteLibraryArtistLibrariesLibraryIdArtistsArtistIdDeleteErrors,
-    DeleteLibraryArtistLibrariesLibraryIdArtistsArtistIdDeleteResponses,
-    DeleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDeleteData,
-    DeleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDeleteErrors,
-    DeleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDeleteResponses,
-    DeleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDeleteData,
-    DeleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDeleteErrors,
-    DeleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDeleteResponses,
-    DeleteLibrarySongLibrariesLibraryIdSongsSongIdDeleteData,
-    DeleteLibrarySongLibrariesLibraryIdSongsSongIdDeleteErrors,
-    DeleteLibrarySongLibrariesLibraryIdSongsSongIdDeleteResponses,
-    DeleteNotificationUsersNotificationsNotificationIdDeleteData,
-    DeleteNotificationUsersNotificationsNotificationIdDeleteErrors,
-    DeleteNotificationUsersNotificationsNotificationIdDeleteResponses,
-    DeleteSourceSourcesSourceIdDeleteData,
-    DeleteSourceSourcesSourceIdDeleteErrors,
-    DeleteSourceSourcesSourceIdDeleteResponses,
-    DeleteUserAdminUsersAdminAllUserIdDeleteData,
-    DeleteUserAdminUsersAdminAllUserIdDeleteErrors,
-    DeleteUserAdminUsersAdminAllUserIdDeleteResponses,
-    ImportExtensionExtensionsAvailableImportPostData,
-    ImportExtensionExtensionsAvailableImportPostErrors,
-    ImportExtensionExtensionsAvailableImportPostResponses,
-    IngestExistingSongsLibrariesLibraryIdIngestSongsExistingPostData,
-    IngestExistingSongsLibrariesLibraryIdIngestSongsExistingPostErrors,
-    IngestExistingSongsLibrariesLibraryIdIngestSongsExistingPostResponses,
-    IngestFilesLibrariesLibraryIdIngestFilesPostData,
-    IngestFilesLibrariesLibraryIdIngestFilesPostErrors,
-    IngestFilesLibrariesLibraryIdIngestFilesPostResponses,
-    IngestPlaybackEventsPlaybackEventsIngestPostData,
-    IngestPlaybackEventsPlaybackEventsIngestPostErrors,
-    IngestPlaybackEventsPlaybackEventsIngestPostResponses,
-    IngestSongsLibrariesLibraryIdIngestSongsPostData,
-    IngestSongsLibrariesLibraryIdIngestSongsPostErrors,
-    IngestSongsLibrariesLibraryIdIngestSongsPostResponses,
-    InstallExtensionExtensionsAvailableExtensionIdInstallPostData,
-    InstallExtensionExtensionsAvailableExtensionIdInstallPostErrors,
-    InstallExtensionExtensionsAvailableExtensionIdInstallPostResponses,
-    MarkAllNotificationsReadUsersNotificationsMarkAllReadPostData,
-    MarkAllNotificationsReadUsersNotificationsMarkAllReadPostResponses,
-    ReadAllSourcesSourcesAllGetData,
-    ReadAllSourcesSourcesAllGetErrors,
-    ReadAllSourcesSourcesAllGetResponses,
-    ReadArtworkImageArtworksArtworkIdImageGetData,
-    ReadArtworkImageArtworksArtworkIdImageGetErrors,
-    ReadArtworkImageArtworksArtworkIdImageGetResponses,
-    ReadAvailableExtensionExtensionsAvailableExtensionIdGetData,
-    ReadAvailableExtensionExtensionsAvailableExtensionIdGetErrors,
-    ReadAvailableExtensionExtensionsAvailableExtensionIdGetResponses,
-    ReadAvailableExtensionsExtensionsAvailableGetData,
-    ReadAvailableExtensionsExtensionsAvailableGetErrors,
-    ReadAvailableExtensionsExtensionsAvailableGetResponses,
-    ReadFilesPreflightUsersFilesPreflightPostData,
-    ReadFilesPreflightUsersFilesPreflightPostResponses,
-    ReadInstalledExtensionsExtensionsInstalledGetData,
-    ReadInstalledExtensionsExtensionsInstalledGetErrors,
-    ReadInstalledExtensionsExtensionsInstalledGetResponses,
-    ReadInstanceStatusStatusGetData,
-    ReadInstanceStatusStatusGetResponses,
-    ReadLibrariesLibrariesGetData,
-    ReadLibrariesLibrariesGetResponses,
-    ReadLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGetData,
-    ReadLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGetErrors,
-    ReadLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGetResponses,
-    ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetData,
-    ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetErrors,
-    ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetResponses,
-    ReadLibraryArtistLibrariesLibraryIdArtistsArtistIdGetData,
-    ReadLibraryArtistLibrariesLibraryIdArtistsArtistIdGetErrors,
-    ReadLibraryArtistLibrariesLibraryIdArtistsArtistIdGetResponses,
-    ReadLibraryArtistsLibrariesLibraryIdArtistsGetData,
-    ReadLibraryArtistsLibrariesLibraryIdArtistsGetErrors,
-    ReadLibraryArtistsLibrariesLibraryIdArtistsGetResponses,
-    ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetData,
-    ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetErrors,
-    ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetResponses,
-    ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetData,
-    ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetErrors,
-    ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetResponses,
-    ReadLibraryLibrariesLibraryIdGetData,
-    ReadLibraryLibrariesLibraryIdGetErrors,
-    ReadLibraryLibrariesLibraryIdGetResponses,
-    ReadLibraryPermissionsLibrariesLibraryIdPermissionsGetData,
-    ReadLibraryPermissionsLibrariesLibraryIdPermissionsGetErrors,
-    ReadLibraryPermissionsLibrariesLibraryIdPermissionsGetResponses,
-    ReadLibrarySongLibrariesLibraryIdSongsSongIdGetData,
-    ReadLibrarySongLibrariesLibraryIdSongsSongIdGetErrors,
-    ReadLibrarySongLibrariesLibraryIdSongsSongIdGetResponses,
-    ReadLibrarySongsLibrariesLibraryIdSongsGetData,
-    ReadLibrarySongsLibrariesLibraryIdSongsGetErrors,
-    ReadLibrarySongsLibrariesLibraryIdSongsGetResponses,
-    ReadMeUsersMeGetData,
-    ReadMeUsersMeGetResponses,
-    ReadNotificationsUsersNotificationsGetData,
-    ReadNotificationsUsersNotificationsGetErrors,
-    ReadNotificationsUsersNotificationsGetResponses,
-    ReadNotificationUsersNotificationsNotificationIdGetData,
-    ReadNotificationUsersNotificationsNotificationIdGetErrors,
-    ReadNotificationUsersNotificationsNotificationIdGetResponses,
-    ReadSourceChangesSourcesChangesGetData,
-    ReadSourceChangesSourcesChangesGetErrors,
-    ReadSourceChangesSourcesChangesGetResponses,
-    ReadSourceSourcesSourceIdGetData,
-    ReadSourceSourcesSourceIdGetErrors,
-    ReadSourceSourcesSourceIdGetResponses,
-    ReadUserAdminUsersAdminAllIdOrUsernameGetData,
-    ReadUserAdminUsersAdminAllIdOrUsernameGetErrors,
-    ReadUserAdminUsersAdminAllIdOrUsernameGetResponses,
-    ReadUsersAdminUsersAdminAllGetData,
-    ReadUsersAdminUsersAdminAllGetErrors,
-    ReadUsersAdminUsersAdminAllGetResponses,
-    ReadUsersUsersAllGetData,
-    ReadUsersUsersAllGetErrors,
-    ReadUsersUsersAllGetResponses,
-    ReadUserUsersAllIdOrUsernameGetData,
-    ReadUserUsersAllIdOrUsernameGetErrors,
-    ReadUserUsersAllIdOrUsernameGetResponses,
-    RequestSyncLibraryLibrariesLibraryIdSyncPostData,
-    RequestSyncLibraryLibrariesLibraryIdSyncPostErrors,
-    RequestSyncLibraryLibrariesLibraryIdSyncPostResponses,
-    ResetPasswordCompleteResetPasswordCompletePostData,
-    ResetPasswordCompleteResetPasswordCompletePostErrors,
-    ResetPasswordCompleteResetPasswordCompletePostResponses,
-    ResetPasswordResetPasswordPostData,
-    ResetPasswordResetPasswordPostErrors,
-    ResetPasswordResetPasswordPostResponses,
-    SignInSignInPostData,
-    SignInSignInPostErrors,
-    SignInSignInPostResponses,
-    SignUpSignUpPostData,
-    SignUpSignUpPostErrors,
-    SignUpSignUpPostResponses,
-    StreamSourceFileSourcesSourceIdFileGetData,
-    StreamSourceFileSourcesSourceIdFileGetErrors,
-    StreamSourceFileSourcesSourceIdFileGetResponses,
-    StreamUserEventsPreflightUsersEventsPreflightPostData,
-    StreamUserEventsPreflightUsersEventsPreflightPostResponses,
-    UninstallExtensionExtensionsInstalledExtensionIdDeleteData,
-    UninstallExtensionExtensionsInstalledExtensionIdDeleteErrors,
-    UninstallExtensionExtensionsInstalledExtensionIdDeleteResponses,
-    UpdateArtworkArtworksArtworkIdPatchData,
-    UpdateArtworkArtworksArtworkIdPatchErrors,
-    UpdateArtworkArtworksArtworkIdPatchResponses,
-    UpdateExtensionExtensionsAvailableExtensionIdUpdatePostData,
-    UpdateExtensionExtensionsAvailableExtensionIdUpdatePostErrors,
-    UpdateExtensionExtensionsAvailableExtensionIdUpdatePostResponses,
-    UpdateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatchData,
-    UpdateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatchErrors,
-    UpdateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatchResponses,
-    UpdateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatchData,
-    UpdateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatchErrors,
-    UpdateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatchResponses,
-    UpdateLibraryLibrariesLibraryIdPatchData,
-    UpdateLibraryLibrariesLibraryIdPatchErrors,
-    UpdateLibraryLibrariesLibraryIdPatchResponses,
-    UpdateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatchData,
-    UpdateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatchErrors,
-    UpdateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatchResponses,
-    UpdateLibrarySongLibrariesLibraryIdSongsSongIdPatchData,
-    UpdateLibrarySongLibrariesLibraryIdSongsSongIdPatchErrors,
-    UpdateLibrarySongLibrariesLibraryIdSongsSongIdPatchResponses,
-    UpdateMeUsersMePostData,
-    UpdateMeUsersMePostErrors,
-    UpdateMeUsersMePostResponses,
-    UpdateNotificationUsersNotificationsNotificationIdPatchData,
-    UpdateNotificationUsersNotificationsNotificationIdPatchErrors,
-    UpdateNotificationUsersNotificationsNotificationIdPatchResponses,
-    UpdateSourceSourcesSourceIdPatchData,
-    UpdateSourceSourcesSourceIdPatchErrors,
-    UpdateSourceSourcesSourceIdPatchResponses,
-    UpdateUserAdminUsersAdminAllUserIdPatchData,
-    UpdateUserAdminUsersAdminAllUserIdPatchErrors,
-    UpdateUserAdminUsersAdminAllUserIdPatchResponses,
-    VerifyEmailVerifyEmailPostData,
-    VerifyEmailVerifyEmailPostErrors,
-    VerifyEmailVerifyEmailPostResponses,
+    CreateArtworkData,
+    CreateArtworkErrors,
+    CreateArtworkResponses,
+    CreateLibraryData,
+    CreateLibraryErrors,
+    CreateLibraryPermissionData,
+    CreateLibraryPermissionErrors,
+    CreateLibraryPermissionResponses,
+    CreateLibraryResponses,
+    CreateSourceData,
+    CreateSourceErrors,
+    CreateSourceResponses,
+    DeleteArtworkData,
+    DeleteArtworkErrors,
+    DeleteArtworkResponses,
+    DeleteExtensionData,
+    DeleteExtensionErrors,
+    DeleteExtensionResponses,
+    DeleteLibraryAlbumData,
+    DeleteLibraryAlbumErrors,
+    DeleteLibraryAlbumResponses,
+    DeleteLibraryArtistData,
+    DeleteLibraryArtistErrors,
+    DeleteLibraryArtistResponses,
+    DeleteLibraryIgnoredResourceData,
+    DeleteLibraryIgnoredResourceErrors,
+    DeleteLibraryIgnoredResourceResponses,
+    DeleteLibraryPermissionData,
+    DeleteLibraryPermissionErrors,
+    DeleteLibraryPermissionResponses,
+    DeleteLibrarySongData,
+    DeleteLibrarySongErrors,
+    DeleteLibrarySongResponses,
+    DeleteNotificationData,
+    DeleteNotificationErrors,
+    DeleteNotificationResponses,
+    DeleteSourceData,
+    DeleteSourceErrors,
+    DeleteSourceResponses,
+    DeleteUserAdminData,
+    DeleteUserAdminErrors,
+    DeleteUserAdminResponses,
+    ImportExtensionData,
+    ImportExtensionErrors,
+    ImportExtensionResponses,
+    IngestExistingSongsData,
+    IngestExistingSongsErrors,
+    IngestExistingSongsResponses,
+    IngestFilesData,
+    IngestFilesErrors,
+    IngestFilesResponses,
+    IngestPlaybackEventsData,
+    IngestPlaybackEventsErrors,
+    IngestPlaybackEventsResponses,
+    IngestSongsData,
+    IngestSongsErrors,
+    IngestSongsResponses,
+    InstallExtensionData,
+    InstallExtensionErrors,
+    InstallExtensionResponses,
+    MarkAllNotificationsReadData,
+    MarkAllNotificationsReadResponses,
+    ReadAllSourcesData,
+    ReadAllSourcesErrors,
+    ReadAllSourcesResponses,
+    ReadArtworkImageData,
+    ReadArtworkImageErrors,
+    ReadArtworkImageResponses,
+    ReadAvailableExtensionData,
+    ReadAvailableExtensionErrors,
+    ReadAvailableExtensionResponses,
+    ReadAvailableExtensionsData,
+    ReadAvailableExtensionsErrors,
+    ReadAvailableExtensionsResponses,
+    ReadFilesPreflightData,
+    ReadFilesPreflightResponses,
+    ReadInstalledExtensionsData,
+    ReadInstalledExtensionsErrors,
+    ReadInstalledExtensionsResponses,
+    ReadInstanceStatusData,
+    ReadInstanceStatusResponses,
+    ReadLibrariesData,
+    ReadLibrariesResponses,
+    ReadLibraryAlbumData,
+    ReadLibraryAlbumErrors,
+    ReadLibraryAlbumResponses,
+    ReadLibraryAlbumsData,
+    ReadLibraryAlbumsErrors,
+    ReadLibraryAlbumsResponses,
+    ReadLibraryArtistData,
+    ReadLibraryArtistErrors,
+    ReadLibraryArtistResponses,
+    ReadLibraryArtistsData,
+    ReadLibraryArtistsErrors,
+    ReadLibraryArtistsResponses,
+    ReadLibraryData,
+    ReadLibraryErrors,
+    ReadLibraryHomeSubpathsData,
+    ReadLibraryHomeSubpathsErrors,
+    ReadLibraryHomeSubpathsResponses,
+    ReadLibraryIgnoredResourcesData,
+    ReadLibraryIgnoredResourcesErrors,
+    ReadLibraryIgnoredResourcesResponses,
+    ReadLibraryPermissionsData,
+    ReadLibraryPermissionsErrors,
+    ReadLibraryPermissionsResponses,
+    ReadLibraryResponses,
+    ReadLibrarySongData,
+    ReadLibrarySongErrors,
+    ReadLibrarySongResponses,
+    ReadLibrarySongsData,
+    ReadLibrarySongsErrors,
+    ReadLibrarySongsResponses,
+    ReadMeData,
+    ReadMeResponses,
+    ReadNotificationData,
+    ReadNotificationErrors,
+    ReadNotificationResponses,
+    ReadNotificationsData,
+    ReadNotificationsErrors,
+    ReadNotificationsResponses,
+    ReadSourceChangesData,
+    ReadSourceChangesErrors,
+    ReadSourceChangesResponses,
+    ReadSourceData,
+    ReadSourceErrors,
+    ReadSourceResponses,
+    ReadUserAdminData,
+    ReadUserAdminErrors,
+    ReadUserAdminResponses,
+    ReadUserData,
+    ReadUserErrors,
+    ReadUserResponses,
+    ReadUsersAdminData,
+    ReadUsersAdminErrors,
+    ReadUsersAdminResponses,
+    ReadUsersData,
+    ReadUsersErrors,
+    ReadUsersResponses,
+    RequestSyncLibraryData,
+    RequestSyncLibraryErrors,
+    RequestSyncLibraryResponses,
+    ResetPasswordCompleteData,
+    ResetPasswordCompleteErrors,
+    ResetPasswordCompleteResponses,
+    ResetPasswordData,
+    ResetPasswordErrors,
+    ResetPasswordResponses,
+    SignInData,
+    SignInErrors,
+    SignInResponses,
+    SignUpData,
+    SignUpErrors,
+    SignUpResponses,
+    StreamSourceFileData,
+    StreamSourceFileErrors,
+    StreamSourceFileResponses,
+    StreamUserEventsPreflightData,
+    StreamUserEventsPreflightResponses,
+    UninstallExtensionData,
+    UninstallExtensionErrors,
+    UninstallExtensionResponses,
+    UpdateArtworkData,
+    UpdateArtworkErrors,
+    UpdateArtworkResponses,
+    UpdateExtensionData,
+    UpdateExtensionErrors,
+    UpdateExtensionResponses,
+    UpdateLibraryAlbumData,
+    UpdateLibraryAlbumErrors,
+    UpdateLibraryAlbumResponses,
+    UpdateLibraryArtistData,
+    UpdateLibraryArtistErrors,
+    UpdateLibraryArtistResponses,
+    UpdateLibraryData,
+    UpdateLibraryErrors,
+    UpdateLibraryPermissionData,
+    UpdateLibraryPermissionErrors,
+    UpdateLibraryPermissionResponses,
+    UpdateLibraryResponses,
+    UpdateLibrarySongData,
+    UpdateLibrarySongErrors,
+    UpdateLibrarySongResponses,
+    UpdateMeData,
+    UpdateMeErrors,
+    UpdateMeResponses,
+    UpdateNotificationData,
+    UpdateNotificationErrors,
+    UpdateNotificationResponses,
+    UpdateSourceData,
+    UpdateSourceErrors,
+    UpdateSourceResponses,
+    UpdateUserAdminData,
+    UpdateUserAdminErrors,
+    UpdateUserAdminResponses,
+    VerifyEmailData,
+    VerifyEmailErrors,
+    VerifyEmailResponses,
 } from "./types.gen"
 
 export type Options<
@@ -232,17 +232,12 @@ export type Options<
 /**
  * Create an artwork
  */
-export const createArtworkArtworksCreatePost = <ThrowOnError extends boolean = false>(
-    options: Options<CreateArtworkArtworksCreatePostData, ThrowOnError>,
-): RequestResult<
-    CreateArtworkArtworksCreatePostResponses,
-    CreateArtworkArtworksCreatePostErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const createArtwork = <ThrowOnError extends boolean = false>(
+    options: Options<CreateArtworkData, ThrowOnError>,
+): RequestResult<CreateArtworkResponses, CreateArtworkErrors, ThrowOnError, "data"> =>
     (options.client ?? client).post<
-        CreateArtworkArtworksCreatePostResponses,
-        CreateArtworkArtworksCreatePostErrors,
+        CreateArtworkResponses,
+        CreateArtworkErrors,
         ThrowOnError,
         "data"
     >({
@@ -259,17 +254,12 @@ export const createArtworkArtworksCreatePost = <ThrowOnError extends boolean = f
 /**
  * Delete an artwork
  */
-export const deleteArtworkArtworksArtworkIdDelete = <ThrowOnError extends boolean = false>(
-    options: Options<DeleteArtworkArtworksArtworkIdDeleteData, ThrowOnError>,
-): RequestResult<
-    DeleteArtworkArtworksArtworkIdDeleteResponses,
-    DeleteArtworkArtworksArtworkIdDeleteErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const deleteArtwork = <ThrowOnError extends boolean = false>(
+    options: Options<DeleteArtworkData, ThrowOnError>,
+): RequestResult<DeleteArtworkResponses, DeleteArtworkErrors, ThrowOnError, "data"> =>
     (options.client ?? client).delete<
-        DeleteArtworkArtworksArtworkIdDeleteResponses,
-        DeleteArtworkArtworksArtworkIdDeleteErrors,
+        DeleteArtworkResponses,
+        DeleteArtworkErrors,
         ThrowOnError,
         "data"
     >({
@@ -282,17 +272,12 @@ export const deleteArtworkArtworksArtworkIdDelete = <ThrowOnError extends boolea
 /**
  * Update an artwork
  */
-export const updateArtworkArtworksArtworkIdPatch = <ThrowOnError extends boolean = false>(
-    options: Options<UpdateArtworkArtworksArtworkIdPatchData, ThrowOnError>,
-): RequestResult<
-    UpdateArtworkArtworksArtworkIdPatchResponses,
-    UpdateArtworkArtworksArtworkIdPatchErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const updateArtwork = <ThrowOnError extends boolean = false>(
+    options: Options<UpdateArtworkData, ThrowOnError>,
+): RequestResult<UpdateArtworkResponses, UpdateArtworkErrors, ThrowOnError, "data"> =>
     (options.client ?? client).patch<
-        UpdateArtworkArtworksArtworkIdPatchResponses,
-        UpdateArtworkArtworksArtworkIdPatchErrors,
+        UpdateArtworkResponses,
+        UpdateArtworkErrors,
         ThrowOnError,
         "data"
     >({
@@ -309,17 +294,12 @@ export const updateArtworkArtworksArtworkIdPatch = <ThrowOnError extends boolean
 /**
  * Get the image of an artwork
  */
-export const readArtworkImageArtworksArtworkIdImageGet = <ThrowOnError extends boolean = false>(
-    options: Options<ReadArtworkImageArtworksArtworkIdImageGetData, ThrowOnError>,
-): RequestResult<
-    ReadArtworkImageArtworksArtworkIdImageGetResponses,
-    ReadArtworkImageArtworksArtworkIdImageGetErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const readArtworkImage = <ThrowOnError extends boolean = false>(
+    options: Options<ReadArtworkImageData, ThrowOnError>,
+): RequestResult<ReadArtworkImageResponses, ReadArtworkImageErrors, ThrowOnError, "data"> =>
     (options.client ?? client).get<
-        ReadArtworkImageArtworksArtworkIdImageGetResponses,
-        ReadArtworkImageArtworksArtworkIdImageGetErrors,
+        ReadArtworkImageResponses,
+        ReadArtworkImageErrors,
         ThrowOnError,
         "data"
     >({
@@ -331,15 +311,10 @@ export const readArtworkImageArtworksArtworkIdImageGet = <ThrowOnError extends b
 /**
  * Read the status of this instance
  */
-export const readInstanceStatusStatusGet = <ThrowOnError extends boolean = false>(
-    options?: Options<ReadInstanceStatusStatusGetData, ThrowOnError>,
-): RequestResult<ReadInstanceStatusStatusGetResponses, unknown, ThrowOnError, "data"> =>
-    (options?.client ?? client).get<
-        ReadInstanceStatusStatusGetResponses,
-        unknown,
-        ThrowOnError,
-        "data"
-    >({
+export const readInstanceStatus = <ThrowOnError extends boolean = false>(
+    options?: Options<ReadInstanceStatusData, ThrowOnError>,
+): RequestResult<ReadInstanceStatusResponses, unknown, ThrowOnError, "data"> =>
+    (options?.client ?? client).get<ReadInstanceStatusResponses, unknown, ThrowOnError, "data">({
         responseStyle: "data",
         url: "/status",
         ...options,
@@ -348,15 +323,10 @@ export const readInstanceStatusStatusGet = <ThrowOnError extends boolean = false
 /**
  * Sign up a new user
  */
-export const signUpSignUpPost = <ThrowOnError extends boolean = false>(
-    options: Options<SignUpSignUpPostData, ThrowOnError>,
-): RequestResult<SignUpSignUpPostResponses, SignUpSignUpPostErrors, ThrowOnError, "data"> =>
-    (options.client ?? client).post<
-        SignUpSignUpPostResponses,
-        SignUpSignUpPostErrors,
-        ThrowOnError,
-        "data"
-    >({
+export const signUp = <ThrowOnError extends boolean = false>(
+    options: Options<SignUpData, ThrowOnError>,
+): RequestResult<SignUpResponses, SignUpErrors, ThrowOnError, "data"> =>
+    (options.client ?? client).post<SignUpResponses, SignUpErrors, ThrowOnError, "data">({
         responseStyle: "data",
         url: "/sign-up",
         ...options,
@@ -369,15 +339,10 @@ export const signUpSignUpPost = <ThrowOnError extends boolean = false>(
 /**
  * Sign in as a user
  */
-export const signInSignInPost = <ThrowOnError extends boolean = false>(
-    options: Options<SignInSignInPostData, ThrowOnError>,
-): RequestResult<SignInSignInPostResponses, SignInSignInPostErrors, ThrowOnError, "data"> =>
-    (options.client ?? client).post<
-        SignInSignInPostResponses,
-        SignInSignInPostErrors,
-        ThrowOnError,
-        "data"
-    >({
+export const signIn = <ThrowOnError extends boolean = false>(
+    options: Options<SignInData, ThrowOnError>,
+): RequestResult<SignInResponses, SignInErrors, ThrowOnError, "data"> =>
+    (options.client ?? client).post<SignInResponses, SignInErrors, ThrowOnError, "data">({
         ...urlSearchParamsBodySerializer,
         responseStyle: "data",
         url: "/sign-in",
@@ -391,20 +356,10 @@ export const signInSignInPost = <ThrowOnError extends boolean = false>(
 /**
  * Verify a user's email
  */
-export const verifyEmailVerifyEmailPost = <ThrowOnError extends boolean = false>(
-    options: Options<VerifyEmailVerifyEmailPostData, ThrowOnError>,
-): RequestResult<
-    VerifyEmailVerifyEmailPostResponses,
-    VerifyEmailVerifyEmailPostErrors,
-    ThrowOnError,
-    "data"
-> =>
-    (options.client ?? client).post<
-        VerifyEmailVerifyEmailPostResponses,
-        VerifyEmailVerifyEmailPostErrors,
-        ThrowOnError,
-        "data"
-    >({
+export const verifyEmail = <ThrowOnError extends boolean = false>(
+    options: Options<VerifyEmailData, ThrowOnError>,
+): RequestResult<VerifyEmailResponses, VerifyEmailErrors, ThrowOnError, "data"> =>
+    (options.client ?? client).post<VerifyEmailResponses, VerifyEmailErrors, ThrowOnError, "data">({
         responseStyle: "data",
         url: "/verify-email",
         ...options,
@@ -413,17 +368,12 @@ export const verifyEmailVerifyEmailPost = <ThrowOnError extends boolean = false>
 /**
  * Request an email to reset a user's password
  */
-export const resetPasswordResetPasswordPost = <ThrowOnError extends boolean = false>(
-    options: Options<ResetPasswordResetPasswordPostData, ThrowOnError>,
-): RequestResult<
-    ResetPasswordResetPasswordPostResponses,
-    ResetPasswordResetPasswordPostErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const resetPassword = <ThrowOnError extends boolean = false>(
+    options: Options<ResetPasswordData, ThrowOnError>,
+): RequestResult<ResetPasswordResponses, ResetPasswordErrors, ThrowOnError, "data"> =>
     (options.client ?? client).post<
-        ResetPasswordResetPasswordPostResponses,
-        ResetPasswordResetPasswordPostErrors,
+        ResetPasswordResponses,
+        ResetPasswordErrors,
         ThrowOnError,
         "data"
     >({
@@ -439,19 +389,17 @@ export const resetPasswordResetPasswordPost = <ThrowOnError extends boolean = fa
 /**
  * Request an email to reset a user's password
  */
-export const resetPasswordCompleteResetPasswordCompletePost = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<ResetPasswordCompleteResetPasswordCompletePostData, ThrowOnError>,
+export const resetPasswordComplete = <ThrowOnError extends boolean = false>(
+    options: Options<ResetPasswordCompleteData, ThrowOnError>,
 ): RequestResult<
-    ResetPasswordCompleteResetPasswordCompletePostResponses,
-    ResetPasswordCompleteResetPasswordCompletePostErrors,
+    ResetPasswordCompleteResponses,
+    ResetPasswordCompleteErrors,
     ThrowOnError,
     "data"
 > =>
     (options.client ?? client).post<
-        ResetPasswordCompleteResetPasswordCompletePostResponses,
-        ResetPasswordCompleteResetPasswordCompletePostErrors,
+        ResetPasswordCompleteResponses,
+        ResetPasswordCompleteErrors,
         ThrowOnError,
         "data"
     >({
@@ -467,17 +415,12 @@ export const resetPasswordCompleteResetPasswordCompletePost = <
 /**
  * Import an extension so it can be installed by users
  */
-export const importExtensionExtensionsAvailableImportPost = <ThrowOnError extends boolean = false>(
-    options: Options<ImportExtensionExtensionsAvailableImportPostData, ThrowOnError>,
-): RequestResult<
-    ImportExtensionExtensionsAvailableImportPostResponses,
-    ImportExtensionExtensionsAvailableImportPostErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const importExtension = <ThrowOnError extends boolean = false>(
+    options: Options<ImportExtensionData, ThrowOnError>,
+): RequestResult<ImportExtensionResponses, ImportExtensionErrors, ThrowOnError, "data"> =>
     (options.client ?? client).post<
-        ImportExtensionExtensionsAvailableImportPostResponses,
-        ImportExtensionExtensionsAvailableImportPostErrors,
+        ImportExtensionResponses,
+        ImportExtensionErrors,
         ThrowOnError,
         "data"
     >({
@@ -494,19 +437,12 @@ export const importExtensionExtensionsAvailableImportPost = <ThrowOnError extend
 /**
  * Update an extension for all users
  */
-export const updateExtensionExtensionsAvailableExtensionIdUpdatePost = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<UpdateExtensionExtensionsAvailableExtensionIdUpdatePostData, ThrowOnError>,
-): RequestResult<
-    UpdateExtensionExtensionsAvailableExtensionIdUpdatePostResponses,
-    UpdateExtensionExtensionsAvailableExtensionIdUpdatePostErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const updateExtension = <ThrowOnError extends boolean = false>(
+    options: Options<UpdateExtensionData, ThrowOnError>,
+): RequestResult<UpdateExtensionResponses, UpdateExtensionErrors, ThrowOnError, "data"> =>
     (options.client ?? client).post<
-        UpdateExtensionExtensionsAvailableExtensionIdUpdatePostResponses,
-        UpdateExtensionExtensionsAvailableExtensionIdUpdatePostErrors,
+        UpdateExtensionResponses,
+        UpdateExtensionErrors,
         ThrowOnError,
         "data"
     >({
@@ -519,19 +455,12 @@ export const updateExtensionExtensionsAvailableExtensionIdUpdatePost = <
 /**
  * Remove an extension for all users
  */
-export const deleteExtensionExtensionsAvailableExtensionIdDelete = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<DeleteExtensionExtensionsAvailableExtensionIdDeleteData, ThrowOnError>,
-): RequestResult<
-    DeleteExtensionExtensionsAvailableExtensionIdDeleteResponses,
-    DeleteExtensionExtensionsAvailableExtensionIdDeleteErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const deleteExtension = <ThrowOnError extends boolean = false>(
+    options: Options<DeleteExtensionData, ThrowOnError>,
+): RequestResult<DeleteExtensionResponses, DeleteExtensionErrors, ThrowOnError, "data"> =>
     (options.client ?? client).delete<
-        DeleteExtensionExtensionsAvailableExtensionIdDeleteResponses,
-        DeleteExtensionExtensionsAvailableExtensionIdDeleteErrors,
+        DeleteExtensionResponses,
+        DeleteExtensionErrors,
         ThrowOnError,
         "data"
     >({
@@ -544,19 +473,17 @@ export const deleteExtensionExtensionsAvailableExtensionIdDelete = <
 /**
  * Read an available extension on this instance
  */
-export const readAvailableExtensionExtensionsAvailableExtensionIdGet = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<ReadAvailableExtensionExtensionsAvailableExtensionIdGetData, ThrowOnError>,
+export const readAvailableExtension = <ThrowOnError extends boolean = false>(
+    options: Options<ReadAvailableExtensionData, ThrowOnError>,
 ): RequestResult<
-    ReadAvailableExtensionExtensionsAvailableExtensionIdGetResponses,
-    ReadAvailableExtensionExtensionsAvailableExtensionIdGetErrors,
+    ReadAvailableExtensionResponses,
+    ReadAvailableExtensionErrors,
     ThrowOnError,
     "data"
 > =>
     (options.client ?? client).get<
-        ReadAvailableExtensionExtensionsAvailableExtensionIdGetResponses,
-        ReadAvailableExtensionExtensionsAvailableExtensionIdGetErrors,
+        ReadAvailableExtensionResponses,
+        ReadAvailableExtensionErrors,
         ThrowOnError,
         "data"
     >({
@@ -569,17 +496,17 @@ export const readAvailableExtensionExtensionsAvailableExtensionIdGet = <
 /**
  * Read extensions available on this instance
  */
-export const readAvailableExtensionsExtensionsAvailableGet = <ThrowOnError extends boolean = false>(
-    options?: Options<ReadAvailableExtensionsExtensionsAvailableGetData, ThrowOnError>,
+export const readAvailableExtensions = <ThrowOnError extends boolean = false>(
+    options?: Options<ReadAvailableExtensionsData, ThrowOnError>,
 ): RequestResult<
-    ReadAvailableExtensionsExtensionsAvailableGetResponses,
-    ReadAvailableExtensionsExtensionsAvailableGetErrors,
+    ReadAvailableExtensionsResponses,
+    ReadAvailableExtensionsErrors,
     ThrowOnError,
     "data"
 > =>
     (options?.client ?? client).get<
-        ReadAvailableExtensionsExtensionsAvailableGetResponses,
-        ReadAvailableExtensionsExtensionsAvailableGetErrors,
+        ReadAvailableExtensionsResponses,
+        ReadAvailableExtensionsErrors,
         ThrowOnError,
         "data"
     >({
@@ -592,19 +519,12 @@ export const readAvailableExtensionsExtensionsAvailableGet = <ThrowOnError exten
 /**
  * Install an extension from the available list for the current user
  */
-export const installExtensionExtensionsAvailableExtensionIdInstallPost = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<InstallExtensionExtensionsAvailableExtensionIdInstallPostData, ThrowOnError>,
-): RequestResult<
-    InstallExtensionExtensionsAvailableExtensionIdInstallPostResponses,
-    InstallExtensionExtensionsAvailableExtensionIdInstallPostErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const installExtension = <ThrowOnError extends boolean = false>(
+    options: Options<InstallExtensionData, ThrowOnError>,
+): RequestResult<InstallExtensionResponses, InstallExtensionErrors, ThrowOnError, "data"> =>
     (options.client ?? client).post<
-        InstallExtensionExtensionsAvailableExtensionIdInstallPostResponses,
-        InstallExtensionExtensionsAvailableExtensionIdInstallPostErrors,
+        InstallExtensionResponses,
+        InstallExtensionErrors,
         ThrowOnError,
         "data"
     >({
@@ -617,19 +537,12 @@ export const installExtensionExtensionsAvailableExtensionIdInstallPost = <
 /**
  * Uninstall an extension from for the current user
  */
-export const uninstallExtensionExtensionsInstalledExtensionIdDelete = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<UninstallExtensionExtensionsInstalledExtensionIdDeleteData, ThrowOnError>,
-): RequestResult<
-    UninstallExtensionExtensionsInstalledExtensionIdDeleteResponses,
-    UninstallExtensionExtensionsInstalledExtensionIdDeleteErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const uninstallExtension = <ThrowOnError extends boolean = false>(
+    options: Options<UninstallExtensionData, ThrowOnError>,
+): RequestResult<UninstallExtensionResponses, UninstallExtensionErrors, ThrowOnError, "data"> =>
     (options.client ?? client).delete<
-        UninstallExtensionExtensionsInstalledExtensionIdDeleteResponses,
-        UninstallExtensionExtensionsInstalledExtensionIdDeleteErrors,
+        UninstallExtensionResponses,
+        UninstallExtensionErrors,
         ThrowOnError,
         "data"
     >({
@@ -642,17 +555,17 @@ export const uninstallExtensionExtensionsInstalledExtensionIdDelete = <
 /**
  * Read the current user's installed extensions
  */
-export const readInstalledExtensionsExtensionsInstalledGet = <ThrowOnError extends boolean = false>(
-    options?: Options<ReadInstalledExtensionsExtensionsInstalledGetData, ThrowOnError>,
+export const readInstalledExtensions = <ThrowOnError extends boolean = false>(
+    options?: Options<ReadInstalledExtensionsData, ThrowOnError>,
 ): RequestResult<
-    ReadInstalledExtensionsExtensionsInstalledGetResponses,
-    ReadInstalledExtensionsExtensionsInstalledGetErrors,
+    ReadInstalledExtensionsResponses,
+    ReadInstalledExtensionsErrors,
     ThrowOnError,
     "data"
 > =>
     (options?.client ?? client).get<
-        ReadInstalledExtensionsExtensionsInstalledGetResponses,
-        ReadInstalledExtensionsExtensionsInstalledGetErrors,
+        ReadInstalledExtensionsResponses,
+        ReadInstalledExtensionsErrors,
         ThrowOnError,
         "data"
     >({
@@ -665,19 +578,12 @@ export const readInstalledExtensionsExtensionsInstalledGet = <ThrowOnError exten
 /**
  * Delete an album
  */
-export const deleteLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdDelete = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<DeleteLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdDeleteData, ThrowOnError>,
-): RequestResult<
-    DeleteLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdDeleteResponses,
-    DeleteLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdDeleteErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const deleteLibraryAlbum = <ThrowOnError extends boolean = false>(
+    options: Options<DeleteLibraryAlbumData, ThrowOnError>,
+): RequestResult<DeleteLibraryAlbumResponses, DeleteLibraryAlbumErrors, ThrowOnError, "data"> =>
     (options.client ?? client).delete<
-        DeleteLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdDeleteResponses,
-        DeleteLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdDeleteErrors,
+        DeleteLibraryAlbumResponses,
+        DeleteLibraryAlbumErrors,
         ThrowOnError,
         "data"
     >({
@@ -690,19 +596,12 @@ export const deleteLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdDelete = <
 /**
  * Read an album
  */
-export const readLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGet = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<ReadLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGetData, ThrowOnError>,
-): RequestResult<
-    ReadLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGetResponses,
-    ReadLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGetErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const readLibraryAlbum = <ThrowOnError extends boolean = false>(
+    options: Options<ReadLibraryAlbumData, ThrowOnError>,
+): RequestResult<ReadLibraryAlbumResponses, ReadLibraryAlbumErrors, ThrowOnError, "data"> =>
     (options.client ?? client).get<
-        ReadLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGetResponses,
-        ReadLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGetErrors,
+        ReadLibraryAlbumResponses,
+        ReadLibraryAlbumErrors,
         ThrowOnError,
         "data"
     >({
@@ -715,19 +614,12 @@ export const readLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGet = <
 /**
  * Update an album
  */
-export const updateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatch = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<UpdateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatchData, ThrowOnError>,
-): RequestResult<
-    UpdateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatchResponses,
-    UpdateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatchErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const updateLibraryAlbum = <ThrowOnError extends boolean = false>(
+    options: Options<UpdateLibraryAlbumData, ThrowOnError>,
+): RequestResult<UpdateLibraryAlbumResponses, UpdateLibraryAlbumErrors, ThrowOnError, "data"> =>
     (options.client ?? client).patch<
-        UpdateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatchResponses,
-        UpdateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatchErrors,
+        UpdateLibraryAlbumResponses,
+        UpdateLibraryAlbumErrors,
         ThrowOnError,
         "data"
     >({
@@ -744,17 +636,12 @@ export const updateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatch = <
 /**
  * Read a page of albums in a library
  */
-export const readLibraryAlbumsLibrariesLibraryIdAlbumsGet = <ThrowOnError extends boolean = false>(
-    options: Options<ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetData, ThrowOnError>,
-): RequestResult<
-    ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetResponses,
-    ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const readLibraryAlbums = <ThrowOnError extends boolean = false>(
+    options: Options<ReadLibraryAlbumsData, ThrowOnError>,
+): RequestResult<ReadLibraryAlbumsResponses, ReadLibraryAlbumsErrors, ThrowOnError, "data"> =>
     (options.client ?? client).get<
-        ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetResponses,
-        ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetErrors,
+        ReadLibraryAlbumsResponses,
+        ReadLibraryAlbumsErrors,
         ThrowOnError,
         "data"
     >({
@@ -767,19 +654,12 @@ export const readLibraryAlbumsLibrariesLibraryIdAlbumsGet = <ThrowOnError extend
 /**
  * Delete an artist
  */
-export const deleteLibraryArtistLibrariesLibraryIdArtistsArtistIdDelete = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<DeleteLibraryArtistLibrariesLibraryIdArtistsArtistIdDeleteData, ThrowOnError>,
-): RequestResult<
-    DeleteLibraryArtistLibrariesLibraryIdArtistsArtistIdDeleteResponses,
-    DeleteLibraryArtistLibrariesLibraryIdArtistsArtistIdDeleteErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const deleteLibraryArtist = <ThrowOnError extends boolean = false>(
+    options: Options<DeleteLibraryArtistData, ThrowOnError>,
+): RequestResult<DeleteLibraryArtistResponses, DeleteLibraryArtistErrors, ThrowOnError, "data"> =>
     (options.client ?? client).delete<
-        DeleteLibraryArtistLibrariesLibraryIdArtistsArtistIdDeleteResponses,
-        DeleteLibraryArtistLibrariesLibraryIdArtistsArtistIdDeleteErrors,
+        DeleteLibraryArtistResponses,
+        DeleteLibraryArtistErrors,
         ThrowOnError,
         "data"
     >({
@@ -792,19 +672,12 @@ export const deleteLibraryArtistLibrariesLibraryIdArtistsArtistIdDelete = <
 /**
  * Read an artist
  */
-export const readLibraryArtistLibrariesLibraryIdArtistsArtistIdGet = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<ReadLibraryArtistLibrariesLibraryIdArtistsArtistIdGetData, ThrowOnError>,
-): RequestResult<
-    ReadLibraryArtistLibrariesLibraryIdArtistsArtistIdGetResponses,
-    ReadLibraryArtistLibrariesLibraryIdArtistsArtistIdGetErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const readLibraryArtist = <ThrowOnError extends boolean = false>(
+    options: Options<ReadLibraryArtistData, ThrowOnError>,
+): RequestResult<ReadLibraryArtistResponses, ReadLibraryArtistErrors, ThrowOnError, "data"> =>
     (options.client ?? client).get<
-        ReadLibraryArtistLibrariesLibraryIdArtistsArtistIdGetResponses,
-        ReadLibraryArtistLibrariesLibraryIdArtistsArtistIdGetErrors,
+        ReadLibraryArtistResponses,
+        ReadLibraryArtistErrors,
         ThrowOnError,
         "data"
     >({
@@ -817,19 +690,12 @@ export const readLibraryArtistLibrariesLibraryIdArtistsArtistIdGet = <
 /**
  * Update an artist
  */
-export const updateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatch = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<UpdateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatchData, ThrowOnError>,
-): RequestResult<
-    UpdateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatchResponses,
-    UpdateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatchErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const updateLibraryArtist = <ThrowOnError extends boolean = false>(
+    options: Options<UpdateLibraryArtistData, ThrowOnError>,
+): RequestResult<UpdateLibraryArtistResponses, UpdateLibraryArtistErrors, ThrowOnError, "data"> =>
     (options.client ?? client).patch<
-        UpdateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatchResponses,
-        UpdateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatchErrors,
+        UpdateLibraryArtistResponses,
+        UpdateLibraryArtistErrors,
         ThrowOnError,
         "data"
     >({
@@ -846,19 +712,12 @@ export const updateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatch = <
 /**
  * Read a page of albums in a library
  */
-export const readLibraryArtistsLibrariesLibraryIdArtistsGet = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<ReadLibraryArtistsLibrariesLibraryIdArtistsGetData, ThrowOnError>,
-): RequestResult<
-    ReadLibraryArtistsLibrariesLibraryIdArtistsGetResponses,
-    ReadLibraryArtistsLibrariesLibraryIdArtistsGetErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const readLibraryArtists = <ThrowOnError extends boolean = false>(
+    options: Options<ReadLibraryArtistsData, ThrowOnError>,
+): RequestResult<ReadLibraryArtistsResponses, ReadLibraryArtistsErrors, ThrowOnError, "data"> =>
     (options.client ?? client).get<
-        ReadLibraryArtistsLibrariesLibraryIdArtistsGetResponses,
-        ReadLibraryArtistsLibrariesLibraryIdArtistsGetErrors,
+        ReadLibraryArtistsResponses,
+        ReadLibraryArtistsErrors,
         ThrowOnError,
         "data"
     >({
@@ -871,20 +730,10 @@ export const readLibraryArtistsLibrariesLibraryIdArtistsGet = <
 /**
  * Bulk ingest uploaded files
  */
-export const ingestFilesLibrariesLibraryIdIngestFilesPost = <ThrowOnError extends boolean = false>(
-    options: Options<IngestFilesLibrariesLibraryIdIngestFilesPostData, ThrowOnError>,
-): RequestResult<
-    IngestFilesLibrariesLibraryIdIngestFilesPostResponses,
-    IngestFilesLibrariesLibraryIdIngestFilesPostErrors,
-    ThrowOnError,
-    "data"
-> =>
-    (options.client ?? client).post<
-        IngestFilesLibrariesLibraryIdIngestFilesPostResponses,
-        IngestFilesLibrariesLibraryIdIngestFilesPostErrors,
-        ThrowOnError,
-        "data"
-    >({
+export const ingestFiles = <ThrowOnError extends boolean = false>(
+    options: Options<IngestFilesData, ThrowOnError>,
+): RequestResult<IngestFilesResponses, IngestFilesErrors, ThrowOnError, "data"> =>
+    (options.client ?? client).post<IngestFilesResponses, IngestFilesErrors, ThrowOnError, "data">({
         ...formDataBodySerializer,
         responseStyle: "data",
         security: [{ scheme: "bearer", type: "http" }],
@@ -899,20 +748,10 @@ export const ingestFilesLibrariesLibraryIdIngestFilesPost = <ThrowOnError extend
 /**
  * Bulk ingest new songs without uploading files
  */
-export const ingestSongsLibrariesLibraryIdIngestSongsPost = <ThrowOnError extends boolean = false>(
-    options: Options<IngestSongsLibrariesLibraryIdIngestSongsPostData, ThrowOnError>,
-): RequestResult<
-    IngestSongsLibrariesLibraryIdIngestSongsPostResponses,
-    IngestSongsLibrariesLibraryIdIngestSongsPostErrors,
-    ThrowOnError,
-    "data"
-> =>
-    (options.client ?? client).post<
-        IngestSongsLibrariesLibraryIdIngestSongsPostResponses,
-        IngestSongsLibrariesLibraryIdIngestSongsPostErrors,
-        ThrowOnError,
-        "data"
-    >({
+export const ingestSongs = <ThrowOnError extends boolean = false>(
+    options: Options<IngestSongsData, ThrowOnError>,
+): RequestResult<IngestSongsResponses, IngestSongsErrors, ThrowOnError, "data"> =>
+    (options.client ?? client).post<IngestSongsResponses, IngestSongsErrors, ThrowOnError, "data">({
         responseStyle: "data",
         security: [{ scheme: "bearer", type: "http" }],
         url: "/libraries/{library_id}/ingest/songs",
@@ -926,22 +765,12 @@ export const ingestSongsLibrariesLibraryIdIngestSongsPost = <ThrowOnError extend
 /**
  * Bulk ingest new songs without uploading files
  */
-export const ingestExistingSongsLibrariesLibraryIdIngestSongsExistingPost = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<
-        IngestExistingSongsLibrariesLibraryIdIngestSongsExistingPostData,
-        ThrowOnError
-    >,
-): RequestResult<
-    IngestExistingSongsLibrariesLibraryIdIngestSongsExistingPostResponses,
-    IngestExistingSongsLibrariesLibraryIdIngestSongsExistingPostErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const ingestExistingSongs = <ThrowOnError extends boolean = false>(
+    options: Options<IngestExistingSongsData, ThrowOnError>,
+): RequestResult<IngestExistingSongsResponses, IngestExistingSongsErrors, ThrowOnError, "data"> =>
     (options.client ?? client).post<
-        IngestExistingSongsLibrariesLibraryIdIngestSongsExistingPostResponses,
-        IngestExistingSongsLibrariesLibraryIdIngestSongsExistingPostErrors,
+        IngestExistingSongsResponses,
+        IngestExistingSongsErrors,
         ThrowOnError,
         "data"
     >({
@@ -958,17 +787,12 @@ export const ingestExistingSongsLibrariesLibraryIdIngestSongsExistingPost = <
 /**
  * Request that a library sync its songs with the file system
  */
-export const requestSyncLibraryLibrariesLibraryIdSyncPost = <ThrowOnError extends boolean = false>(
-    options: Options<RequestSyncLibraryLibrariesLibraryIdSyncPostData, ThrowOnError>,
-): RequestResult<
-    RequestSyncLibraryLibrariesLibraryIdSyncPostResponses,
-    RequestSyncLibraryLibrariesLibraryIdSyncPostErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const requestSyncLibrary = <ThrowOnError extends boolean = false>(
+    options: Options<RequestSyncLibraryData, ThrowOnError>,
+): RequestResult<RequestSyncLibraryResponses, RequestSyncLibraryErrors, ThrowOnError, "data"> =>
     (options.client ?? client).post<
-        RequestSyncLibraryLibrariesLibraryIdSyncPostResponses,
-        RequestSyncLibraryLibrariesLibraryIdSyncPostErrors,
+        RequestSyncLibraryResponses,
+        RequestSyncLibraryErrors,
         ThrowOnError,
         "data"
     >({
@@ -981,15 +805,10 @@ export const requestSyncLibraryLibrariesLibraryIdSyncPost = <ThrowOnError extend
 /**
  * Read the libraries the signed in user has access to
  */
-export const readLibrariesLibrariesGet = <ThrowOnError extends boolean = false>(
-    options?: Options<ReadLibrariesLibrariesGetData, ThrowOnError>,
-): RequestResult<ReadLibrariesLibrariesGetResponses, unknown, ThrowOnError, "data"> =>
-    (options?.client ?? client).get<
-        ReadLibrariesLibrariesGetResponses,
-        unknown,
-        ThrowOnError,
-        "data"
-    >({
+export const readLibraries = <ThrowOnError extends boolean = false>(
+    options?: Options<ReadLibrariesData, ThrowOnError>,
+): RequestResult<ReadLibrariesResponses, unknown, ThrowOnError, "data"> =>
+    (options?.client ?? client).get<ReadLibrariesResponses, unknown, ThrowOnError, "data">({
         responseStyle: "data",
         security: [{ scheme: "bearer", type: "http" }],
         url: "/libraries/",
@@ -999,19 +818,17 @@ export const readLibrariesLibrariesGet = <ThrowOnError extends boolean = false>(
 /**
  * Read subpaths a library can be configured to use as a home
  */
-export const readLibraryHomeSubpathsLibrariesHomeSubpathsGet = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetData, ThrowOnError>,
+export const readLibraryHomeSubpaths = <ThrowOnError extends boolean = false>(
+    options: Options<ReadLibraryHomeSubpathsData, ThrowOnError>,
 ): RequestResult<
-    ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetResponses,
-    ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetErrors,
+    ReadLibraryHomeSubpathsResponses,
+    ReadLibraryHomeSubpathsErrors,
     ThrowOnError,
     "data"
 > =>
     (options.client ?? client).get<
-        ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetResponses,
-        ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetErrors,
+        ReadLibraryHomeSubpathsResponses,
+        ReadLibraryHomeSubpathsErrors,
         ThrowOnError,
         "data"
     >({
@@ -1024,17 +841,12 @@ export const readLibraryHomeSubpathsLibrariesHomeSubpathsGet = <
 /**
  * Create an empty library owned by the signed in user
  */
-export const createLibraryLibrariesCreatePost = <ThrowOnError extends boolean = false>(
-    options: Options<CreateLibraryLibrariesCreatePostData, ThrowOnError>,
-): RequestResult<
-    CreateLibraryLibrariesCreatePostResponses,
-    CreateLibraryLibrariesCreatePostErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const createLibrary = <ThrowOnError extends boolean = false>(
+    options: Options<CreateLibraryData, ThrowOnError>,
+): RequestResult<CreateLibraryResponses, CreateLibraryErrors, ThrowOnError, "data"> =>
     (options.client ?? client).post<
-        CreateLibraryLibrariesCreatePostResponses,
-        CreateLibraryLibrariesCreatePostErrors,
+        CreateLibraryResponses,
+        CreateLibraryErrors,
         ThrowOnError,
         "data"
     >({
@@ -1051,20 +863,10 @@ export const createLibraryLibrariesCreatePost = <ThrowOnError extends boolean = 
 /**
  * Read a library by its ID
  */
-export const readLibraryLibrariesLibraryIdGet = <ThrowOnError extends boolean = false>(
-    options: Options<ReadLibraryLibrariesLibraryIdGetData, ThrowOnError>,
-): RequestResult<
-    ReadLibraryLibrariesLibraryIdGetResponses,
-    ReadLibraryLibrariesLibraryIdGetErrors,
-    ThrowOnError,
-    "data"
-> =>
-    (options.client ?? client).get<
-        ReadLibraryLibrariesLibraryIdGetResponses,
-        ReadLibraryLibrariesLibraryIdGetErrors,
-        ThrowOnError,
-        "data"
-    >({
+export const readLibrary = <ThrowOnError extends boolean = false>(
+    options: Options<ReadLibraryData, ThrowOnError>,
+): RequestResult<ReadLibraryResponses, ReadLibraryErrors, ThrowOnError, "data"> =>
+    (options.client ?? client).get<ReadLibraryResponses, ReadLibraryErrors, ThrowOnError, "data">({
         responseStyle: "data",
         security: [{ scheme: "bearer", type: "http" }],
         url: "/libraries/{library_id}",
@@ -1074,17 +876,12 @@ export const readLibraryLibrariesLibraryIdGet = <ThrowOnError extends boolean = 
 /**
  * Update a library by its ID
  */
-export const updateLibraryLibrariesLibraryIdPatch = <ThrowOnError extends boolean = false>(
-    options: Options<UpdateLibraryLibrariesLibraryIdPatchData, ThrowOnError>,
-): RequestResult<
-    UpdateLibraryLibrariesLibraryIdPatchResponses,
-    UpdateLibraryLibrariesLibraryIdPatchErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const updateLibrary = <ThrowOnError extends boolean = false>(
+    options: Options<UpdateLibraryData, ThrowOnError>,
+): RequestResult<UpdateLibraryResponses, UpdateLibraryErrors, ThrowOnError, "data"> =>
     (options.client ?? client).patch<
-        UpdateLibraryLibrariesLibraryIdPatchResponses,
-        UpdateLibraryLibrariesLibraryIdPatchErrors,
+        UpdateLibraryResponses,
+        UpdateLibraryErrors,
         ThrowOnError,
         "data"
     >({
@@ -1101,19 +898,17 @@ export const updateLibraryLibrariesLibraryIdPatch = <ThrowOnError extends boolea
 /**
  * Read a library's permissions
  */
-export const readLibraryPermissionsLibrariesLibraryIdPermissionsGet = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<ReadLibraryPermissionsLibrariesLibraryIdPermissionsGetData, ThrowOnError>,
+export const readLibraryPermissions = <ThrowOnError extends boolean = false>(
+    options: Options<ReadLibraryPermissionsData, ThrowOnError>,
 ): RequestResult<
-    ReadLibraryPermissionsLibrariesLibraryIdPermissionsGetResponses,
-    ReadLibraryPermissionsLibrariesLibraryIdPermissionsGetErrors,
+    ReadLibraryPermissionsResponses,
+    ReadLibraryPermissionsErrors,
     ThrowOnError,
     "data"
 > =>
     (options.client ?? client).get<
-        ReadLibraryPermissionsLibrariesLibraryIdPermissionsGetResponses,
-        ReadLibraryPermissionsLibrariesLibraryIdPermissionsGetErrors,
+        ReadLibraryPermissionsResponses,
+        ReadLibraryPermissionsErrors,
         ThrowOnError,
         "data"
     >({
@@ -1126,22 +921,17 @@ export const readLibraryPermissionsLibrariesLibraryIdPermissionsGet = <
 /**
  * Create library permission for a new user
  */
-export const createLibraryPermissionLibrariesLibraryIdPermissionCreatePost = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<
-        CreateLibraryPermissionLibrariesLibraryIdPermissionCreatePostData,
-        ThrowOnError
-    >,
+export const createLibraryPermission = <ThrowOnError extends boolean = false>(
+    options: Options<CreateLibraryPermissionData, ThrowOnError>,
 ): RequestResult<
-    CreateLibraryPermissionLibrariesLibraryIdPermissionCreatePostResponses,
-    CreateLibraryPermissionLibrariesLibraryIdPermissionCreatePostErrors,
+    CreateLibraryPermissionResponses,
+    CreateLibraryPermissionErrors,
     ThrowOnError,
     "data"
 > =>
     (options.client ?? client).post<
-        CreateLibraryPermissionLibrariesLibraryIdPermissionCreatePostResponses,
-        CreateLibraryPermissionLibrariesLibraryIdPermissionCreatePostErrors,
+        CreateLibraryPermissionResponses,
+        CreateLibraryPermissionErrors,
         ThrowOnError,
         "data"
     >({
@@ -1158,22 +948,17 @@ export const createLibraryPermissionLibrariesLibraryIdPermissionCreatePost = <
 /**
  * Delete library permission for one user
  */
-export const deleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDelete = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<
-        DeleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDeleteData,
-        ThrowOnError
-    >,
+export const deleteLibraryPermission = <ThrowOnError extends boolean = false>(
+    options: Options<DeleteLibraryPermissionData, ThrowOnError>,
 ): RequestResult<
-    DeleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDeleteResponses,
-    DeleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDeleteErrors,
+    DeleteLibraryPermissionResponses,
+    DeleteLibraryPermissionErrors,
     ThrowOnError,
     "data"
 > =>
     (options.client ?? client).delete<
-        DeleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDeleteResponses,
-        DeleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDeleteErrors,
+        DeleteLibraryPermissionResponses,
+        DeleteLibraryPermissionErrors,
         ThrowOnError,
         "data"
     >({
@@ -1186,22 +971,17 @@ export const deleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDelete = <
 /**
  * Update library permission for one user
  */
-export const updateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatch = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<
-        UpdateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatchData,
-        ThrowOnError
-    >,
+export const updateLibraryPermission = <ThrowOnError extends boolean = false>(
+    options: Options<UpdateLibraryPermissionData, ThrowOnError>,
 ): RequestResult<
-    UpdateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatchResponses,
-    UpdateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatchErrors,
+    UpdateLibraryPermissionResponses,
+    UpdateLibraryPermissionErrors,
     ThrowOnError,
     "data"
 > =>
     (options.client ?? client).patch<
-        UpdateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatchResponses,
-        UpdateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatchErrors,
+        UpdateLibraryPermissionResponses,
+        UpdateLibraryPermissionErrors,
         ThrowOnError,
         "data"
     >({
@@ -1218,19 +998,17 @@ export const updateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatch = <
 /**
  * Read the ignored resources of a library
  */
-export const readLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGet = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetData, ThrowOnError>,
+export const readLibraryIgnoredResources = <ThrowOnError extends boolean = false>(
+    options: Options<ReadLibraryIgnoredResourcesData, ThrowOnError>,
 ): RequestResult<
-    ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetResponses,
-    ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetErrors,
+    ReadLibraryIgnoredResourcesResponses,
+    ReadLibraryIgnoredResourcesErrors,
     ThrowOnError,
     "data"
 > =>
     (options.client ?? client).get<
-        ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetResponses,
-        ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetErrors,
+        ReadLibraryIgnoredResourcesResponses,
+        ReadLibraryIgnoredResourcesErrors,
         ThrowOnError,
         "data"
     >({
@@ -1243,22 +1021,17 @@ export const readLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGet = <
 /**
  * Delete an ignored resource from a library
  */
-export const deleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDelete = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<
-        DeleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDeleteData,
-        ThrowOnError
-    >,
+export const deleteLibraryIgnoredResource = <ThrowOnError extends boolean = false>(
+    options: Options<DeleteLibraryIgnoredResourceData, ThrowOnError>,
 ): RequestResult<
-    DeleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDeleteResponses,
-    DeleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDeleteErrors,
+    DeleteLibraryIgnoredResourceResponses,
+    DeleteLibraryIgnoredResourceErrors,
     ThrowOnError,
     "data"
 > =>
     (options.client ?? client).delete<
-        DeleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDeleteResponses,
-        DeleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDeleteErrors,
+        DeleteLibraryIgnoredResourceResponses,
+        DeleteLibraryIgnoredResourceErrors,
         ThrowOnError,
         "data"
     >({
@@ -1271,19 +1044,12 @@ export const deleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourc
 /**
  * Delete a song
  */
-export const deleteLibrarySongLibrariesLibraryIdSongsSongIdDelete = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<DeleteLibrarySongLibrariesLibraryIdSongsSongIdDeleteData, ThrowOnError>,
-): RequestResult<
-    DeleteLibrarySongLibrariesLibraryIdSongsSongIdDeleteResponses,
-    DeleteLibrarySongLibrariesLibraryIdSongsSongIdDeleteErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const deleteLibrarySong = <ThrowOnError extends boolean = false>(
+    options: Options<DeleteLibrarySongData, ThrowOnError>,
+): RequestResult<DeleteLibrarySongResponses, DeleteLibrarySongErrors, ThrowOnError, "data"> =>
     (options.client ?? client).delete<
-        DeleteLibrarySongLibrariesLibraryIdSongsSongIdDeleteResponses,
-        DeleteLibrarySongLibrariesLibraryIdSongsSongIdDeleteErrors,
+        DeleteLibrarySongResponses,
+        DeleteLibrarySongErrors,
         ThrowOnError,
         "data"
     >({
@@ -1296,19 +1062,12 @@ export const deleteLibrarySongLibrariesLibraryIdSongsSongIdDelete = <
 /**
  * Read a song
  */
-export const readLibrarySongLibrariesLibraryIdSongsSongIdGet = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<ReadLibrarySongLibrariesLibraryIdSongsSongIdGetData, ThrowOnError>,
-): RequestResult<
-    ReadLibrarySongLibrariesLibraryIdSongsSongIdGetResponses,
-    ReadLibrarySongLibrariesLibraryIdSongsSongIdGetErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const readLibrarySong = <ThrowOnError extends boolean = false>(
+    options: Options<ReadLibrarySongData, ThrowOnError>,
+): RequestResult<ReadLibrarySongResponses, ReadLibrarySongErrors, ThrowOnError, "data"> =>
     (options.client ?? client).get<
-        ReadLibrarySongLibrariesLibraryIdSongsSongIdGetResponses,
-        ReadLibrarySongLibrariesLibraryIdSongsSongIdGetErrors,
+        ReadLibrarySongResponses,
+        ReadLibrarySongErrors,
         ThrowOnError,
         "data"
     >({
@@ -1321,19 +1080,12 @@ export const readLibrarySongLibrariesLibraryIdSongsSongIdGet = <
 /**
  * Update a song
  */
-export const updateLibrarySongLibrariesLibraryIdSongsSongIdPatch = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<UpdateLibrarySongLibrariesLibraryIdSongsSongIdPatchData, ThrowOnError>,
-): RequestResult<
-    UpdateLibrarySongLibrariesLibraryIdSongsSongIdPatchResponses,
-    UpdateLibrarySongLibrariesLibraryIdSongsSongIdPatchErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const updateLibrarySong = <ThrowOnError extends boolean = false>(
+    options: Options<UpdateLibrarySongData, ThrowOnError>,
+): RequestResult<UpdateLibrarySongResponses, UpdateLibrarySongErrors, ThrowOnError, "data"> =>
     (options.client ?? client).patch<
-        UpdateLibrarySongLibrariesLibraryIdSongsSongIdPatchResponses,
-        UpdateLibrarySongLibrariesLibraryIdSongsSongIdPatchErrors,
+        UpdateLibrarySongResponses,
+        UpdateLibrarySongErrors,
         ThrowOnError,
         "data"
     >({
@@ -1350,17 +1102,12 @@ export const updateLibrarySongLibrariesLibraryIdSongsSongIdPatch = <
 /**
  * Read a page of songs in a library
  */
-export const readLibrarySongsLibrariesLibraryIdSongsGet = <ThrowOnError extends boolean = false>(
-    options: Options<ReadLibrarySongsLibrariesLibraryIdSongsGetData, ThrowOnError>,
-): RequestResult<
-    ReadLibrarySongsLibrariesLibraryIdSongsGetResponses,
-    ReadLibrarySongsLibrariesLibraryIdSongsGetErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const readLibrarySongs = <ThrowOnError extends boolean = false>(
+    options: Options<ReadLibrarySongsData, ThrowOnError>,
+): RequestResult<ReadLibrarySongsResponses, ReadLibrarySongsErrors, ThrowOnError, "data"> =>
     (options.client ?? client).get<
-        ReadLibrarySongsLibrariesLibraryIdSongsGetResponses,
-        ReadLibrarySongsLibrariesLibraryIdSongsGetErrors,
+        ReadLibrarySongsResponses,
+        ReadLibrarySongsErrors,
         ThrowOnError,
         "data"
     >({
@@ -1373,17 +1120,12 @@ export const readLibrarySongsLibrariesLibraryIdSongsGet = <ThrowOnError extends 
 /**
  * Ingest new playback events
  */
-export const ingestPlaybackEventsPlaybackEventsIngestPost = <ThrowOnError extends boolean = false>(
-    options: Options<IngestPlaybackEventsPlaybackEventsIngestPostData, ThrowOnError>,
-): RequestResult<
-    IngestPlaybackEventsPlaybackEventsIngestPostResponses,
-    IngestPlaybackEventsPlaybackEventsIngestPostErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const ingestPlaybackEvents = <ThrowOnError extends boolean = false>(
+    options: Options<IngestPlaybackEventsData, ThrowOnError>,
+): RequestResult<IngestPlaybackEventsResponses, IngestPlaybackEventsErrors, ThrowOnError, "data"> =>
     (options.client ?? client).post<
-        IngestPlaybackEventsPlaybackEventsIngestPostResponses,
-        IngestPlaybackEventsPlaybackEventsIngestPostErrors,
+        IngestPlaybackEventsResponses,
+        IngestPlaybackEventsErrors,
         ThrowOnError,
         "data"
     >({
@@ -1400,17 +1142,12 @@ export const ingestPlaybackEventsPlaybackEventsIngestPost = <ThrowOnError extend
 /**
  * Read a page of sources matching the query
  */
-export const readAllSourcesSourcesAllGet = <ThrowOnError extends boolean = false>(
-    options?: Options<ReadAllSourcesSourcesAllGetData, ThrowOnError>,
-): RequestResult<
-    ReadAllSourcesSourcesAllGetResponses,
-    ReadAllSourcesSourcesAllGetErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const readAllSources = <ThrowOnError extends boolean = false>(
+    options?: Options<ReadAllSourcesData, ThrowOnError>,
+): RequestResult<ReadAllSourcesResponses, ReadAllSourcesErrors, ThrowOnError, "data"> =>
     (options?.client ?? client).get<
-        ReadAllSourcesSourcesAllGetResponses,
-        ReadAllSourcesSourcesAllGetErrors,
+        ReadAllSourcesResponses,
+        ReadAllSourcesErrors,
         ThrowOnError,
         "data"
     >({
@@ -1423,17 +1160,12 @@ export const readAllSourcesSourcesAllGet = <ThrowOnError extends boolean = false
 /**
  * Create a source
  */
-export const createSourceSourcesCreatePost = <ThrowOnError extends boolean = false>(
-    options: Options<CreateSourceSourcesCreatePostData, ThrowOnError>,
-): RequestResult<
-    CreateSourceSourcesCreatePostResponses,
-    CreateSourceSourcesCreatePostErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const createSource = <ThrowOnError extends boolean = false>(
+    options: Options<CreateSourceData, ThrowOnError>,
+): RequestResult<CreateSourceResponses, CreateSourceErrors, ThrowOnError, "data"> =>
     (options.client ?? client).post<
-        CreateSourceSourcesCreatePostResponses,
-        CreateSourceSourcesCreatePostErrors,
+        CreateSourceResponses,
+        CreateSourceErrors,
         ThrowOnError,
         "data"
     >({
@@ -1450,17 +1182,12 @@ export const createSourceSourcesCreatePost = <ThrowOnError extends boolean = fal
 /**
  * Delete a source
  */
-export const deleteSourceSourcesSourceIdDelete = <ThrowOnError extends boolean = false>(
-    options: Options<DeleteSourceSourcesSourceIdDeleteData, ThrowOnError>,
-): RequestResult<
-    DeleteSourceSourcesSourceIdDeleteResponses,
-    DeleteSourceSourcesSourceIdDeleteErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const deleteSource = <ThrowOnError extends boolean = false>(
+    options: Options<DeleteSourceData, ThrowOnError>,
+): RequestResult<DeleteSourceResponses, DeleteSourceErrors, ThrowOnError, "data"> =>
     (options.client ?? client).delete<
-        DeleteSourceSourcesSourceIdDeleteResponses,
-        DeleteSourceSourcesSourceIdDeleteErrors,
+        DeleteSourceResponses,
+        DeleteSourceErrors,
         ThrowOnError,
         "data"
     >({
@@ -1473,20 +1200,10 @@ export const deleteSourceSourcesSourceIdDelete = <ThrowOnError extends boolean =
 /**
  * Read a source
  */
-export const readSourceSourcesSourceIdGet = <ThrowOnError extends boolean = false>(
-    options: Options<ReadSourceSourcesSourceIdGetData, ThrowOnError>,
-): RequestResult<
-    ReadSourceSourcesSourceIdGetResponses,
-    ReadSourceSourcesSourceIdGetErrors,
-    ThrowOnError,
-    "data"
-> =>
-    (options.client ?? client).get<
-        ReadSourceSourcesSourceIdGetResponses,
-        ReadSourceSourcesSourceIdGetErrors,
-        ThrowOnError,
-        "data"
-    >({
+export const readSource = <ThrowOnError extends boolean = false>(
+    options: Options<ReadSourceData, ThrowOnError>,
+): RequestResult<ReadSourceResponses, ReadSourceErrors, ThrowOnError, "data"> =>
+    (options.client ?? client).get<ReadSourceResponses, ReadSourceErrors, ThrowOnError, "data">({
         responseStyle: "data",
         security: [{ scheme: "bearer", type: "http" }],
         url: "/sources/{source_id}",
@@ -1496,17 +1213,12 @@ export const readSourceSourcesSourceIdGet = <ThrowOnError extends boolean = fals
 /**
  * Update a source
  */
-export const updateSourceSourcesSourceIdPatch = <ThrowOnError extends boolean = false>(
-    options: Options<UpdateSourceSourcesSourceIdPatchData, ThrowOnError>,
-): RequestResult<
-    UpdateSourceSourcesSourceIdPatchResponses,
-    UpdateSourceSourcesSourceIdPatchErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const updateSource = <ThrowOnError extends boolean = false>(
+    options: Options<UpdateSourceData, ThrowOnError>,
+): RequestResult<UpdateSourceResponses, UpdateSourceErrors, ThrowOnError, "data"> =>
     (options.client ?? client).patch<
-        UpdateSourceSourcesSourceIdPatchResponses,
-        UpdateSourceSourcesSourceIdPatchErrors,
+        UpdateSourceResponses,
+        UpdateSourceErrors,
         ThrowOnError,
         "data"
     >({
@@ -1523,17 +1235,12 @@ export const updateSourceSourcesSourceIdPatch = <ThrowOnError extends boolean = 
 /**
  * Read changes made to sources for syncing
  */
-export const readSourceChangesSourcesChangesGet = <ThrowOnError extends boolean = false>(
-    options: Options<ReadSourceChangesSourcesChangesGetData, ThrowOnError>,
-): RequestResult<
-    ReadSourceChangesSourcesChangesGetResponses,
-    ReadSourceChangesSourcesChangesGetErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const readSourceChanges = <ThrowOnError extends boolean = false>(
+    options: Options<ReadSourceChangesData, ThrowOnError>,
+): RequestResult<ReadSourceChangesResponses, ReadSourceChangesErrors, ThrowOnError, "data"> =>
     (options.client ?? client).get<
-        ReadSourceChangesSourcesChangesGetResponses,
-        ReadSourceChangesSourcesChangesGetErrors,
+        ReadSourceChangesResponses,
+        ReadSourceChangesErrors,
         ThrowOnError,
         "data"
     >({
@@ -1546,17 +1253,12 @@ export const readSourceChangesSourcesChangesGet = <ThrowOnError extends boolean 
 /**
  * Stream the file of a source
  */
-export const streamSourceFileSourcesSourceIdFileGet = <ThrowOnError extends boolean = false>(
-    options: Options<StreamSourceFileSourcesSourceIdFileGetData, ThrowOnError>,
-): RequestResult<
-    StreamSourceFileSourcesSourceIdFileGetResponses,
-    StreamSourceFileSourcesSourceIdFileGetErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const streamSourceFile = <ThrowOnError extends boolean = false>(
+    options: Options<StreamSourceFileData, ThrowOnError>,
+): RequestResult<StreamSourceFileResponses, StreamSourceFileErrors, ThrowOnError, "data"> =>
     (options.client ?? client).get<
-        StreamSourceFileSourcesSourceIdFileGetResponses,
-        StreamSourceFileSourcesSourceIdFileGetErrors,
+        StreamSourceFileResponses,
+        StreamSourceFileErrors,
         ThrowOnError,
         "data"
     >({
@@ -1568,10 +1270,10 @@ export const streamSourceFileSourcesSourceIdFileGet = <ThrowOnError extends bool
 /**
  * Read the signed in user's profile
  */
-export const readMeUsersMeGet = <ThrowOnError extends boolean = false>(
-    options?: Options<ReadMeUsersMeGetData, ThrowOnError>,
-): RequestResult<ReadMeUsersMeGetResponses, unknown, ThrowOnError, "data"> =>
-    (options?.client ?? client).get<ReadMeUsersMeGetResponses, unknown, ThrowOnError, "data">({
+export const readMe = <ThrowOnError extends boolean = false>(
+    options?: Options<ReadMeData, ThrowOnError>,
+): RequestResult<ReadMeResponses, unknown, ThrowOnError, "data"> =>
+    (options?.client ?? client).get<ReadMeResponses, unknown, ThrowOnError, "data">({
         responseStyle: "data",
         security: [{ scheme: "bearer", type: "http" }],
         url: "/users/me",
@@ -1581,15 +1283,10 @@ export const readMeUsersMeGet = <ThrowOnError extends boolean = false>(
 /**
  * Update the signed in user's profile
  */
-export const updateMeUsersMePost = <ThrowOnError extends boolean = false>(
-    options: Options<UpdateMeUsersMePostData, ThrowOnError>,
-): RequestResult<UpdateMeUsersMePostResponses, UpdateMeUsersMePostErrors, ThrowOnError, "data"> =>
-    (options.client ?? client).post<
-        UpdateMeUsersMePostResponses,
-        UpdateMeUsersMePostErrors,
-        ThrowOnError,
-        "data"
-    >({
+export const updateMe = <ThrowOnError extends boolean = false>(
+    options: Options<UpdateMeData, ThrowOnError>,
+): RequestResult<UpdateMeResponses, UpdateMeErrors, ThrowOnError, "data"> =>
+    (options.client ?? client).post<UpdateMeResponses, UpdateMeErrors, ThrowOnError, "data">({
         responseStyle: "data",
         security: [{ scheme: "bearer", type: "http" }],
         url: "/users/me",
@@ -1603,17 +1300,12 @@ export const updateMeUsersMePost = <ThrowOnError extends boolean = false>(
 /**
  * Read a page of the signed in user's notifications
  */
-export const readNotificationsUsersNotificationsGet = <ThrowOnError extends boolean = false>(
-    options?: Options<ReadNotificationsUsersNotificationsGetData, ThrowOnError>,
-): RequestResult<
-    ReadNotificationsUsersNotificationsGetResponses,
-    ReadNotificationsUsersNotificationsGetErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const readNotifications = <ThrowOnError extends boolean = false>(
+    options?: Options<ReadNotificationsData, ThrowOnError>,
+): RequestResult<ReadNotificationsResponses, ReadNotificationsErrors, ThrowOnError, "data"> =>
     (options?.client ?? client).get<
-        ReadNotificationsUsersNotificationsGetResponses,
-        ReadNotificationsUsersNotificationsGetErrors,
+        ReadNotificationsResponses,
+        ReadNotificationsErrors,
         ThrowOnError,
         "data"
     >({
@@ -1626,19 +1318,12 @@ export const readNotificationsUsersNotificationsGet = <ThrowOnError extends bool
 /**
  * Delete a single notification for the signed in user
  */
-export const deleteNotificationUsersNotificationsNotificationIdDelete = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<DeleteNotificationUsersNotificationsNotificationIdDeleteData, ThrowOnError>,
-): RequestResult<
-    DeleteNotificationUsersNotificationsNotificationIdDeleteResponses,
-    DeleteNotificationUsersNotificationsNotificationIdDeleteErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const deleteNotification = <ThrowOnError extends boolean = false>(
+    options: Options<DeleteNotificationData, ThrowOnError>,
+): RequestResult<DeleteNotificationResponses, DeleteNotificationErrors, ThrowOnError, "data"> =>
     (options.client ?? client).delete<
-        DeleteNotificationUsersNotificationsNotificationIdDeleteResponses,
-        DeleteNotificationUsersNotificationsNotificationIdDeleteErrors,
+        DeleteNotificationResponses,
+        DeleteNotificationErrors,
         ThrowOnError,
         "data"
     >({
@@ -1651,19 +1336,12 @@ export const deleteNotificationUsersNotificationsNotificationIdDelete = <
 /**
  * Read a single notification for the signed in user
  */
-export const readNotificationUsersNotificationsNotificationIdGet = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<ReadNotificationUsersNotificationsNotificationIdGetData, ThrowOnError>,
-): RequestResult<
-    ReadNotificationUsersNotificationsNotificationIdGetResponses,
-    ReadNotificationUsersNotificationsNotificationIdGetErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const readNotification = <ThrowOnError extends boolean = false>(
+    options: Options<ReadNotificationData, ThrowOnError>,
+): RequestResult<ReadNotificationResponses, ReadNotificationErrors, ThrowOnError, "data"> =>
     (options.client ?? client).get<
-        ReadNotificationUsersNotificationsNotificationIdGetResponses,
-        ReadNotificationUsersNotificationsNotificationIdGetErrors,
+        ReadNotificationResponses,
+        ReadNotificationErrors,
         ThrowOnError,
         "data"
     >({
@@ -1676,19 +1354,12 @@ export const readNotificationUsersNotificationsNotificationIdGet = <
 /**
  * Update a single notification for the signed in user
  */
-export const updateNotificationUsersNotificationsNotificationIdPatch = <
-    ThrowOnError extends boolean = false,
->(
-    options: Options<UpdateNotificationUsersNotificationsNotificationIdPatchData, ThrowOnError>,
-): RequestResult<
-    UpdateNotificationUsersNotificationsNotificationIdPatchResponses,
-    UpdateNotificationUsersNotificationsNotificationIdPatchErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const updateNotification = <ThrowOnError extends boolean = false>(
+    options: Options<UpdateNotificationData, ThrowOnError>,
+): RequestResult<UpdateNotificationResponses, UpdateNotificationErrors, ThrowOnError, "data"> =>
     (options.client ?? client).patch<
-        UpdateNotificationUsersNotificationsNotificationIdPatchResponses,
-        UpdateNotificationUsersNotificationsNotificationIdPatchErrors,
+        UpdateNotificationResponses,
+        UpdateNotificationErrors,
         ThrowOnError,
         "data"
     >({
@@ -1705,18 +1376,11 @@ export const updateNotificationUsersNotificationsNotificationIdPatch = <
 /**
  * Mark all notifications as read for the signed in user
  */
-export const markAllNotificationsReadUsersNotificationsMarkAllReadPost = <
-    ThrowOnError extends boolean = false,
->(
-    options?: Options<MarkAllNotificationsReadUsersNotificationsMarkAllReadPostData, ThrowOnError>,
-): RequestResult<
-    MarkAllNotificationsReadUsersNotificationsMarkAllReadPostResponses,
-    unknown,
-    ThrowOnError,
-    "data"
-> =>
+export const markAllNotificationsRead = <ThrowOnError extends boolean = false>(
+    options?: Options<MarkAllNotificationsReadData, ThrowOnError>,
+): RequestResult<MarkAllNotificationsReadResponses, unknown, ThrowOnError, "data"> =>
     (options?.client ?? client).post<
-        MarkAllNotificationsReadUsersNotificationsMarkAllReadPostResponses,
+        MarkAllNotificationsReadResponses,
         unknown,
         ThrowOnError,
         "data"
@@ -1730,18 +1394,11 @@ export const markAllNotificationsReadUsersNotificationsMarkAllReadPost = <
 /**
  * Prepare to stream events for the signed in user
  */
-export const streamUserEventsPreflightUsersEventsPreflightPost = <
-    ThrowOnError extends boolean = false,
->(
-    options?: Options<StreamUserEventsPreflightUsersEventsPreflightPostData, ThrowOnError>,
-): RequestResult<
-    StreamUserEventsPreflightUsersEventsPreflightPostResponses,
-    unknown,
-    ThrowOnError,
-    "data"
-> =>
+export const streamUserEventsPreflight = <ThrowOnError extends boolean = false>(
+    options?: Options<StreamUserEventsPreflightData, ThrowOnError>,
+): RequestResult<StreamUserEventsPreflightResponses, unknown, ThrowOnError, "data"> =>
     (options?.client ?? client).post<
-        StreamUserEventsPreflightUsersEventsPreflightPostResponses,
+        StreamUserEventsPreflightResponses,
         unknown,
         ThrowOnError,
         "data"
@@ -1755,15 +1412,10 @@ export const streamUserEventsPreflightUsersEventsPreflightPost = <
 /**
  * Read details about users on this instance
  */
-export const readUsersUsersAllGet = <ThrowOnError extends boolean = false>(
-    options?: Options<ReadUsersUsersAllGetData, ThrowOnError>,
-): RequestResult<ReadUsersUsersAllGetResponses, ReadUsersUsersAllGetErrors, ThrowOnError, "data"> =>
-    (options?.client ?? client).get<
-        ReadUsersUsersAllGetResponses,
-        ReadUsersUsersAllGetErrors,
-        ThrowOnError,
-        "data"
-    >({
+export const readUsers = <ThrowOnError extends boolean = false>(
+    options?: Options<ReadUsersData, ThrowOnError>,
+): RequestResult<ReadUsersResponses, ReadUsersErrors, ThrowOnError, "data"> =>
+    (options?.client ?? client).get<ReadUsersResponses, ReadUsersErrors, ThrowOnError, "data">({
         responseStyle: "data",
         security: [{ scheme: "bearer", type: "http" }],
         url: "/users/all",
@@ -1773,20 +1425,10 @@ export const readUsersUsersAllGet = <ThrowOnError extends boolean = false>(
 /**
  * Read details a users on this instance
  */
-export const readUserUsersAllIdOrUsernameGet = <ThrowOnError extends boolean = false>(
-    options: Options<ReadUserUsersAllIdOrUsernameGetData, ThrowOnError>,
-): RequestResult<
-    ReadUserUsersAllIdOrUsernameGetResponses,
-    ReadUserUsersAllIdOrUsernameGetErrors,
-    ThrowOnError,
-    "data"
-> =>
-    (options.client ?? client).get<
-        ReadUserUsersAllIdOrUsernameGetResponses,
-        ReadUserUsersAllIdOrUsernameGetErrors,
-        ThrowOnError,
-        "data"
-    >({
+export const readUser = <ThrowOnError extends boolean = false>(
+    options: Options<ReadUserData, ThrowOnError>,
+): RequestResult<ReadUserResponses, ReadUserErrors, ThrowOnError, "data"> =>
+    (options.client ?? client).get<ReadUserResponses, ReadUserErrors, ThrowOnError, "data">({
         responseStyle: "data",
         security: [{ scheme: "bearer", type: "http" }],
         url: "/users/all/{id_or_username}",
@@ -1796,17 +1438,12 @@ export const readUserUsersAllIdOrUsernameGet = <ThrowOnError extends boolean = f
 /**
  * Read details about users on this instance, including their scopes
  */
-export const readUsersAdminUsersAdminAllGet = <ThrowOnError extends boolean = false>(
-    options?: Options<ReadUsersAdminUsersAdminAllGetData, ThrowOnError>,
-): RequestResult<
-    ReadUsersAdminUsersAdminAllGetResponses,
-    ReadUsersAdminUsersAdminAllGetErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const readUsersAdmin = <ThrowOnError extends boolean = false>(
+    options?: Options<ReadUsersAdminData, ThrowOnError>,
+): RequestResult<ReadUsersAdminResponses, ReadUsersAdminErrors, ThrowOnError, "data"> =>
     (options?.client ?? client).get<
-        ReadUsersAdminUsersAdminAllGetResponses,
-        ReadUsersAdminUsersAdminAllGetErrors,
+        ReadUsersAdminResponses,
+        ReadUsersAdminErrors,
         ThrowOnError,
         "data"
     >({
@@ -1819,17 +1456,12 @@ export const readUsersAdminUsersAdminAllGet = <ThrowOnError extends boolean = fa
 /**
  * Read details a users on this instance, including their scopes
  */
-export const readUserAdminUsersAdminAllIdOrUsernameGet = <ThrowOnError extends boolean = false>(
-    options: Options<ReadUserAdminUsersAdminAllIdOrUsernameGetData, ThrowOnError>,
-): RequestResult<
-    ReadUserAdminUsersAdminAllIdOrUsernameGetResponses,
-    ReadUserAdminUsersAdminAllIdOrUsernameGetErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const readUserAdmin = <ThrowOnError extends boolean = false>(
+    options: Options<ReadUserAdminData, ThrowOnError>,
+): RequestResult<ReadUserAdminResponses, ReadUserAdminErrors, ThrowOnError, "data"> =>
     (options.client ?? client).get<
-        ReadUserAdminUsersAdminAllIdOrUsernameGetResponses,
-        ReadUserAdminUsersAdminAllIdOrUsernameGetErrors,
+        ReadUserAdminResponses,
+        ReadUserAdminErrors,
         ThrowOnError,
         "data"
     >({
@@ -1842,17 +1474,12 @@ export const readUserAdminUsersAdminAllIdOrUsernameGet = <ThrowOnError extends b
 /**
  * Delete a user on this instance, along with any libraries only they belong to
  */
-export const deleteUserAdminUsersAdminAllUserIdDelete = <ThrowOnError extends boolean = false>(
-    options: Options<DeleteUserAdminUsersAdminAllUserIdDeleteData, ThrowOnError>,
-): RequestResult<
-    DeleteUserAdminUsersAdminAllUserIdDeleteResponses,
-    DeleteUserAdminUsersAdminAllUserIdDeleteErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const deleteUserAdmin = <ThrowOnError extends boolean = false>(
+    options: Options<DeleteUserAdminData, ThrowOnError>,
+): RequestResult<DeleteUserAdminResponses, DeleteUserAdminErrors, ThrowOnError, "data"> =>
     (options.client ?? client).delete<
-        DeleteUserAdminUsersAdminAllUserIdDeleteResponses,
-        DeleteUserAdminUsersAdminAllUserIdDeleteErrors,
+        DeleteUserAdminResponses,
+        DeleteUserAdminErrors,
         ThrowOnError,
         "data"
     >({
@@ -1865,17 +1492,12 @@ export const deleteUserAdminUsersAdminAllUserIdDelete = <ThrowOnError extends bo
 /**
  * Update a user on this instance, including their granted scopes
  */
-export const updateUserAdminUsersAdminAllUserIdPatch = <ThrowOnError extends boolean = false>(
-    options: Options<UpdateUserAdminUsersAdminAllUserIdPatchData, ThrowOnError>,
-): RequestResult<
-    UpdateUserAdminUsersAdminAllUserIdPatchResponses,
-    UpdateUserAdminUsersAdminAllUserIdPatchErrors,
-    ThrowOnError,
-    "data"
-> =>
+export const updateUserAdmin = <ThrowOnError extends boolean = false>(
+    options: Options<UpdateUserAdminData, ThrowOnError>,
+): RequestResult<UpdateUserAdminResponses, UpdateUserAdminErrors, ThrowOnError, "data"> =>
     (options.client ?? client).patch<
-        UpdateUserAdminUsersAdminAllUserIdPatchResponses,
-        UpdateUserAdminUsersAdminAllUserIdPatchErrors,
+        UpdateUserAdminResponses,
+        UpdateUserAdminErrors,
         ThrowOnError,
         "data"
     >({
@@ -1892,20 +1514,10 @@ export const updateUserAdminUsersAdminAllUserIdPatch = <ThrowOnError extends boo
 /**
  * Prepare to read files as the current user
  */
-export const readFilesPreflightUsersFilesPreflightPost = <ThrowOnError extends boolean = false>(
-    options?: Options<ReadFilesPreflightUsersFilesPreflightPostData, ThrowOnError>,
-): RequestResult<
-    ReadFilesPreflightUsersFilesPreflightPostResponses,
-    unknown,
-    ThrowOnError,
-    "data"
-> =>
-    (options?.client ?? client).post<
-        ReadFilesPreflightUsersFilesPreflightPostResponses,
-        unknown,
-        ThrowOnError,
-        "data"
-    >({
+export const readFilesPreflight = <ThrowOnError extends boolean = false>(
+    options?: Options<ReadFilesPreflightData, ThrowOnError>,
+): RequestResult<ReadFilesPreflightResponses, unknown, ThrowOnError, "data"> =>
+    (options?.client ?? client).post<ReadFilesPreflightResponses, unknown, ThrowOnError, "data">({
         responseStyle: "data",
         security: [{ scheme: "bearer", type: "http" }],
         url: "/users/files/preflight",

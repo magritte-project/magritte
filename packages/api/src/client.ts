@@ -1,69 +1,70 @@
+import type { ReadUsersAdminUsersAdminAllGetData } from "../dist"
 import {
-    createArtworkArtworksCreatePost,
-    createLibraryLibrariesCreatePost,
-    createLibraryPermissionLibrariesLibraryIdPermissionCreatePost,
-    createSourceSourcesCreatePost,
-    deleteArtworkArtworksArtworkIdDelete,
-    deleteExtensionExtensionsAvailableExtensionIdDelete,
-    deleteLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdDelete,
-    deleteLibraryArtistLibrariesLibraryIdArtistsArtistIdDelete,
-    deleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDelete,
-    deleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDelete,
-    deleteLibrarySongLibrariesLibraryIdSongsSongIdDelete,
-    deleteNotificationUsersNotificationsNotificationIdDelete,
-    deleteSourceSourcesSourceIdDelete,
-    deleteUserAdminUsersAdminAllUserIdDelete,
-    importExtensionExtensionsAvailableImportPost,
-    ingestExistingSongsLibrariesLibraryIdIngestSongsExistingPost,
-    ingestFilesLibrariesLibraryIdIngestFilesPost,
-    ingestPlaybackEventsPlaybackEventsIngestPost,
-    ingestSongsLibrariesLibraryIdIngestSongsPost,
-    installExtensionExtensionsAvailableExtensionIdInstallPost,
-    markAllNotificationsReadUsersNotificationsMarkAllReadPost,
-    readAllSourcesSourcesAllGet,
-    readAvailableExtensionExtensionsAvailableExtensionIdGet,
-    readAvailableExtensionsExtensionsAvailableGet,
-    readFilesPreflightUsersFilesPreflightPost,
-    readInstalledExtensionsExtensionsInstalledGet,
-    readInstanceStatusStatusGet,
-    readLibrariesLibrariesGet,
-    readLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGet,
-    readLibraryAlbumsLibrariesLibraryIdAlbumsGet,
-    readLibraryArtistLibrariesLibraryIdArtistsArtistIdGet,
-    readLibraryArtistsLibrariesLibraryIdArtistsGet,
-    readLibraryHomeSubpathsLibrariesHomeSubpathsGet,
-    readLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGet,
-    readLibraryLibrariesLibraryIdGet,
-    readLibraryPermissionsLibrariesLibraryIdPermissionsGet,
-    readLibrarySongLibrariesLibraryIdSongsSongIdGet,
-    readLibrarySongsLibrariesLibraryIdSongsGet,
-    readMeUsersMeGet,
-    readNotificationsUsersNotificationsGet,
-    readNotificationUsersNotificationsNotificationIdGet,
-    readSourceChangesSourcesChangesGet,
-    readUserAdminUsersAdminAllIdOrUsernameGet,
-    readUsersAdminUsersAdminAllGet,
-    readUsersUsersAllGet,
-    readUserUsersAllIdOrUsernameGet,
-    requestSyncLibraryLibrariesLibraryIdSyncPost,
-    resetPasswordCompleteResetPasswordCompletePost,
-    resetPasswordResetPasswordPost,
-    signInSignInPost,
-    signUpSignUpPost,
-    streamUserEventsPreflightUsersEventsPreflightPost,
-    uninstallExtensionExtensionsInstalledExtensionIdDelete,
-    updateArtworkArtworksArtworkIdPatch,
-    updateExtensionExtensionsAvailableExtensionIdUpdatePost,
-    updateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatch,
-    updateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatch,
-    updateLibraryLibrariesLibraryIdPatch,
-    updateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatch,
-    updateLibrarySongLibrariesLibraryIdSongsSongIdPatch,
-    updateMeUsersMePost,
-    updateNotificationUsersNotificationsNotificationIdPatch,
-    updateSourceSourcesSourceIdPatch,
-    updateUserAdminUsersAdminAllUserIdPatch,
-    verifyEmailVerifyEmailPost,
+    createArtwork,
+    createLibrary,
+    createLibraryPermission,
+    createSource,
+    deleteArtwork,
+    deleteExtension,
+    deleteLibraryAlbum,
+    deleteLibraryArtist,
+    deleteLibraryIgnoredResource,
+    deleteLibraryPermission,
+    deleteLibrarySong,
+    deleteNotification,
+    deleteSource,
+    deleteUserAdmin,
+    importExtension,
+    ingestExistingSongs,
+    ingestFiles,
+    ingestPlaybackEvents,
+    ingestSongs,
+    installExtension,
+    markAllNotificationsRead,
+    readAllSources,
+    readAvailableExtension,
+    readAvailableExtensions,
+    readFilesPreflight,
+    readInstalledExtensions,
+    readInstanceStatus,
+    readLibraries,
+    readLibrary,
+    readLibraryAlbum,
+    readLibraryAlbums,
+    readLibraryArtist,
+    readLibraryArtists,
+    readLibraryHomeSubpaths,
+    readLibraryIgnoredResources,
+    readLibraryPermissions,
+    readLibrarySong,
+    readLibrarySongs,
+    readMe,
+    readNotification,
+    readNotifications,
+    readSourceChanges,
+    readUser,
+    readUserAdmin,
+    readUsers,
+    readUsersAdmin,
+    requestSyncLibrary,
+    resetPassword,
+    resetPasswordComplete,
+    signIn,
+    signUp,
+    streamUserEventsPreflight,
+    uninstallExtension,
+    updateArtwork,
+    updateExtension,
+    updateLibrary,
+    updateLibraryAlbum,
+    updateLibraryArtist,
+    updateLibraryPermission,
+    updateLibrarySong,
+    updateMe,
+    updateNotification,
+    updateSource,
+    updateUserAdmin,
+    verifyEmail,
     type AlbumRead,
     type AlbumUpdate,
     type ArtistRead,
@@ -71,11 +72,11 @@ import {
     type ArtworkCreate,
     type ArtworkRead,
     type ArtworkUpdate,
-    type BodySignInSignInPost,
+    type BodySignIn,
     type BulkIngestExistingSongs,
     type BulkIngestSongs,
     type CompleteResetPassword,
-    type DeleteLibrarySongLibrariesLibraryIdSongsSongIdDeleteData,
+    type DeleteLibrarySongData,
     type ExtensionImportAdmin,
     type ExtensionRead,
     type IngestPlaybackEvent,
@@ -98,18 +99,17 @@ import {
     type NotificationUpdate,
     type OperationResult,
     type PlaybackEventIngestResult,
-    type ReadAllSourcesSourcesAllGetData,
-    type ReadAvailableExtensionsExtensionsAvailableGetData,
-    type ReadInstalledExtensionsExtensionsInstalledGetData,
-    type ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetData,
-    type ReadLibraryArtistsLibrariesLibraryIdArtistsGetData,
-    type ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetData,
-    type ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetData,
-    type ReadLibrarySongsLibrariesLibraryIdSongsGetData,
-    type ReadNotificationsUsersNotificationsGetData,
-    type ReadSourceChangesSourcesChangesGetData,
-    type ReadUsersAdminUsersAdminAllGetData,
-    type ReadUsersUsersAllGetData,
+    type ReadAllSourcesData,
+    type ReadAvailableExtensionsData,
+    type ReadInstalledExtensionsData,
+    type ReadLibraryAlbumsData,
+    type ReadLibraryArtistsData,
+    type ReadLibraryHomeSubpathsData,
+    type ReadLibraryIgnoredResourcesData,
+    type ReadLibrarySongsData,
+    type ReadNotificationsData,
+    type ReadSourceChangesData,
+    type ReadUsersData,
     type ResetPassword,
     type SignUp,
     type SongRead,
@@ -132,9 +132,7 @@ import {
 import { createClient, type Client } from "./openapi/client"
 import type { UserSessionManager } from "./userSession"
 
-export type ReadLibrarySongsSortBy = NonNullable<
-    ReadLibrarySongsLibrariesLibraryIdSongsGetData["query"]
->["sort_by"]
+export type ReadLibrarySongsSortBy = NonNullable<ReadLibrarySongsData["query"]>["sort_by"]
 
 export type APIClientEvent = { type: "unauthorized" }
 
@@ -218,49 +216,47 @@ export class APIClient {
 
     /** Access the instance status of the API, fetching it if it's not already loaded */
     async instanceStatus(): Promise<InstanceStatusRead> {
-        return await readInstanceStatusStatusGet(this.options)
+        return await readInstanceStatus(this.options)
     }
 
     // -- Root Routes -- //
 
     async signUp(body: SignUp): Promise<UserProfileMeRead> {
-        return await signUpSignUpPost({ ...this.options, body })
+        return await signUp({ ...this.options, body })
     }
 
-    async signIn(body: BodySignInSignInPost): Promise<Token> {
-        return await signInSignInPost({ ...this.options, body })
+    async signIn(body: BodySignIn): Promise<Token> {
+        return await signIn({ ...this.options, body })
     }
 
     async verifyEmail(token: string): Promise<OperationResult> {
-        return await verifyEmailVerifyEmailPost({ ...this.options, query: { token } })
+        return await verifyEmail({ ...this.options, query: { token } })
     }
 
     async resetPassword(body: ResetPassword): Promise<OperationResult> {
-        return await resetPasswordResetPasswordPost({ ...this.options, body })
+        return await resetPassword({ ...this.options, body })
     }
 
     async resetPasswordComplete(body: CompleteResetPassword): Promise<OperationResult> {
-        return await resetPasswordCompleteResetPasswordCompletePost({ ...this.options, body })
+        return await resetPasswordComplete({ ...this.options, body })
     }
 
     // -- User Routes -- //
 
     async readMe(): Promise<UserProfileMeRead> {
-        return await readMeUsersMeGet(this.options)
+        return await readMe(this.options)
     }
 
     async updateMe(body: UserProfileMeUpdate): Promise<UserProfileMeRead> {
-        return await updateMeUsersMePost({ ...this.options, body })
+        return await updateMe({ ...this.options, body })
     }
 
-    async readNotifications(
-        query?: ReadNotificationsUsersNotificationsGetData["query"],
-    ): Promise<NotificationsRead> {
-        return await readNotificationsUsersNotificationsGet({ ...this.options, query })
+    async readNotifications(query?: ReadNotificationsData["query"]): Promise<NotificationsRead> {
+        return await readNotifications({ ...this.options, query })
     }
 
     async readNotification(notification_id: number): Promise<NotificationRead> {
-        return await readNotificationUsersNotificationsNotificationIdGet({
+        return await readNotification({
             ...this.options,
             path: { notification_id },
         })
@@ -270,7 +266,7 @@ export class APIClient {
         notification_id: number,
         body: NotificationUpdate,
     ): Promise<NotificationRead> {
-        return await updateNotificationUsersNotificationsNotificationIdPatch({
+        return await updateNotification({
             ...this.options,
             path: { notification_id },
             body,
@@ -278,33 +274,33 @@ export class APIClient {
     }
 
     async deleteNotification(notification_id: number): Promise<OperationResult> {
-        return await deleteNotificationUsersNotificationsNotificationIdDelete({
+        return await deleteNotification({
             ...this.options,
             path: { notification_id },
         })
     }
 
     async markAllNotificationsRead(): Promise<OperationResult> {
-        return await markAllNotificationsReadUsersNotificationsMarkAllReadPost(this.options)
+        return await markAllNotificationsRead(this.options)
     }
 
     async streamUserEventsPreflight(): Promise<UserEventPreflight> {
-        return await streamUserEventsPreflightUsersEventsPreflightPost(this.options)
+        return await streamUserEventsPreflight(this.options)
     }
 
     async readUser(id_or_username: number | string): Promise<UserProfileRead> {
-        return await readUserUsersAllIdOrUsernameGet({
+        return await readUser({
             ...this.options,
             path: { id_or_username: String(id_or_username) },
         })
     }
 
-    async readAllUsers(query?: ReadUsersUsersAllGetData["query"]): Promise<UserProfilesRead> {
-        return await readUsersUsersAllGet({ ...this.options, query })
+    async readAllUsers(query?: ReadUsersData["query"]): Promise<UserProfilesRead> {
+        return await readUsers({ ...this.options, query })
     }
 
     async readUserAdmin(id_or_username: number | string): Promise<UserAdminRead> {
-        return await readUserAdminUsersAdminAllIdOrUsernameGet({
+        return await readUserAdmin({
             ...this.options,
             path: { id_or_username: String(id_or_username) },
         })
@@ -313,11 +309,11 @@ export class APIClient {
     async readAllUsersAdmin(
         query?: ReadUsersAdminUsersAdminAllGetData["query"],
     ): Promise<UserAdminsRead> {
-        return await readUsersAdminUsersAdminAllGet({ ...this.options, query })
+        return await readUsersAdmin({ ...this.options, query })
     }
 
     async updateUserAdmin(user_id: number, body: UserAdminUpdate): Promise<UserAdminRead> {
-        return await updateUserAdminUsersAdminAllUserIdPatch({
+        return await updateUserAdmin({
             ...this.options,
             path: { user_id },
             body,
@@ -325,34 +321,34 @@ export class APIClient {
     }
 
     async deleteUserAdmin(user_id: number): Promise<OperationResult> {
-        return await deleteUserAdminUsersAdminAllUserIdDelete({
+        return await deleteUserAdmin({
             ...this.options,
             path: { user_id },
         })
     }
 
     async readFilesPreflight(): Promise<UserFileAccessPreflight> {
-        return await readFilesPreflightUsersFilesPreflightPost(this.options)
+        return await readFilesPreflight(this.options)
     }
 
     // -- Library Routes -- //
 
     async readLibraries(): Promise<readonly LibraryRead[]> {
-        return await readLibrariesLibrariesGet(this.options)
+        return await readLibraries(this.options)
     }
 
     async readLibraryHomeSubpaths(
-        query: ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetData["query"],
+        query: ReadLibraryHomeSubpathsData["query"],
     ): Promise<LibraryHomePathRead> {
-        return await readLibraryHomeSubpathsLibrariesHomeSubpathsGet({ ...this.options, query })
+        return await readLibraryHomeSubpaths({ ...this.options, query })
     }
 
     async createLibrary(body: LibraryCreate): Promise<LibraryRead> {
-        return await createLibraryLibrariesCreatePost({ ...this.options, body })
+        return await createLibrary({ ...this.options, body })
     }
 
     async updateLibrary(library_id: number, body: LibraryUpdate): Promise<LibraryRead> {
-        return await updateLibraryLibrariesLibraryIdPatch({
+        return await updateLibrary({
             ...this.options,
             path: { library_id },
             body,
@@ -360,11 +356,11 @@ export class APIClient {
     }
 
     async readLibrary(library_id: number): Promise<LibraryRead> {
-        return await readLibraryLibrariesLibraryIdGet({ ...this.options, path: { library_id } })
+        return await readLibrary({ ...this.options, path: { library_id } })
     }
 
     async readLibraryPermissions(library_id: number): Promise<readonly LibraryPermissionRead[]> {
-        return await readLibraryPermissionsLibrariesLibraryIdPermissionsGet({
+        return await readLibraryPermissions({
             ...this.options,
             path: { library_id },
         })
@@ -374,7 +370,7 @@ export class APIClient {
         library_id: number,
         body: LibraryPermissionCreate,
     ): Promise<LibraryPermissionRead> {
-        return await createLibraryPermissionLibrariesLibraryIdPermissionCreatePost({
+        return await createLibraryPermission({
             ...this.options,
             path: { library_id },
             body,
@@ -386,7 +382,7 @@ export class APIClient {
         user_id: number,
         body: LibraryPermissionUpdate,
     ): Promise<LibraryPermissionRead> {
-        return await updateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatch({
+        return await updateLibraryPermission({
             ...this.options,
             path: { library_id, user_id },
             body,
@@ -394,7 +390,7 @@ export class APIClient {
     }
 
     async deleteLibraryPermission(library_id: number, user_id: number): Promise<OperationResult> {
-        return await deleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDelete({
+        return await deleteLibraryPermission({
             ...this.options,
             path: { library_id, user_id },
         })
@@ -402,9 +398,9 @@ export class APIClient {
 
     async readLibraryIgnoredResources(
         library_id: number,
-        query?: ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetData["query"],
+        query?: ReadLibraryIgnoredResourcesData["query"],
     ): Promise<LibraryMediaReadLibraryIgnoredResourceRead> {
-        return await readLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGet({
+        return await readLibraryIgnoredResources({
             ...this.options,
             path: { library_id },
             query,
@@ -415,7 +411,7 @@ export class APIClient {
         library_id: number,
         ignored_resource_id: number,
     ): Promise<OperationResult> {
-        return await deleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDelete({
+        return await deleteLibraryIgnoredResource({
             ...this.options,
             path: { library_id, ignored_resource_id },
         })
@@ -426,7 +422,7 @@ export class APIClient {
         album_id: number,
         body: AlbumUpdate,
     ): Promise<AlbumRead> {
-        return await updateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatch({
+        return await updateLibraryAlbum({
             ...this.options,
             path: { library_id, album_id },
             body,
@@ -434,14 +430,14 @@ export class APIClient {
     }
 
     async deleteLibraryAlbum(library_id: number, album_id: number): Promise<void> {
-        await deleteLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdDelete({
+        await deleteLibraryAlbum({
             ...this.options,
             path: { library_id, album_id },
         })
     }
 
     async readLibraryAlbum(library_id: number, album_id: number): Promise<AlbumRead> {
-        return await readLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGet({
+        return await readLibraryAlbum({
             ...this.options,
             path: { library_id, album_id },
         })
@@ -449,9 +445,9 @@ export class APIClient {
 
     async readLibraryAlbums(
         library_id: number,
-        query?: ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetData["query"],
+        query?: ReadLibraryAlbumsData["query"],
     ): Promise<LibraryMediaReadAlbumRead> {
-        return await readLibraryAlbumsLibrariesLibraryIdAlbumsGet({
+        return await readLibraryAlbums({
             ...this.options,
             path: { library_id },
             query,
@@ -463,7 +459,7 @@ export class APIClient {
         artist_id: number,
         body: ArtistUpdate,
     ): Promise<ArtistRead> {
-        return await updateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatch({
+        return await updateLibraryArtist({
             ...this.options,
             path: { library_id, artist_id },
             body,
@@ -471,14 +467,14 @@ export class APIClient {
     }
 
     async deleteLibraryArtist(library_id: number, artist_id: number): Promise<void> {
-        await deleteLibraryArtistLibrariesLibraryIdArtistsArtistIdDelete({
+        await deleteLibraryArtist({
             ...this.options,
             path: { library_id, artist_id },
         })
     }
 
     async readLibraryArtist(library_id: number, artist_id: number): Promise<ArtistRead> {
-        return await readLibraryArtistLibrariesLibraryIdArtistsArtistIdGet({
+        return await readLibraryArtist({
             ...this.options,
             path: { library_id, artist_id },
         })
@@ -486,9 +482,9 @@ export class APIClient {
 
     async readLibraryArtists(
         library_id: number,
-        query?: ReadLibraryArtistsLibrariesLibraryIdArtistsGetData["query"],
+        query?: ReadLibraryArtistsData["query"],
     ): Promise<LibraryMediaReadArtistRead> {
-        return await readLibraryArtistsLibrariesLibraryIdArtistsGet({
+        return await readLibraryArtists({
             ...this.options,
             path: { library_id },
             query,
@@ -500,7 +496,7 @@ export class APIClient {
         song_id: number,
         body: SongUpdate,
     ): Promise<SongRead> {
-        return await updateLibrarySongLibrariesLibraryIdSongsSongIdPatch({
+        return await updateLibrarySong({
             ...this.options,
             path: { library_id, song_id },
             body,
@@ -510,9 +506,9 @@ export class APIClient {
     async deleteLibrarySong(
         library_id: number,
         song_id: number,
-        query?: DeleteLibrarySongLibrariesLibraryIdSongsSongIdDeleteData["query"],
+        query?: DeleteLibrarySongData["query"],
     ): Promise<void> {
-        await deleteLibrarySongLibrariesLibraryIdSongsSongIdDelete({
+        await deleteLibrarySong({
             ...this.options,
             path: { library_id, song_id },
             query,
@@ -520,7 +516,7 @@ export class APIClient {
     }
 
     async readLibrarySong(library_id: number, song_id: number): Promise<SongRead> {
-        return await readLibrarySongLibrariesLibraryIdSongsSongIdGet({
+        return await readLibrarySong({
             ...this.options,
             path: { library_id, song_id },
         })
@@ -528,9 +524,9 @@ export class APIClient {
 
     async readLibrarySongs(
         library_id: number,
-        query?: ReadLibrarySongsLibrariesLibraryIdSongsGetData["query"],
+        query?: ReadLibrarySongsData["query"],
     ): Promise<LibraryMediaReadSongRead> {
-        return await readLibrarySongsLibrariesLibraryIdSongsGet({
+        return await readLibrarySongs({
             ...this.options,
             path: { library_id },
             query,
@@ -540,11 +536,11 @@ export class APIClient {
     // -- Artwork Routes -- //
 
     async createArtwork(body: ArtworkCreate): Promise<ArtworkRead> {
-        return await createArtworkArtworksCreatePost({ ...this.options, body })
+        return await createArtwork({ ...this.options, body })
     }
 
     async updateArtwork(artwork_id: number, body: ArtworkUpdate): Promise<ArtworkRead> {
-        return await updateArtworkArtworksArtworkIdPatch({
+        return await updateArtwork({
             ...this.options,
             path: { artwork_id },
             body,
@@ -552,23 +548,21 @@ export class APIClient {
     }
 
     async deleteArtwork(artwork_id: number): Promise<void> {
-        await deleteArtworkArtworksArtworkIdDelete({ ...this.options, path: { artwork_id } })
+        await deleteArtwork({ ...this.options, path: { artwork_id } })
     }
 
     // -- Source Routes -- //
 
-    async readAllSources(
-        query?: ReadAllSourcesSourcesAllGetData["query"],
-    ): Promise<LibraryMediaReadSourceRead> {
-        return await readAllSourcesSourcesAllGet({ ...this.options, query })
+    async readAllSources(query?: ReadAllSourcesData["query"]): Promise<LibraryMediaReadSourceRead> {
+        return await readAllSources({ ...this.options, query })
     }
 
     async createSource(body: SourceCreate): Promise<SourceRead> {
-        return await createSourceSourcesCreatePost({ ...this.options, body })
+        return await createSource({ ...this.options, body })
     }
 
     async updateSource(source_id: number, body: SourceUpdate): Promise<SourceRead> {
-        return await updateSourceSourcesSourceIdPatch({
+        return await updateSource({
             ...this.options,
             path: { source_id },
             body,
@@ -576,19 +570,17 @@ export class APIClient {
     }
 
     async deleteSource(source_id: number): Promise<void> {
-        await deleteSourceSourcesSourceIdDelete({ ...this.options, path: { source_id } })
+        await deleteSource({ ...this.options, path: { source_id } })
     }
 
-    async readSourceChanges(
-        query: ReadSourceChangesSourcesChangesGetData["query"],
-    ): Promise<SourceChangesRead> {
-        return await readSourceChangesSourcesChangesGet({ ...this.options, query })
+    async readSourceChanges(query: ReadSourceChangesData["query"]): Promise<SourceChangesRead> {
+        return await readSourceChanges({ ...this.options, query })
     }
 
     // -- Playback Event Routes -- //
 
     async ingestPlaybackEvents(body: IngestPlaybackEvent[]): Promise<PlaybackEventIngestResult> {
-        return await ingestPlaybackEventsPlaybackEventsIngestPost({
+        return await ingestPlaybackEvents({
             ...this.options,
             body,
         })
@@ -597,7 +589,7 @@ export class APIClient {
     // -- Ingestion Routes -- //
 
     async ingestFiles(library_id: number, files: Array<Blob | File>): Promise<OperationResult> {
-        return await ingestFilesLibrariesLibraryIdIngestFilesPost({
+        return await ingestFiles({
             ...this.options,
             path: { library_id },
             body: { files },
@@ -605,7 +597,7 @@ export class APIClient {
     }
 
     async ingestSongs(library_id: number, body: BulkIngestSongs): Promise<readonly SongRead[]> {
-        return await ingestSongsLibrariesLibraryIdIngestSongsPost({
+        return await ingestSongs({
             ...this.options,
             path: { library_id },
             body,
@@ -616,7 +608,7 @@ export class APIClient {
         library_id: number,
         body: BulkIngestExistingSongs,
     ): Promise<readonly SongRead[]> {
-        return await ingestExistingSongsLibrariesLibraryIdIngestSongsExistingPost({
+        return await ingestExistingSongs({
             ...this.options,
             path: { library_id },
             body,
@@ -624,7 +616,7 @@ export class APIClient {
     }
 
     async requestSyncLibrary(library_id: number): Promise<OperationResult> {
-        return await requestSyncLibraryLibrariesLibraryIdSyncPost({
+        return await requestSyncLibrary({
             ...this.options,
             path: { library_id },
         })
@@ -633,53 +625,53 @@ export class APIClient {
     // -- Extension Routes -- //
 
     async importExtension(body: ExtensionImportAdmin): Promise<OperationResult> {
-        return await importExtensionExtensionsAvailableImportPost({ ...this.options, body })
+        return await importExtension({ ...this.options, body })
     }
 
     async updateExtension(extension_id: number): Promise<OperationResult> {
-        return await updateExtensionExtensionsAvailableExtensionIdUpdatePost({
+        return await updateExtension({
             ...this.options,
             path: { extension_id },
         })
     }
 
     async deleteExtension(extension_id: number): Promise<OperationResult> {
-        return await deleteExtensionExtensionsAvailableExtensionIdDelete({
+        return await deleteExtension({
             ...this.options,
             path: { extension_id },
         })
     }
 
     async readAvailableExtensions(
-        query?: ReadAvailableExtensionsExtensionsAvailableGetData["query"],
+        query?: ReadAvailableExtensionsData["query"],
     ): Promise<LibraryMediaReadExtensionRead> {
-        return await readAvailableExtensionsExtensionsAvailableGet({ ...this.options, query })
+        return await readAvailableExtensions({ ...this.options, query })
     }
 
     async readAvailableExtension(extension_id: number): Promise<ExtensionRead> {
-        return await readAvailableExtensionExtensionsAvailableExtensionIdGet({
+        return await readAvailableExtension({
             ...this.options,
             path: { extension_id },
         })
     }
 
     async installExtension(extension_id: number): Promise<OperationResult> {
-        return await installExtensionExtensionsAvailableExtensionIdInstallPost({
+        return await installExtension({
             ...this.options,
             path: { extension_id },
         })
     }
 
     async uninstallExtension(extension_id: number): Promise<OperationResult> {
-        return await uninstallExtensionExtensionsInstalledExtensionIdDelete({
+        return await uninstallExtension({
             ...this.options,
             path: { extension_id },
         })
     }
 
     async readInstalledExtensions(
-        query?: ReadInstalledExtensionsExtensionsInstalledGetData["query"],
+        query?: ReadInstalledExtensionsData["query"],
     ): Promise<LibraryMediaReadExtensionRead> {
-        return await readInstalledExtensionsExtensionsInstalledGet({ ...this.options, query })
+        return await readInstalledExtensions({ ...this.options, query })
     }
 }

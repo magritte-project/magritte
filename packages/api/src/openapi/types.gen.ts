@@ -163,9 +163,9 @@ export type ArtworkUpdate = {
 }
 
 /**
- * Body_ingest_files_libraries__library_id__ingest_files_post
+ * Body_ingest_files
  */
-export type BodyIngestFilesLibrariesLibraryIdIngestFilesPost = {
+export type BodyIngestFiles = {
     /**
      * Files
      */
@@ -173,9 +173,9 @@ export type BodyIngestFilesLibrariesLibraryIdIngestFilesPost = {
 }
 
 /**
- * Body_sign_in_sign_in_post
+ * Body_sign_in
  */
-export type BodySignInSignInPost = {
+export type BodySignIn = {
     /**
      * Grant Type
      */
@@ -1598,34 +1598,32 @@ export type ValidationError = {
     }
 }
 
-export type CreateArtworkArtworksCreatePostData = {
+export type CreateArtworkData = {
     body: ArtworkCreate
     path?: never
     query?: never
     url: "/artworks/create"
 }
 
-export type CreateArtworkArtworksCreatePostErrors = {
+export type CreateArtworkErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type CreateArtworkArtworksCreatePostError =
-    CreateArtworkArtworksCreatePostErrors[keyof CreateArtworkArtworksCreatePostErrors]
+export type CreateArtworkError = CreateArtworkErrors[keyof CreateArtworkErrors]
 
-export type CreateArtworkArtworksCreatePostResponses = {
+export type CreateArtworkResponses = {
     /**
      * Successful Response
      */
     200: ArtworkRead
 }
 
-export type CreateArtworkArtworksCreatePostResponse =
-    CreateArtworkArtworksCreatePostResponses[keyof CreateArtworkArtworksCreatePostResponses]
+export type CreateArtworkResponse = CreateArtworkResponses[keyof CreateArtworkResponses]
 
-export type DeleteArtworkArtworksArtworkIdDeleteData = {
+export type DeleteArtworkData = {
     body?: never
     path: {
         /**
@@ -1637,24 +1635,23 @@ export type DeleteArtworkArtworksArtworkIdDeleteData = {
     url: "/artworks/{artwork_id}"
 }
 
-export type DeleteArtworkArtworksArtworkIdDeleteErrors = {
+export type DeleteArtworkErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type DeleteArtworkArtworksArtworkIdDeleteError =
-    DeleteArtworkArtworksArtworkIdDeleteErrors[keyof DeleteArtworkArtworksArtworkIdDeleteErrors]
+export type DeleteArtworkError = DeleteArtworkErrors[keyof DeleteArtworkErrors]
 
-export type DeleteArtworkArtworksArtworkIdDeleteResponses = {
+export type DeleteArtworkResponses = {
     /**
      * Successful Response
      */
     200: unknown
 }
 
-export type UpdateArtworkArtworksArtworkIdPatchData = {
+export type UpdateArtworkData = {
     body: ArtworkUpdate
     path: {
         /**
@@ -1666,27 +1663,25 @@ export type UpdateArtworkArtworksArtworkIdPatchData = {
     url: "/artworks/{artwork_id}"
 }
 
-export type UpdateArtworkArtworksArtworkIdPatchErrors = {
+export type UpdateArtworkErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type UpdateArtworkArtworksArtworkIdPatchError =
-    UpdateArtworkArtworksArtworkIdPatchErrors[keyof UpdateArtworkArtworksArtworkIdPatchErrors]
+export type UpdateArtworkError = UpdateArtworkErrors[keyof UpdateArtworkErrors]
 
-export type UpdateArtworkArtworksArtworkIdPatchResponses = {
+export type UpdateArtworkResponses = {
     /**
      * Successful Response
      */
     200: ArtworkRead
 }
 
-export type UpdateArtworkArtworksArtworkIdPatchResponse =
-    UpdateArtworkArtworksArtworkIdPatchResponses[keyof UpdateArtworkArtworksArtworkIdPatchResponses]
+export type UpdateArtworkResponse = UpdateArtworkResponses[keyof UpdateArtworkResponses]
 
-export type ReadArtworkImageArtworksArtworkIdImageGetData = {
+export type ReadArtworkImageData = {
     body?: never
     path: {
         /**
@@ -1705,91 +1700,90 @@ export type ReadArtworkImageArtworksArtworkIdImageGetData = {
     url: "/artworks/{artwork_id}/image"
 }
 
-export type ReadArtworkImageArtworksArtworkIdImageGetErrors = {
+export type ReadArtworkImageErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadArtworkImageArtworksArtworkIdImageGetError =
-    ReadArtworkImageArtworksArtworkIdImageGetErrors[keyof ReadArtworkImageArtworksArtworkIdImageGetErrors]
+export type ReadArtworkImageError = ReadArtworkImageErrors[keyof ReadArtworkImageErrors]
 
-export type ReadArtworkImageArtworksArtworkIdImageGetResponses = {
+export type ReadArtworkImageResponses = {
     /**
      * Successful Response
      */
     200: unknown
 }
 
-export type ReadInstanceStatusStatusGetData = {
+export type ReadInstanceStatusData = {
     body?: never
     path?: never
     query?: never
     url: "/status"
 }
 
-export type ReadInstanceStatusStatusGetResponses = {
+export type ReadInstanceStatusResponses = {
     /**
      * Successful Response
      */
     200: InstanceStatusRead
 }
 
-export type ReadInstanceStatusStatusGetResponse =
-    ReadInstanceStatusStatusGetResponses[keyof ReadInstanceStatusStatusGetResponses]
+export type ReadInstanceStatusResponse =
+    ReadInstanceStatusResponses[keyof ReadInstanceStatusResponses]
 
-export type SignUpSignUpPostData = {
+export type SignUpData = {
     body: SignUp
     path?: never
     query?: never
     url: "/sign-up"
 }
 
-export type SignUpSignUpPostErrors = {
+export type SignUpErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type SignUpSignUpPostError = SignUpSignUpPostErrors[keyof SignUpSignUpPostErrors]
+export type SignUpError = SignUpErrors[keyof SignUpErrors]
 
-export type SignUpSignUpPostResponses = {
+export type SignUpResponses = {
     /**
      * Successful Response
      */
     200: UserProfileMeRead
 }
 
-export type SignUpSignUpPostResponse = SignUpSignUpPostResponses[keyof SignUpSignUpPostResponses]
+export type SignUpResponse = SignUpResponses[keyof SignUpResponses]
 
-export type SignInSignInPostData = {
-    body: BodySignInSignInPost
+export type SignInData = {
+    body: BodySignIn
     path?: never
     query?: never
     url: "/sign-in"
 }
 
-export type SignInSignInPostErrors = {
+export type SignInErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type SignInSignInPostError = SignInSignInPostErrors[keyof SignInSignInPostErrors]
+export type SignInError = SignInErrors[keyof SignInErrors]
 
-export type SignInSignInPostResponses = {
+export type SignInResponses = {
     /**
      * Successful Response
      */
     200: Token
 }
 
-export type SignInSignInPostResponse = SignInSignInPostResponses[keyof SignInSignInPostResponses]
+export type SignInResponse = SignInResponses[keyof SignInResponses]
 
-export type VerifyEmailVerifyEmailPostData = {
+export type VerifyEmailData = {
     body?: never
     path?: never
     query: {
@@ -1803,108 +1797,102 @@ export type VerifyEmailVerifyEmailPostData = {
     url: "/verify-email"
 }
 
-export type VerifyEmailVerifyEmailPostErrors = {
+export type VerifyEmailErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type VerifyEmailVerifyEmailPostError =
-    VerifyEmailVerifyEmailPostErrors[keyof VerifyEmailVerifyEmailPostErrors]
+export type VerifyEmailError = VerifyEmailErrors[keyof VerifyEmailErrors]
 
-export type VerifyEmailVerifyEmailPostResponses = {
+export type VerifyEmailResponses = {
     /**
      * Successful Response
      */
     200: OperationResult
 }
 
-export type VerifyEmailVerifyEmailPostResponse =
-    VerifyEmailVerifyEmailPostResponses[keyof VerifyEmailVerifyEmailPostResponses]
+export type VerifyEmailResponse = VerifyEmailResponses[keyof VerifyEmailResponses]
 
-export type ResetPasswordResetPasswordPostData = {
+export type ResetPasswordData = {
     body: ResetPassword
     path?: never
     query?: never
     url: "/reset-password"
 }
 
-export type ResetPasswordResetPasswordPostErrors = {
+export type ResetPasswordErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ResetPasswordResetPasswordPostError =
-    ResetPasswordResetPasswordPostErrors[keyof ResetPasswordResetPasswordPostErrors]
+export type ResetPasswordError = ResetPasswordErrors[keyof ResetPasswordErrors]
 
-export type ResetPasswordResetPasswordPostResponses = {
+export type ResetPasswordResponses = {
     /**
      * Successful Response
      */
     200: OperationResult
 }
 
-export type ResetPasswordResetPasswordPostResponse =
-    ResetPasswordResetPasswordPostResponses[keyof ResetPasswordResetPasswordPostResponses]
+export type ResetPasswordResponse = ResetPasswordResponses[keyof ResetPasswordResponses]
 
-export type ResetPasswordCompleteResetPasswordCompletePostData = {
+export type ResetPasswordCompleteData = {
     body: CompleteResetPassword
     path?: never
     query?: never
     url: "/reset-password/complete"
 }
 
-export type ResetPasswordCompleteResetPasswordCompletePostErrors = {
+export type ResetPasswordCompleteErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ResetPasswordCompleteResetPasswordCompletePostError =
-    ResetPasswordCompleteResetPasswordCompletePostErrors[keyof ResetPasswordCompleteResetPasswordCompletePostErrors]
+export type ResetPasswordCompleteError =
+    ResetPasswordCompleteErrors[keyof ResetPasswordCompleteErrors]
 
-export type ResetPasswordCompleteResetPasswordCompletePostResponses = {
+export type ResetPasswordCompleteResponses = {
     /**
      * Successful Response
      */
     200: OperationResult
 }
 
-export type ResetPasswordCompleteResetPasswordCompletePostResponse =
-    ResetPasswordCompleteResetPasswordCompletePostResponses[keyof ResetPasswordCompleteResetPasswordCompletePostResponses]
+export type ResetPasswordCompleteResponse =
+    ResetPasswordCompleteResponses[keyof ResetPasswordCompleteResponses]
 
-export type ImportExtensionExtensionsAvailableImportPostData = {
+export type ImportExtensionData = {
     body: ExtensionImportAdmin
     path?: never
     query?: never
     url: "/extensions/available/import"
 }
 
-export type ImportExtensionExtensionsAvailableImportPostErrors = {
+export type ImportExtensionErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ImportExtensionExtensionsAvailableImportPostError =
-    ImportExtensionExtensionsAvailableImportPostErrors[keyof ImportExtensionExtensionsAvailableImportPostErrors]
+export type ImportExtensionError = ImportExtensionErrors[keyof ImportExtensionErrors]
 
-export type ImportExtensionExtensionsAvailableImportPostResponses = {
+export type ImportExtensionResponses = {
     /**
      * Successful Response
      */
     200: OperationResult
 }
 
-export type ImportExtensionExtensionsAvailableImportPostResponse =
-    ImportExtensionExtensionsAvailableImportPostResponses[keyof ImportExtensionExtensionsAvailableImportPostResponses]
+export type ImportExtensionResponse = ImportExtensionResponses[keyof ImportExtensionResponses]
 
-export type UpdateExtensionExtensionsAvailableExtensionIdUpdatePostData = {
+export type UpdateExtensionData = {
     body?: never
     path: {
         /**
@@ -1916,27 +1904,25 @@ export type UpdateExtensionExtensionsAvailableExtensionIdUpdatePostData = {
     url: "/extensions/available/{extension_id}/update"
 }
 
-export type UpdateExtensionExtensionsAvailableExtensionIdUpdatePostErrors = {
+export type UpdateExtensionErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type UpdateExtensionExtensionsAvailableExtensionIdUpdatePostError =
-    UpdateExtensionExtensionsAvailableExtensionIdUpdatePostErrors[keyof UpdateExtensionExtensionsAvailableExtensionIdUpdatePostErrors]
+export type UpdateExtensionError = UpdateExtensionErrors[keyof UpdateExtensionErrors]
 
-export type UpdateExtensionExtensionsAvailableExtensionIdUpdatePostResponses = {
+export type UpdateExtensionResponses = {
     /**
      * Successful Response
      */
     200: OperationResult
 }
 
-export type UpdateExtensionExtensionsAvailableExtensionIdUpdatePostResponse =
-    UpdateExtensionExtensionsAvailableExtensionIdUpdatePostResponses[keyof UpdateExtensionExtensionsAvailableExtensionIdUpdatePostResponses]
+export type UpdateExtensionResponse = UpdateExtensionResponses[keyof UpdateExtensionResponses]
 
-export type DeleteExtensionExtensionsAvailableExtensionIdDeleteData = {
+export type DeleteExtensionData = {
     body?: never
     path: {
         /**
@@ -1948,27 +1934,25 @@ export type DeleteExtensionExtensionsAvailableExtensionIdDeleteData = {
     url: "/extensions/available/{extension_id}"
 }
 
-export type DeleteExtensionExtensionsAvailableExtensionIdDeleteErrors = {
+export type DeleteExtensionErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type DeleteExtensionExtensionsAvailableExtensionIdDeleteError =
-    DeleteExtensionExtensionsAvailableExtensionIdDeleteErrors[keyof DeleteExtensionExtensionsAvailableExtensionIdDeleteErrors]
+export type DeleteExtensionError = DeleteExtensionErrors[keyof DeleteExtensionErrors]
 
-export type DeleteExtensionExtensionsAvailableExtensionIdDeleteResponses = {
+export type DeleteExtensionResponses = {
     /**
      * Successful Response
      */
     200: OperationResult
 }
 
-export type DeleteExtensionExtensionsAvailableExtensionIdDeleteResponse =
-    DeleteExtensionExtensionsAvailableExtensionIdDeleteResponses[keyof DeleteExtensionExtensionsAvailableExtensionIdDeleteResponses]
+export type DeleteExtensionResponse = DeleteExtensionResponses[keyof DeleteExtensionResponses]
 
-export type ReadAvailableExtensionExtensionsAvailableExtensionIdGetData = {
+export type ReadAvailableExtensionData = {
     body?: never
     path: {
         /**
@@ -1980,27 +1964,27 @@ export type ReadAvailableExtensionExtensionsAvailableExtensionIdGetData = {
     url: "/extensions/available/{extension_id}"
 }
 
-export type ReadAvailableExtensionExtensionsAvailableExtensionIdGetErrors = {
+export type ReadAvailableExtensionErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadAvailableExtensionExtensionsAvailableExtensionIdGetError =
-    ReadAvailableExtensionExtensionsAvailableExtensionIdGetErrors[keyof ReadAvailableExtensionExtensionsAvailableExtensionIdGetErrors]
+export type ReadAvailableExtensionError =
+    ReadAvailableExtensionErrors[keyof ReadAvailableExtensionErrors]
 
-export type ReadAvailableExtensionExtensionsAvailableExtensionIdGetResponses = {
+export type ReadAvailableExtensionResponses = {
     /**
      * Successful Response
      */
     200: ExtensionRead
 }
 
-export type ReadAvailableExtensionExtensionsAvailableExtensionIdGetResponse =
-    ReadAvailableExtensionExtensionsAvailableExtensionIdGetResponses[keyof ReadAvailableExtensionExtensionsAvailableExtensionIdGetResponses]
+export type ReadAvailableExtensionResponse =
+    ReadAvailableExtensionResponses[keyof ReadAvailableExtensionResponses]
 
-export type ReadAvailableExtensionsExtensionsAvailableGetData = {
+export type ReadAvailableExtensionsData = {
     body?: never
     path?: never
     query?: {
@@ -2020,27 +2004,27 @@ export type ReadAvailableExtensionsExtensionsAvailableGetData = {
     url: "/extensions/available"
 }
 
-export type ReadAvailableExtensionsExtensionsAvailableGetErrors = {
+export type ReadAvailableExtensionsErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadAvailableExtensionsExtensionsAvailableGetError =
-    ReadAvailableExtensionsExtensionsAvailableGetErrors[keyof ReadAvailableExtensionsExtensionsAvailableGetErrors]
+export type ReadAvailableExtensionsError =
+    ReadAvailableExtensionsErrors[keyof ReadAvailableExtensionsErrors]
 
-export type ReadAvailableExtensionsExtensionsAvailableGetResponses = {
+export type ReadAvailableExtensionsResponses = {
     /**
      * Successful Response
      */
     200: LibraryMediaReadExtensionRead
 }
 
-export type ReadAvailableExtensionsExtensionsAvailableGetResponse =
-    ReadAvailableExtensionsExtensionsAvailableGetResponses[keyof ReadAvailableExtensionsExtensionsAvailableGetResponses]
+export type ReadAvailableExtensionsResponse =
+    ReadAvailableExtensionsResponses[keyof ReadAvailableExtensionsResponses]
 
-export type InstallExtensionExtensionsAvailableExtensionIdInstallPostData = {
+export type InstallExtensionData = {
     body?: never
     path: {
         /**
@@ -2052,27 +2036,25 @@ export type InstallExtensionExtensionsAvailableExtensionIdInstallPostData = {
     url: "/extensions/available/{extension_id}/install"
 }
 
-export type InstallExtensionExtensionsAvailableExtensionIdInstallPostErrors = {
+export type InstallExtensionErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type InstallExtensionExtensionsAvailableExtensionIdInstallPostError =
-    InstallExtensionExtensionsAvailableExtensionIdInstallPostErrors[keyof InstallExtensionExtensionsAvailableExtensionIdInstallPostErrors]
+export type InstallExtensionError = InstallExtensionErrors[keyof InstallExtensionErrors]
 
-export type InstallExtensionExtensionsAvailableExtensionIdInstallPostResponses = {
+export type InstallExtensionResponses = {
     /**
      * Successful Response
      */
     200: OperationResult
 }
 
-export type InstallExtensionExtensionsAvailableExtensionIdInstallPostResponse =
-    InstallExtensionExtensionsAvailableExtensionIdInstallPostResponses[keyof InstallExtensionExtensionsAvailableExtensionIdInstallPostResponses]
+export type InstallExtensionResponse = InstallExtensionResponses[keyof InstallExtensionResponses]
 
-export type UninstallExtensionExtensionsInstalledExtensionIdDeleteData = {
+export type UninstallExtensionData = {
     body?: never
     path: {
         /**
@@ -2084,27 +2066,26 @@ export type UninstallExtensionExtensionsInstalledExtensionIdDeleteData = {
     url: "/extensions/installed/{extension_id}"
 }
 
-export type UninstallExtensionExtensionsInstalledExtensionIdDeleteErrors = {
+export type UninstallExtensionErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type UninstallExtensionExtensionsInstalledExtensionIdDeleteError =
-    UninstallExtensionExtensionsInstalledExtensionIdDeleteErrors[keyof UninstallExtensionExtensionsInstalledExtensionIdDeleteErrors]
+export type UninstallExtensionError = UninstallExtensionErrors[keyof UninstallExtensionErrors]
 
-export type UninstallExtensionExtensionsInstalledExtensionIdDeleteResponses = {
+export type UninstallExtensionResponses = {
     /**
      * Successful Response
      */
     200: OperationResult
 }
 
-export type UninstallExtensionExtensionsInstalledExtensionIdDeleteResponse =
-    UninstallExtensionExtensionsInstalledExtensionIdDeleteResponses[keyof UninstallExtensionExtensionsInstalledExtensionIdDeleteResponses]
+export type UninstallExtensionResponse =
+    UninstallExtensionResponses[keyof UninstallExtensionResponses]
 
-export type ReadInstalledExtensionsExtensionsInstalledGetData = {
+export type ReadInstalledExtensionsData = {
     body?: never
     path?: never
     query?: {
@@ -2124,27 +2105,27 @@ export type ReadInstalledExtensionsExtensionsInstalledGetData = {
     url: "/extensions/installed"
 }
 
-export type ReadInstalledExtensionsExtensionsInstalledGetErrors = {
+export type ReadInstalledExtensionsErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadInstalledExtensionsExtensionsInstalledGetError =
-    ReadInstalledExtensionsExtensionsInstalledGetErrors[keyof ReadInstalledExtensionsExtensionsInstalledGetErrors]
+export type ReadInstalledExtensionsError =
+    ReadInstalledExtensionsErrors[keyof ReadInstalledExtensionsErrors]
 
-export type ReadInstalledExtensionsExtensionsInstalledGetResponses = {
+export type ReadInstalledExtensionsResponses = {
     /**
      * Successful Response
      */
     200: LibraryMediaReadExtensionRead
 }
 
-export type ReadInstalledExtensionsExtensionsInstalledGetResponse =
-    ReadInstalledExtensionsExtensionsInstalledGetResponses[keyof ReadInstalledExtensionsExtensionsInstalledGetResponses]
+export type ReadInstalledExtensionsResponse =
+    ReadInstalledExtensionsResponses[keyof ReadInstalledExtensionsResponses]
 
-export type DeleteLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdDeleteData = {
+export type DeleteLibraryAlbumData = {
     body?: never
     path: {
         /**
@@ -2160,24 +2141,23 @@ export type DeleteLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdDeleteData = {
     url: "/libraries/{library_id}/albums/{album_id}"
 }
 
-export type DeleteLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdDeleteErrors = {
+export type DeleteLibraryAlbumErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type DeleteLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdDeleteError =
-    DeleteLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdDeleteErrors[keyof DeleteLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdDeleteErrors]
+export type DeleteLibraryAlbumError = DeleteLibraryAlbumErrors[keyof DeleteLibraryAlbumErrors]
 
-export type DeleteLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdDeleteResponses = {
+export type DeleteLibraryAlbumResponses = {
     /**
      * Successful Response
      */
     200: unknown
 }
 
-export type ReadLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGetData = {
+export type ReadLibraryAlbumData = {
     body?: never
     path: {
         /**
@@ -2193,27 +2173,25 @@ export type ReadLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGetData = {
     url: "/libraries/{library_id}/albums/{album_id}"
 }
 
-export type ReadLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGetErrors = {
+export type ReadLibraryAlbumErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGetError =
-    ReadLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGetErrors[keyof ReadLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGetErrors]
+export type ReadLibraryAlbumError = ReadLibraryAlbumErrors[keyof ReadLibraryAlbumErrors]
 
-export type ReadLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGetResponses = {
+export type ReadLibraryAlbumResponses = {
     /**
      * Successful Response
      */
     200: AlbumRead
 }
 
-export type ReadLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGetResponse =
-    ReadLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGetResponses[keyof ReadLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdGetResponses]
+export type ReadLibraryAlbumResponse = ReadLibraryAlbumResponses[keyof ReadLibraryAlbumResponses]
 
-export type UpdateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatchData = {
+export type UpdateLibraryAlbumData = {
     body: AlbumUpdate
     path: {
         /**
@@ -2229,27 +2207,26 @@ export type UpdateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatchData = {
     url: "/libraries/{library_id}/albums/{album_id}"
 }
 
-export type UpdateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatchErrors = {
+export type UpdateLibraryAlbumErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type UpdateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatchError =
-    UpdateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatchErrors[keyof UpdateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatchErrors]
+export type UpdateLibraryAlbumError = UpdateLibraryAlbumErrors[keyof UpdateLibraryAlbumErrors]
 
-export type UpdateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatchResponses = {
+export type UpdateLibraryAlbumResponses = {
     /**
      * Successful Response
      */
     200: AlbumRead
 }
 
-export type UpdateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatchResponse =
-    UpdateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatchResponses[keyof UpdateLibraryAlbumLibrariesLibraryIdAlbumsAlbumIdPatchResponses]
+export type UpdateLibraryAlbumResponse =
+    UpdateLibraryAlbumResponses[keyof UpdateLibraryAlbumResponses]
 
-export type ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetData = {
+export type ReadLibraryAlbumsData = {
     body?: never
     path: {
         /**
@@ -2286,27 +2263,25 @@ export type ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetData = {
     url: "/libraries/{library_id}/albums"
 }
 
-export type ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetErrors = {
+export type ReadLibraryAlbumsErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetError =
-    ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetErrors[keyof ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetErrors]
+export type ReadLibraryAlbumsError = ReadLibraryAlbumsErrors[keyof ReadLibraryAlbumsErrors]
 
-export type ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetResponses = {
+export type ReadLibraryAlbumsResponses = {
     /**
      * Successful Response
      */
     200: LibraryMediaReadAlbumRead
 }
 
-export type ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetResponse =
-    ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetResponses[keyof ReadLibraryAlbumsLibrariesLibraryIdAlbumsGetResponses]
+export type ReadLibraryAlbumsResponse = ReadLibraryAlbumsResponses[keyof ReadLibraryAlbumsResponses]
 
-export type DeleteLibraryArtistLibrariesLibraryIdArtistsArtistIdDeleteData = {
+export type DeleteLibraryArtistData = {
     body?: never
     path: {
         /**
@@ -2322,24 +2297,23 @@ export type DeleteLibraryArtistLibrariesLibraryIdArtistsArtistIdDeleteData = {
     url: "/libraries/{library_id}/artists/{artist_id}"
 }
 
-export type DeleteLibraryArtistLibrariesLibraryIdArtistsArtistIdDeleteErrors = {
+export type DeleteLibraryArtistErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type DeleteLibraryArtistLibrariesLibraryIdArtistsArtistIdDeleteError =
-    DeleteLibraryArtistLibrariesLibraryIdArtistsArtistIdDeleteErrors[keyof DeleteLibraryArtistLibrariesLibraryIdArtistsArtistIdDeleteErrors]
+export type DeleteLibraryArtistError = DeleteLibraryArtistErrors[keyof DeleteLibraryArtistErrors]
 
-export type DeleteLibraryArtistLibrariesLibraryIdArtistsArtistIdDeleteResponses = {
+export type DeleteLibraryArtistResponses = {
     /**
      * Successful Response
      */
     200: unknown
 }
 
-export type ReadLibraryArtistLibrariesLibraryIdArtistsArtistIdGetData = {
+export type ReadLibraryArtistData = {
     body?: never
     path: {
         /**
@@ -2355,27 +2329,25 @@ export type ReadLibraryArtistLibrariesLibraryIdArtistsArtistIdGetData = {
     url: "/libraries/{library_id}/artists/{artist_id}"
 }
 
-export type ReadLibraryArtistLibrariesLibraryIdArtistsArtistIdGetErrors = {
+export type ReadLibraryArtistErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadLibraryArtistLibrariesLibraryIdArtistsArtistIdGetError =
-    ReadLibraryArtistLibrariesLibraryIdArtistsArtistIdGetErrors[keyof ReadLibraryArtistLibrariesLibraryIdArtistsArtistIdGetErrors]
+export type ReadLibraryArtistError = ReadLibraryArtistErrors[keyof ReadLibraryArtistErrors]
 
-export type ReadLibraryArtistLibrariesLibraryIdArtistsArtistIdGetResponses = {
+export type ReadLibraryArtistResponses = {
     /**
      * Successful Response
      */
     200: ArtistRead
 }
 
-export type ReadLibraryArtistLibrariesLibraryIdArtistsArtistIdGetResponse =
-    ReadLibraryArtistLibrariesLibraryIdArtistsArtistIdGetResponses[keyof ReadLibraryArtistLibrariesLibraryIdArtistsArtistIdGetResponses]
+export type ReadLibraryArtistResponse = ReadLibraryArtistResponses[keyof ReadLibraryArtistResponses]
 
-export type UpdateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatchData = {
+export type UpdateLibraryArtistData = {
     body: ArtistUpdate
     path: {
         /**
@@ -2391,27 +2363,26 @@ export type UpdateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatchData = {
     url: "/libraries/{library_id}/artists/{artist_id}"
 }
 
-export type UpdateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatchErrors = {
+export type UpdateLibraryArtistErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type UpdateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatchError =
-    UpdateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatchErrors[keyof UpdateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatchErrors]
+export type UpdateLibraryArtistError = UpdateLibraryArtistErrors[keyof UpdateLibraryArtistErrors]
 
-export type UpdateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatchResponses = {
+export type UpdateLibraryArtistResponses = {
     /**
      * Successful Response
      */
     200: ArtistRead
 }
 
-export type UpdateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatchResponse =
-    UpdateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatchResponses[keyof UpdateLibraryArtistLibrariesLibraryIdArtistsArtistIdPatchResponses]
+export type UpdateLibraryArtistResponse =
+    UpdateLibraryArtistResponses[keyof UpdateLibraryArtistResponses]
 
-export type ReadLibraryArtistsLibrariesLibraryIdArtistsGetData = {
+export type ReadLibraryArtistsData = {
     body?: never
     path: {
         /**
@@ -2442,28 +2413,27 @@ export type ReadLibraryArtistsLibrariesLibraryIdArtistsGetData = {
     url: "/libraries/{library_id}/artists"
 }
 
-export type ReadLibraryArtistsLibrariesLibraryIdArtistsGetErrors = {
+export type ReadLibraryArtistsErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadLibraryArtistsLibrariesLibraryIdArtistsGetError =
-    ReadLibraryArtistsLibrariesLibraryIdArtistsGetErrors[keyof ReadLibraryArtistsLibrariesLibraryIdArtistsGetErrors]
+export type ReadLibraryArtistsError = ReadLibraryArtistsErrors[keyof ReadLibraryArtistsErrors]
 
-export type ReadLibraryArtistsLibrariesLibraryIdArtistsGetResponses = {
+export type ReadLibraryArtistsResponses = {
     /**
      * Successful Response
      */
     200: LibraryMediaReadArtistRead
 }
 
-export type ReadLibraryArtistsLibrariesLibraryIdArtistsGetResponse =
-    ReadLibraryArtistsLibrariesLibraryIdArtistsGetResponses[keyof ReadLibraryArtistsLibrariesLibraryIdArtistsGetResponses]
+export type ReadLibraryArtistsResponse =
+    ReadLibraryArtistsResponses[keyof ReadLibraryArtistsResponses]
 
-export type IngestFilesLibrariesLibraryIdIngestFilesPostData = {
-    body: BodyIngestFilesLibrariesLibraryIdIngestFilesPost
+export type IngestFilesData = {
+    body: BodyIngestFiles
     path: {
         /**
          * Library Id
@@ -2474,27 +2444,25 @@ export type IngestFilesLibrariesLibraryIdIngestFilesPostData = {
     url: "/libraries/{library_id}/ingest/files"
 }
 
-export type IngestFilesLibrariesLibraryIdIngestFilesPostErrors = {
+export type IngestFilesErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type IngestFilesLibrariesLibraryIdIngestFilesPostError =
-    IngestFilesLibrariesLibraryIdIngestFilesPostErrors[keyof IngestFilesLibrariesLibraryIdIngestFilesPostErrors]
+export type IngestFilesError = IngestFilesErrors[keyof IngestFilesErrors]
 
-export type IngestFilesLibrariesLibraryIdIngestFilesPostResponses = {
+export type IngestFilesResponses = {
     /**
      * Successful Response
      */
     200: OperationResult
 }
 
-export type IngestFilesLibrariesLibraryIdIngestFilesPostResponse =
-    IngestFilesLibrariesLibraryIdIngestFilesPostResponses[keyof IngestFilesLibrariesLibraryIdIngestFilesPostResponses]
+export type IngestFilesResponse = IngestFilesResponses[keyof IngestFilesResponses]
 
-export type IngestSongsLibrariesLibraryIdIngestSongsPostData = {
+export type IngestSongsData = {
     body: BulkIngestSongs
     path: {
         /**
@@ -2506,29 +2474,27 @@ export type IngestSongsLibrariesLibraryIdIngestSongsPostData = {
     url: "/libraries/{library_id}/ingest/songs"
 }
 
-export type IngestSongsLibrariesLibraryIdIngestSongsPostErrors = {
+export type IngestSongsErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type IngestSongsLibrariesLibraryIdIngestSongsPostError =
-    IngestSongsLibrariesLibraryIdIngestSongsPostErrors[keyof IngestSongsLibrariesLibraryIdIngestSongsPostErrors]
+export type IngestSongsError = IngestSongsErrors[keyof IngestSongsErrors]
 
-export type IngestSongsLibrariesLibraryIdIngestSongsPostResponses = {
+export type IngestSongsResponses = {
     /**
-     * Response Ingest Songs Libraries  Library Id  Ingest Songs Post
+     * Response Ingest Songs
      *
      * Successful Response
      */
     200: Array<SongRead>
 }
 
-export type IngestSongsLibrariesLibraryIdIngestSongsPostResponse =
-    IngestSongsLibrariesLibraryIdIngestSongsPostResponses[keyof IngestSongsLibrariesLibraryIdIngestSongsPostResponses]
+export type IngestSongsResponse = IngestSongsResponses[keyof IngestSongsResponses]
 
-export type IngestExistingSongsLibrariesLibraryIdIngestSongsExistingPostData = {
+export type IngestExistingSongsData = {
     body: BulkIngestExistingSongs
     path: {
         /**
@@ -2540,29 +2506,28 @@ export type IngestExistingSongsLibrariesLibraryIdIngestSongsExistingPostData = {
     url: "/libraries/{library_id}/ingest/songs/existing"
 }
 
-export type IngestExistingSongsLibrariesLibraryIdIngestSongsExistingPostErrors = {
+export type IngestExistingSongsErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type IngestExistingSongsLibrariesLibraryIdIngestSongsExistingPostError =
-    IngestExistingSongsLibrariesLibraryIdIngestSongsExistingPostErrors[keyof IngestExistingSongsLibrariesLibraryIdIngestSongsExistingPostErrors]
+export type IngestExistingSongsError = IngestExistingSongsErrors[keyof IngestExistingSongsErrors]
 
-export type IngestExistingSongsLibrariesLibraryIdIngestSongsExistingPostResponses = {
+export type IngestExistingSongsResponses = {
     /**
-     * Response Ingest Existing Songs Libraries  Library Id  Ingest Songs Existing Post
+     * Response Ingest Existing Songs
      *
      * Successful Response
      */
     200: Array<SongRead>
 }
 
-export type IngestExistingSongsLibrariesLibraryIdIngestSongsExistingPostResponse =
-    IngestExistingSongsLibrariesLibraryIdIngestSongsExistingPostResponses[keyof IngestExistingSongsLibrariesLibraryIdIngestSongsExistingPostResponses]
+export type IngestExistingSongsResponse =
+    IngestExistingSongsResponses[keyof IngestExistingSongsResponses]
 
-export type RequestSyncLibraryLibrariesLibraryIdSyncPostData = {
+export type RequestSyncLibraryData = {
     body?: never
     path: {
         /**
@@ -2574,46 +2539,44 @@ export type RequestSyncLibraryLibrariesLibraryIdSyncPostData = {
     url: "/libraries/{library_id}/sync"
 }
 
-export type RequestSyncLibraryLibrariesLibraryIdSyncPostErrors = {
+export type RequestSyncLibraryErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type RequestSyncLibraryLibrariesLibraryIdSyncPostError =
-    RequestSyncLibraryLibrariesLibraryIdSyncPostErrors[keyof RequestSyncLibraryLibrariesLibraryIdSyncPostErrors]
+export type RequestSyncLibraryError = RequestSyncLibraryErrors[keyof RequestSyncLibraryErrors]
 
-export type RequestSyncLibraryLibrariesLibraryIdSyncPostResponses = {
+export type RequestSyncLibraryResponses = {
     /**
      * Successful Response
      */
     200: OperationResult
 }
 
-export type RequestSyncLibraryLibrariesLibraryIdSyncPostResponse =
-    RequestSyncLibraryLibrariesLibraryIdSyncPostResponses[keyof RequestSyncLibraryLibrariesLibraryIdSyncPostResponses]
+export type RequestSyncLibraryResponse =
+    RequestSyncLibraryResponses[keyof RequestSyncLibraryResponses]
 
-export type ReadLibrariesLibrariesGetData = {
+export type ReadLibrariesData = {
     body?: never
     path?: never
     query?: never
     url: "/libraries/"
 }
 
-export type ReadLibrariesLibrariesGetResponses = {
+export type ReadLibrariesResponses = {
     /**
-     * Response Read Libraries Libraries  Get
+     * Response Read Libraries
      *
      * Successful Response
      */
     200: Array<LibraryRead>
 }
 
-export type ReadLibrariesLibrariesGetResponse =
-    ReadLibrariesLibrariesGetResponses[keyof ReadLibrariesLibrariesGetResponses]
+export type ReadLibrariesResponse = ReadLibrariesResponses[keyof ReadLibrariesResponses]
 
-export type ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetData = {
+export type ReadLibraryHomeSubpathsData = {
     body?: never
     path?: never
     query: {
@@ -2625,54 +2588,52 @@ export type ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetData = {
     url: "/libraries/home-subpaths"
 }
 
-export type ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetErrors = {
+export type ReadLibraryHomeSubpathsErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetError =
-    ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetErrors[keyof ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetErrors]
+export type ReadLibraryHomeSubpathsError =
+    ReadLibraryHomeSubpathsErrors[keyof ReadLibraryHomeSubpathsErrors]
 
-export type ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetResponses = {
+export type ReadLibraryHomeSubpathsResponses = {
     /**
      * Successful Response
      */
     200: LibraryHomePathRead
 }
 
-export type ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetResponse =
-    ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetResponses[keyof ReadLibraryHomeSubpathsLibrariesHomeSubpathsGetResponses]
+export type ReadLibraryHomeSubpathsResponse =
+    ReadLibraryHomeSubpathsResponses[keyof ReadLibraryHomeSubpathsResponses]
 
-export type CreateLibraryLibrariesCreatePostData = {
+export type CreateLibraryData = {
     body: LibraryCreate
     path?: never
     query?: never
     url: "/libraries/create"
 }
 
-export type CreateLibraryLibrariesCreatePostErrors = {
+export type CreateLibraryErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type CreateLibraryLibrariesCreatePostError =
-    CreateLibraryLibrariesCreatePostErrors[keyof CreateLibraryLibrariesCreatePostErrors]
+export type CreateLibraryError = CreateLibraryErrors[keyof CreateLibraryErrors]
 
-export type CreateLibraryLibrariesCreatePostResponses = {
+export type CreateLibraryResponses = {
     /**
      * Successful Response
      */
     200: LibraryRead
 }
 
-export type CreateLibraryLibrariesCreatePostResponse =
-    CreateLibraryLibrariesCreatePostResponses[keyof CreateLibraryLibrariesCreatePostResponses]
+export type CreateLibraryResponse = CreateLibraryResponses[keyof CreateLibraryResponses]
 
-export type ReadLibraryLibrariesLibraryIdGetData = {
+export type ReadLibraryData = {
     body?: never
     path: {
         /**
@@ -2684,27 +2645,25 @@ export type ReadLibraryLibrariesLibraryIdGetData = {
     url: "/libraries/{library_id}"
 }
 
-export type ReadLibraryLibrariesLibraryIdGetErrors = {
+export type ReadLibraryErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadLibraryLibrariesLibraryIdGetError =
-    ReadLibraryLibrariesLibraryIdGetErrors[keyof ReadLibraryLibrariesLibraryIdGetErrors]
+export type ReadLibraryError = ReadLibraryErrors[keyof ReadLibraryErrors]
 
-export type ReadLibraryLibrariesLibraryIdGetResponses = {
+export type ReadLibraryResponses = {
     /**
      * Successful Response
      */
     200: LibraryRead
 }
 
-export type ReadLibraryLibrariesLibraryIdGetResponse =
-    ReadLibraryLibrariesLibraryIdGetResponses[keyof ReadLibraryLibrariesLibraryIdGetResponses]
+export type ReadLibraryResponse = ReadLibraryResponses[keyof ReadLibraryResponses]
 
-export type UpdateLibraryLibrariesLibraryIdPatchData = {
+export type UpdateLibraryData = {
     body: LibraryUpdate
     path: {
         /**
@@ -2716,27 +2675,25 @@ export type UpdateLibraryLibrariesLibraryIdPatchData = {
     url: "/libraries/{library_id}"
 }
 
-export type UpdateLibraryLibrariesLibraryIdPatchErrors = {
+export type UpdateLibraryErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type UpdateLibraryLibrariesLibraryIdPatchError =
-    UpdateLibraryLibrariesLibraryIdPatchErrors[keyof UpdateLibraryLibrariesLibraryIdPatchErrors]
+export type UpdateLibraryError = UpdateLibraryErrors[keyof UpdateLibraryErrors]
 
-export type UpdateLibraryLibrariesLibraryIdPatchResponses = {
+export type UpdateLibraryResponses = {
     /**
      * Successful Response
      */
     200: LibraryRead
 }
 
-export type UpdateLibraryLibrariesLibraryIdPatchResponse =
-    UpdateLibraryLibrariesLibraryIdPatchResponses[keyof UpdateLibraryLibrariesLibraryIdPatchResponses]
+export type UpdateLibraryResponse = UpdateLibraryResponses[keyof UpdateLibraryResponses]
 
-export type ReadLibraryPermissionsLibrariesLibraryIdPermissionsGetData = {
+export type ReadLibraryPermissionsData = {
     body?: never
     path: {
         /**
@@ -2748,29 +2705,29 @@ export type ReadLibraryPermissionsLibrariesLibraryIdPermissionsGetData = {
     url: "/libraries/{library_id}/permissions"
 }
 
-export type ReadLibraryPermissionsLibrariesLibraryIdPermissionsGetErrors = {
+export type ReadLibraryPermissionsErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadLibraryPermissionsLibrariesLibraryIdPermissionsGetError =
-    ReadLibraryPermissionsLibrariesLibraryIdPermissionsGetErrors[keyof ReadLibraryPermissionsLibrariesLibraryIdPermissionsGetErrors]
+export type ReadLibraryPermissionsError =
+    ReadLibraryPermissionsErrors[keyof ReadLibraryPermissionsErrors]
 
-export type ReadLibraryPermissionsLibrariesLibraryIdPermissionsGetResponses = {
+export type ReadLibraryPermissionsResponses = {
     /**
-     * Response Read Library Permissions Libraries  Library Id  Permissions Get
+     * Response Read Library Permissions
      *
      * Successful Response
      */
     200: Array<LibraryPermissionRead>
 }
 
-export type ReadLibraryPermissionsLibrariesLibraryIdPermissionsGetResponse =
-    ReadLibraryPermissionsLibrariesLibraryIdPermissionsGetResponses[keyof ReadLibraryPermissionsLibrariesLibraryIdPermissionsGetResponses]
+export type ReadLibraryPermissionsResponse =
+    ReadLibraryPermissionsResponses[keyof ReadLibraryPermissionsResponses]
 
-export type CreateLibraryPermissionLibrariesLibraryIdPermissionCreatePostData = {
+export type CreateLibraryPermissionData = {
     body: LibraryPermissionCreate
     path: {
         /**
@@ -2782,27 +2739,27 @@ export type CreateLibraryPermissionLibrariesLibraryIdPermissionCreatePostData = 
     url: "/libraries/{library_id}/permission/create"
 }
 
-export type CreateLibraryPermissionLibrariesLibraryIdPermissionCreatePostErrors = {
+export type CreateLibraryPermissionErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type CreateLibraryPermissionLibrariesLibraryIdPermissionCreatePostError =
-    CreateLibraryPermissionLibrariesLibraryIdPermissionCreatePostErrors[keyof CreateLibraryPermissionLibrariesLibraryIdPermissionCreatePostErrors]
+export type CreateLibraryPermissionError =
+    CreateLibraryPermissionErrors[keyof CreateLibraryPermissionErrors]
 
-export type CreateLibraryPermissionLibrariesLibraryIdPermissionCreatePostResponses = {
+export type CreateLibraryPermissionResponses = {
     /**
      * Successful Response
      */
     200: LibraryPermissionRead
 }
 
-export type CreateLibraryPermissionLibrariesLibraryIdPermissionCreatePostResponse =
-    CreateLibraryPermissionLibrariesLibraryIdPermissionCreatePostResponses[keyof CreateLibraryPermissionLibrariesLibraryIdPermissionCreatePostResponses]
+export type CreateLibraryPermissionResponse =
+    CreateLibraryPermissionResponses[keyof CreateLibraryPermissionResponses]
 
-export type DeleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDeleteData = {
+export type DeleteLibraryPermissionData = {
     body?: never
     path: {
         /**
@@ -2818,27 +2775,27 @@ export type DeleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDeleteData 
     url: "/libraries/{library_id}/permission/{user_id}"
 }
 
-export type DeleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDeleteErrors = {
+export type DeleteLibraryPermissionErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type DeleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDeleteError =
-    DeleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDeleteErrors[keyof DeleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDeleteErrors]
+export type DeleteLibraryPermissionError =
+    DeleteLibraryPermissionErrors[keyof DeleteLibraryPermissionErrors]
 
-export type DeleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDeleteResponses = {
+export type DeleteLibraryPermissionResponses = {
     /**
      * Successful Response
      */
     200: OperationResult
 }
 
-export type DeleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDeleteResponse =
-    DeleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDeleteResponses[keyof DeleteLibraryPermissionLibrariesLibraryIdPermissionUserIdDeleteResponses]
+export type DeleteLibraryPermissionResponse =
+    DeleteLibraryPermissionResponses[keyof DeleteLibraryPermissionResponses]
 
-export type UpdateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatchData = {
+export type UpdateLibraryPermissionData = {
     body: LibraryPermissionUpdate
     path: {
         /**
@@ -2854,27 +2811,27 @@ export type UpdateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatchData =
     url: "/libraries/{library_id}/permission/{user_id}"
 }
 
-export type UpdateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatchErrors = {
+export type UpdateLibraryPermissionErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type UpdateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatchError =
-    UpdateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatchErrors[keyof UpdateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatchErrors]
+export type UpdateLibraryPermissionError =
+    UpdateLibraryPermissionErrors[keyof UpdateLibraryPermissionErrors]
 
-export type UpdateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatchResponses = {
+export type UpdateLibraryPermissionResponses = {
     /**
      * Successful Response
      */
     200: LibraryPermissionRead
 }
 
-export type UpdateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatchResponse =
-    UpdateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatchResponses[keyof UpdateLibraryPermissionLibrariesLibraryIdPermissionUserIdPatchResponses]
+export type UpdateLibraryPermissionResponse =
+    UpdateLibraryPermissionResponses[keyof UpdateLibraryPermissionResponses]
 
-export type ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetData = {
+export type ReadLibraryIgnoredResourcesData = {
     body?: never
     path: {
         /**
@@ -2895,27 +2852,27 @@ export type ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetData = {
     url: "/libraries/{library_id}/ignored"
 }
 
-export type ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetErrors = {
+export type ReadLibraryIgnoredResourcesErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetError =
-    ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetErrors[keyof ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetErrors]
+export type ReadLibraryIgnoredResourcesError =
+    ReadLibraryIgnoredResourcesErrors[keyof ReadLibraryIgnoredResourcesErrors]
 
-export type ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetResponses = {
+export type ReadLibraryIgnoredResourcesResponses = {
     /**
      * Successful Response
      */
     200: LibraryMediaReadLibraryIgnoredResourceRead
 }
 
-export type ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetResponse =
-    ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetResponses[keyof ReadLibraryIgnoredResourcesLibrariesLibraryIdIgnoredGetResponses]
+export type ReadLibraryIgnoredResourcesResponse =
+    ReadLibraryIgnoredResourcesResponses[keyof ReadLibraryIgnoredResourcesResponses]
 
-export type DeleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDeleteData = {
+export type DeleteLibraryIgnoredResourceData = {
     body?: never
     path: {
         /**
@@ -2931,28 +2888,27 @@ export type DeleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResource
     url: "/libraries/{library_id}/ignored/{ignored_resource_id}"
 }
 
-export type DeleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDeleteErrors = {
+export type DeleteLibraryIgnoredResourceErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type DeleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDeleteError =
-    DeleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDeleteErrors[keyof DeleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDeleteErrors]
+export type DeleteLibraryIgnoredResourceError =
+    DeleteLibraryIgnoredResourceErrors[keyof DeleteLibraryIgnoredResourceErrors]
 
-export type DeleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDeleteResponses =
-    {
-        /**
-         * Successful Response
-         */
-        200: OperationResult
-    }
+export type DeleteLibraryIgnoredResourceResponses = {
+    /**
+     * Successful Response
+     */
+    200: OperationResult
+}
 
-export type DeleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDeleteResponse =
-    DeleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDeleteResponses[keyof DeleteLibraryIgnoredResourceLibrariesLibraryIdIgnoredIgnoredResourceIdDeleteResponses]
+export type DeleteLibraryIgnoredResourceResponse =
+    DeleteLibraryIgnoredResourceResponses[keyof DeleteLibraryIgnoredResourceResponses]
 
-export type DeleteLibrarySongLibrariesLibraryIdSongsSongIdDeleteData = {
+export type DeleteLibrarySongData = {
     body?: never
     path: {
         /**
@@ -2973,24 +2929,23 @@ export type DeleteLibrarySongLibrariesLibraryIdSongsSongIdDeleteData = {
     url: "/libraries/{library_id}/songs/{song_id}"
 }
 
-export type DeleteLibrarySongLibrariesLibraryIdSongsSongIdDeleteErrors = {
+export type DeleteLibrarySongErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type DeleteLibrarySongLibrariesLibraryIdSongsSongIdDeleteError =
-    DeleteLibrarySongLibrariesLibraryIdSongsSongIdDeleteErrors[keyof DeleteLibrarySongLibrariesLibraryIdSongsSongIdDeleteErrors]
+export type DeleteLibrarySongError = DeleteLibrarySongErrors[keyof DeleteLibrarySongErrors]
 
-export type DeleteLibrarySongLibrariesLibraryIdSongsSongIdDeleteResponses = {
+export type DeleteLibrarySongResponses = {
     /**
      * Successful Response
      */
     200: unknown
 }
 
-export type ReadLibrarySongLibrariesLibraryIdSongsSongIdGetData = {
+export type ReadLibrarySongData = {
     body?: never
     path: {
         /**
@@ -3006,27 +2961,25 @@ export type ReadLibrarySongLibrariesLibraryIdSongsSongIdGetData = {
     url: "/libraries/{library_id}/songs/{song_id}"
 }
 
-export type ReadLibrarySongLibrariesLibraryIdSongsSongIdGetErrors = {
+export type ReadLibrarySongErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadLibrarySongLibrariesLibraryIdSongsSongIdGetError =
-    ReadLibrarySongLibrariesLibraryIdSongsSongIdGetErrors[keyof ReadLibrarySongLibrariesLibraryIdSongsSongIdGetErrors]
+export type ReadLibrarySongError = ReadLibrarySongErrors[keyof ReadLibrarySongErrors]
 
-export type ReadLibrarySongLibrariesLibraryIdSongsSongIdGetResponses = {
+export type ReadLibrarySongResponses = {
     /**
      * Successful Response
      */
     200: SongRead
 }
 
-export type ReadLibrarySongLibrariesLibraryIdSongsSongIdGetResponse =
-    ReadLibrarySongLibrariesLibraryIdSongsSongIdGetResponses[keyof ReadLibrarySongLibrariesLibraryIdSongsSongIdGetResponses]
+export type ReadLibrarySongResponse = ReadLibrarySongResponses[keyof ReadLibrarySongResponses]
 
-export type UpdateLibrarySongLibrariesLibraryIdSongsSongIdPatchData = {
+export type UpdateLibrarySongData = {
     body: SongUpdate
     path: {
         /**
@@ -3042,27 +2995,25 @@ export type UpdateLibrarySongLibrariesLibraryIdSongsSongIdPatchData = {
     url: "/libraries/{library_id}/songs/{song_id}"
 }
 
-export type UpdateLibrarySongLibrariesLibraryIdSongsSongIdPatchErrors = {
+export type UpdateLibrarySongErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type UpdateLibrarySongLibrariesLibraryIdSongsSongIdPatchError =
-    UpdateLibrarySongLibrariesLibraryIdSongsSongIdPatchErrors[keyof UpdateLibrarySongLibrariesLibraryIdSongsSongIdPatchErrors]
+export type UpdateLibrarySongError = UpdateLibrarySongErrors[keyof UpdateLibrarySongErrors]
 
-export type UpdateLibrarySongLibrariesLibraryIdSongsSongIdPatchResponses = {
+export type UpdateLibrarySongResponses = {
     /**
      * Successful Response
      */
     200: SongRead
 }
 
-export type UpdateLibrarySongLibrariesLibraryIdSongsSongIdPatchResponse =
-    UpdateLibrarySongLibrariesLibraryIdSongsSongIdPatchResponses[keyof UpdateLibrarySongLibrariesLibraryIdSongsSongIdPatchResponses]
+export type UpdateLibrarySongResponse = UpdateLibrarySongResponses[keyof UpdateLibrarySongResponses]
 
-export type ReadLibrarySongsLibrariesLibraryIdSongsGetData = {
+export type ReadLibrarySongsData = {
     body?: never
     path: {
         /**
@@ -3140,27 +3091,25 @@ export type ReadLibrarySongsLibrariesLibraryIdSongsGetData = {
     url: "/libraries/{library_id}/songs"
 }
 
-export type ReadLibrarySongsLibrariesLibraryIdSongsGetErrors = {
+export type ReadLibrarySongsErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadLibrarySongsLibrariesLibraryIdSongsGetError =
-    ReadLibrarySongsLibrariesLibraryIdSongsGetErrors[keyof ReadLibrarySongsLibrariesLibraryIdSongsGetErrors]
+export type ReadLibrarySongsError = ReadLibrarySongsErrors[keyof ReadLibrarySongsErrors]
 
-export type ReadLibrarySongsLibrariesLibraryIdSongsGetResponses = {
+export type ReadLibrarySongsResponses = {
     /**
      * Successful Response
      */
     200: LibraryMediaReadSongRead
 }
 
-export type ReadLibrarySongsLibrariesLibraryIdSongsGetResponse =
-    ReadLibrarySongsLibrariesLibraryIdSongsGetResponses[keyof ReadLibrarySongsLibrariesLibraryIdSongsGetResponses]
+export type ReadLibrarySongsResponse = ReadLibrarySongsResponses[keyof ReadLibrarySongsResponses]
 
-export type IngestPlaybackEventsPlaybackEventsIngestPostData = {
+export type IngestPlaybackEventsData = {
     /**
      * Ingestable Events
      *
@@ -3172,27 +3121,26 @@ export type IngestPlaybackEventsPlaybackEventsIngestPostData = {
     url: "/playback-events/ingest"
 }
 
-export type IngestPlaybackEventsPlaybackEventsIngestPostErrors = {
+export type IngestPlaybackEventsErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type IngestPlaybackEventsPlaybackEventsIngestPostError =
-    IngestPlaybackEventsPlaybackEventsIngestPostErrors[keyof IngestPlaybackEventsPlaybackEventsIngestPostErrors]
+export type IngestPlaybackEventsError = IngestPlaybackEventsErrors[keyof IngestPlaybackEventsErrors]
 
-export type IngestPlaybackEventsPlaybackEventsIngestPostResponses = {
+export type IngestPlaybackEventsResponses = {
     /**
      * Successful Response
      */
     200: PlaybackEventIngestResult
 }
 
-export type IngestPlaybackEventsPlaybackEventsIngestPostResponse =
-    IngestPlaybackEventsPlaybackEventsIngestPostResponses[keyof IngestPlaybackEventsPlaybackEventsIngestPostResponses]
+export type IngestPlaybackEventsResponse =
+    IngestPlaybackEventsResponses[keyof IngestPlaybackEventsResponses]
 
-export type ReadAllSourcesSourcesAllGetData = {
+export type ReadAllSourcesData = {
     body?: never
     path?: never
     query?: {
@@ -3224,54 +3172,50 @@ export type ReadAllSourcesSourcesAllGetData = {
     url: "/sources/all"
 }
 
-export type ReadAllSourcesSourcesAllGetErrors = {
+export type ReadAllSourcesErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadAllSourcesSourcesAllGetError =
-    ReadAllSourcesSourcesAllGetErrors[keyof ReadAllSourcesSourcesAllGetErrors]
+export type ReadAllSourcesError = ReadAllSourcesErrors[keyof ReadAllSourcesErrors]
 
-export type ReadAllSourcesSourcesAllGetResponses = {
+export type ReadAllSourcesResponses = {
     /**
      * Successful Response
      */
     200: LibraryMediaReadSourceRead
 }
 
-export type ReadAllSourcesSourcesAllGetResponse =
-    ReadAllSourcesSourcesAllGetResponses[keyof ReadAllSourcesSourcesAllGetResponses]
+export type ReadAllSourcesResponse = ReadAllSourcesResponses[keyof ReadAllSourcesResponses]
 
-export type CreateSourceSourcesCreatePostData = {
+export type CreateSourceData = {
     body: SourceCreate
     path?: never
     query?: never
     url: "/sources/create"
 }
 
-export type CreateSourceSourcesCreatePostErrors = {
+export type CreateSourceErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type CreateSourceSourcesCreatePostError =
-    CreateSourceSourcesCreatePostErrors[keyof CreateSourceSourcesCreatePostErrors]
+export type CreateSourceError = CreateSourceErrors[keyof CreateSourceErrors]
 
-export type CreateSourceSourcesCreatePostResponses = {
+export type CreateSourceResponses = {
     /**
      * Successful Response
      */
     200: SourceRead
 }
 
-export type CreateSourceSourcesCreatePostResponse =
-    CreateSourceSourcesCreatePostResponses[keyof CreateSourceSourcesCreatePostResponses]
+export type CreateSourceResponse = CreateSourceResponses[keyof CreateSourceResponses]
 
-export type DeleteSourceSourcesSourceIdDeleteData = {
+export type DeleteSourceData = {
     body?: never
     path: {
         /**
@@ -3283,24 +3227,23 @@ export type DeleteSourceSourcesSourceIdDeleteData = {
     url: "/sources/{source_id}"
 }
 
-export type DeleteSourceSourcesSourceIdDeleteErrors = {
+export type DeleteSourceErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type DeleteSourceSourcesSourceIdDeleteError =
-    DeleteSourceSourcesSourceIdDeleteErrors[keyof DeleteSourceSourcesSourceIdDeleteErrors]
+export type DeleteSourceError = DeleteSourceErrors[keyof DeleteSourceErrors]
 
-export type DeleteSourceSourcesSourceIdDeleteResponses = {
+export type DeleteSourceResponses = {
     /**
      * Successful Response
      */
     200: unknown
 }
 
-export type ReadSourceSourcesSourceIdGetData = {
+export type ReadSourceData = {
     body?: never
     path: {
         /**
@@ -3312,27 +3255,25 @@ export type ReadSourceSourcesSourceIdGetData = {
     url: "/sources/{source_id}"
 }
 
-export type ReadSourceSourcesSourceIdGetErrors = {
+export type ReadSourceErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadSourceSourcesSourceIdGetError =
-    ReadSourceSourcesSourceIdGetErrors[keyof ReadSourceSourcesSourceIdGetErrors]
+export type ReadSourceError = ReadSourceErrors[keyof ReadSourceErrors]
 
-export type ReadSourceSourcesSourceIdGetResponses = {
+export type ReadSourceResponses = {
     /**
      * Successful Response
      */
     200: SourceRead
 }
 
-export type ReadSourceSourcesSourceIdGetResponse =
-    ReadSourceSourcesSourceIdGetResponses[keyof ReadSourceSourcesSourceIdGetResponses]
+export type ReadSourceResponse = ReadSourceResponses[keyof ReadSourceResponses]
 
-export type UpdateSourceSourcesSourceIdPatchData = {
+export type UpdateSourceData = {
     body: SourceUpdate
     path: {
         /**
@@ -3344,27 +3285,25 @@ export type UpdateSourceSourcesSourceIdPatchData = {
     url: "/sources/{source_id}"
 }
 
-export type UpdateSourceSourcesSourceIdPatchErrors = {
+export type UpdateSourceErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type UpdateSourceSourcesSourceIdPatchError =
-    UpdateSourceSourcesSourceIdPatchErrors[keyof UpdateSourceSourcesSourceIdPatchErrors]
+export type UpdateSourceError = UpdateSourceErrors[keyof UpdateSourceErrors]
 
-export type UpdateSourceSourcesSourceIdPatchResponses = {
+export type UpdateSourceResponses = {
     /**
      * Successful Response
      */
     200: SourceRead
 }
 
-export type UpdateSourceSourcesSourceIdPatchResponse =
-    UpdateSourceSourcesSourceIdPatchResponses[keyof UpdateSourceSourcesSourceIdPatchResponses]
+export type UpdateSourceResponse = UpdateSourceResponses[keyof UpdateSourceResponses]
 
-export type ReadSourceChangesSourcesChangesGetData = {
+export type ReadSourceChangesData = {
     body?: never
     path?: never
     query: {
@@ -3380,27 +3319,25 @@ export type ReadSourceChangesSourcesChangesGetData = {
     url: "/sources/changes"
 }
 
-export type ReadSourceChangesSourcesChangesGetErrors = {
+export type ReadSourceChangesErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadSourceChangesSourcesChangesGetError =
-    ReadSourceChangesSourcesChangesGetErrors[keyof ReadSourceChangesSourcesChangesGetErrors]
+export type ReadSourceChangesError = ReadSourceChangesErrors[keyof ReadSourceChangesErrors]
 
-export type ReadSourceChangesSourcesChangesGetResponses = {
+export type ReadSourceChangesResponses = {
     /**
      * Successful Response
      */
     200: SourceChangesRead
 }
 
-export type ReadSourceChangesSourcesChangesGetResponse =
-    ReadSourceChangesSourcesChangesGetResponses[keyof ReadSourceChangesSourcesChangesGetResponses]
+export type ReadSourceChangesResponse = ReadSourceChangesResponses[keyof ReadSourceChangesResponses]
 
-export type StreamSourceFileSourcesSourceIdFileGetData = {
+export type StreamSourceFileData = {
     body?: never
     path: {
         /**
@@ -3419,66 +3356,64 @@ export type StreamSourceFileSourcesSourceIdFileGetData = {
     url: "/sources/{source_id}/file"
 }
 
-export type StreamSourceFileSourcesSourceIdFileGetErrors = {
+export type StreamSourceFileErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type StreamSourceFileSourcesSourceIdFileGetError =
-    StreamSourceFileSourcesSourceIdFileGetErrors[keyof StreamSourceFileSourcesSourceIdFileGetErrors]
+export type StreamSourceFileError = StreamSourceFileErrors[keyof StreamSourceFileErrors]
 
-export type StreamSourceFileSourcesSourceIdFileGetResponses = {
+export type StreamSourceFileResponses = {
     /**
      * Successful Response
      */
     200: unknown
 }
 
-export type ReadMeUsersMeGetData = {
+export type ReadMeData = {
     body?: never
     path?: never
     query?: never
     url: "/users/me"
 }
 
-export type ReadMeUsersMeGetResponses = {
+export type ReadMeResponses = {
     /**
      * Successful Response
      */
     200: UserProfileMeRead
 }
 
-export type ReadMeUsersMeGetResponse = ReadMeUsersMeGetResponses[keyof ReadMeUsersMeGetResponses]
+export type ReadMeResponse = ReadMeResponses[keyof ReadMeResponses]
 
-export type UpdateMeUsersMePostData = {
+export type UpdateMeData = {
     body: UserProfileMeUpdate
     path?: never
     query?: never
     url: "/users/me"
 }
 
-export type UpdateMeUsersMePostErrors = {
+export type UpdateMeErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type UpdateMeUsersMePostError = UpdateMeUsersMePostErrors[keyof UpdateMeUsersMePostErrors]
+export type UpdateMeError = UpdateMeErrors[keyof UpdateMeErrors]
 
-export type UpdateMeUsersMePostResponses = {
+export type UpdateMeResponses = {
     /**
      * Successful Response
      */
     200: UserProfileMeRead
 }
 
-export type UpdateMeUsersMePostResponse =
-    UpdateMeUsersMePostResponses[keyof UpdateMeUsersMePostResponses]
+export type UpdateMeResponse = UpdateMeResponses[keyof UpdateMeResponses]
 
-export type ReadNotificationsUsersNotificationsGetData = {
+export type ReadNotificationsData = {
     body?: never
     path?: never
     query?: {
@@ -3498,27 +3433,25 @@ export type ReadNotificationsUsersNotificationsGetData = {
     url: "/users/notifications"
 }
 
-export type ReadNotificationsUsersNotificationsGetErrors = {
+export type ReadNotificationsErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadNotificationsUsersNotificationsGetError =
-    ReadNotificationsUsersNotificationsGetErrors[keyof ReadNotificationsUsersNotificationsGetErrors]
+export type ReadNotificationsError = ReadNotificationsErrors[keyof ReadNotificationsErrors]
 
-export type ReadNotificationsUsersNotificationsGetResponses = {
+export type ReadNotificationsResponses = {
     /**
      * Successful Response
      */
     200: NotificationsRead
 }
 
-export type ReadNotificationsUsersNotificationsGetResponse =
-    ReadNotificationsUsersNotificationsGetResponses[keyof ReadNotificationsUsersNotificationsGetResponses]
+export type ReadNotificationsResponse = ReadNotificationsResponses[keyof ReadNotificationsResponses]
 
-export type DeleteNotificationUsersNotificationsNotificationIdDeleteData = {
+export type DeleteNotificationData = {
     body?: never
     path: {
         /**
@@ -3530,27 +3463,26 @@ export type DeleteNotificationUsersNotificationsNotificationIdDeleteData = {
     url: "/users/notifications/{notification_id}"
 }
 
-export type DeleteNotificationUsersNotificationsNotificationIdDeleteErrors = {
+export type DeleteNotificationErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type DeleteNotificationUsersNotificationsNotificationIdDeleteError =
-    DeleteNotificationUsersNotificationsNotificationIdDeleteErrors[keyof DeleteNotificationUsersNotificationsNotificationIdDeleteErrors]
+export type DeleteNotificationError = DeleteNotificationErrors[keyof DeleteNotificationErrors]
 
-export type DeleteNotificationUsersNotificationsNotificationIdDeleteResponses = {
+export type DeleteNotificationResponses = {
     /**
      * Successful Response
      */
     200: OperationResult
 }
 
-export type DeleteNotificationUsersNotificationsNotificationIdDeleteResponse =
-    DeleteNotificationUsersNotificationsNotificationIdDeleteResponses[keyof DeleteNotificationUsersNotificationsNotificationIdDeleteResponses]
+export type DeleteNotificationResponse =
+    DeleteNotificationResponses[keyof DeleteNotificationResponses]
 
-export type ReadNotificationUsersNotificationsNotificationIdGetData = {
+export type ReadNotificationData = {
     body?: never
     path: {
         /**
@@ -3562,27 +3494,25 @@ export type ReadNotificationUsersNotificationsNotificationIdGetData = {
     url: "/users/notifications/{notification_id}"
 }
 
-export type ReadNotificationUsersNotificationsNotificationIdGetErrors = {
+export type ReadNotificationErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadNotificationUsersNotificationsNotificationIdGetError =
-    ReadNotificationUsersNotificationsNotificationIdGetErrors[keyof ReadNotificationUsersNotificationsNotificationIdGetErrors]
+export type ReadNotificationError = ReadNotificationErrors[keyof ReadNotificationErrors]
 
-export type ReadNotificationUsersNotificationsNotificationIdGetResponses = {
+export type ReadNotificationResponses = {
     /**
      * Successful Response
      */
     200: NotificationRead
 }
 
-export type ReadNotificationUsersNotificationsNotificationIdGetResponse =
-    ReadNotificationUsersNotificationsNotificationIdGetResponses[keyof ReadNotificationUsersNotificationsNotificationIdGetResponses]
+export type ReadNotificationResponse = ReadNotificationResponses[keyof ReadNotificationResponses]
 
-export type UpdateNotificationUsersNotificationsNotificationIdPatchData = {
+export type UpdateNotificationData = {
     body: NotificationUpdate
     path: {
         /**
@@ -3594,61 +3524,60 @@ export type UpdateNotificationUsersNotificationsNotificationIdPatchData = {
     url: "/users/notifications/{notification_id}"
 }
 
-export type UpdateNotificationUsersNotificationsNotificationIdPatchErrors = {
+export type UpdateNotificationErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type UpdateNotificationUsersNotificationsNotificationIdPatchError =
-    UpdateNotificationUsersNotificationsNotificationIdPatchErrors[keyof UpdateNotificationUsersNotificationsNotificationIdPatchErrors]
+export type UpdateNotificationError = UpdateNotificationErrors[keyof UpdateNotificationErrors]
 
-export type UpdateNotificationUsersNotificationsNotificationIdPatchResponses = {
+export type UpdateNotificationResponses = {
     /**
      * Successful Response
      */
     200: NotificationRead
 }
 
-export type UpdateNotificationUsersNotificationsNotificationIdPatchResponse =
-    UpdateNotificationUsersNotificationsNotificationIdPatchResponses[keyof UpdateNotificationUsersNotificationsNotificationIdPatchResponses]
+export type UpdateNotificationResponse =
+    UpdateNotificationResponses[keyof UpdateNotificationResponses]
 
-export type MarkAllNotificationsReadUsersNotificationsMarkAllReadPostData = {
+export type MarkAllNotificationsReadData = {
     body?: never
     path?: never
     query?: never
     url: "/users/notifications/mark-all-read"
 }
 
-export type MarkAllNotificationsReadUsersNotificationsMarkAllReadPostResponses = {
+export type MarkAllNotificationsReadResponses = {
     /**
      * Successful Response
      */
     200: OperationResult
 }
 
-export type MarkAllNotificationsReadUsersNotificationsMarkAllReadPostResponse =
-    MarkAllNotificationsReadUsersNotificationsMarkAllReadPostResponses[keyof MarkAllNotificationsReadUsersNotificationsMarkAllReadPostResponses]
+export type MarkAllNotificationsReadResponse =
+    MarkAllNotificationsReadResponses[keyof MarkAllNotificationsReadResponses]
 
-export type StreamUserEventsPreflightUsersEventsPreflightPostData = {
+export type StreamUserEventsPreflightData = {
     body?: never
     path?: never
     query?: never
     url: "/users/events/preflight"
 }
 
-export type StreamUserEventsPreflightUsersEventsPreflightPostResponses = {
+export type StreamUserEventsPreflightResponses = {
     /**
      * Successful Response
      */
     200: UserEventPreflight
 }
 
-export type StreamUserEventsPreflightUsersEventsPreflightPostResponse =
-    StreamUserEventsPreflightUsersEventsPreflightPostResponses[keyof StreamUserEventsPreflightUsersEventsPreflightPostResponses]
+export type StreamUserEventsPreflightResponse =
+    StreamUserEventsPreflightResponses[keyof StreamUserEventsPreflightResponses]
 
-export type ReadUsersUsersAllGetData = {
+export type ReadUsersData = {
     body?: never
     path?: never
     query?: {
@@ -3674,26 +3603,25 @@ export type ReadUsersUsersAllGetData = {
     url: "/users/all"
 }
 
-export type ReadUsersUsersAllGetErrors = {
+export type ReadUsersErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadUsersUsersAllGetError = ReadUsersUsersAllGetErrors[keyof ReadUsersUsersAllGetErrors]
+export type ReadUsersError = ReadUsersErrors[keyof ReadUsersErrors]
 
-export type ReadUsersUsersAllGetResponses = {
+export type ReadUsersResponses = {
     /**
      * Successful Response
      */
     200: UserProfilesRead
 }
 
-export type ReadUsersUsersAllGetResponse =
-    ReadUsersUsersAllGetResponses[keyof ReadUsersUsersAllGetResponses]
+export type ReadUsersResponse = ReadUsersResponses[keyof ReadUsersResponses]
 
-export type ReadUserUsersAllIdOrUsernameGetData = {
+export type ReadUserData = {
     body?: never
     path: {
         /**
@@ -3705,27 +3633,25 @@ export type ReadUserUsersAllIdOrUsernameGetData = {
     url: "/users/all/{id_or_username}"
 }
 
-export type ReadUserUsersAllIdOrUsernameGetErrors = {
+export type ReadUserErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadUserUsersAllIdOrUsernameGetError =
-    ReadUserUsersAllIdOrUsernameGetErrors[keyof ReadUserUsersAllIdOrUsernameGetErrors]
+export type ReadUserError = ReadUserErrors[keyof ReadUserErrors]
 
-export type ReadUserUsersAllIdOrUsernameGetResponses = {
+export type ReadUserResponses = {
     /**
      * Successful Response
      */
     200: UserProfileRead
 }
 
-export type ReadUserUsersAllIdOrUsernameGetResponse =
-    ReadUserUsersAllIdOrUsernameGetResponses[keyof ReadUserUsersAllIdOrUsernameGetResponses]
+export type ReadUserResponse = ReadUserResponses[keyof ReadUserResponses]
 
-export type ReadUsersAdminUsersAdminAllGetData = {
+export type ReadUsersAdminData = {
     body?: never
     path?: never
     query?: {
@@ -3751,27 +3677,25 @@ export type ReadUsersAdminUsersAdminAllGetData = {
     url: "/users/admin/all"
 }
 
-export type ReadUsersAdminUsersAdminAllGetErrors = {
+export type ReadUsersAdminErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadUsersAdminUsersAdminAllGetError =
-    ReadUsersAdminUsersAdminAllGetErrors[keyof ReadUsersAdminUsersAdminAllGetErrors]
+export type ReadUsersAdminError = ReadUsersAdminErrors[keyof ReadUsersAdminErrors]
 
-export type ReadUsersAdminUsersAdminAllGetResponses = {
+export type ReadUsersAdminResponses = {
     /**
      * Successful Response
      */
     200: UserAdminsRead
 }
 
-export type ReadUsersAdminUsersAdminAllGetResponse =
-    ReadUsersAdminUsersAdminAllGetResponses[keyof ReadUsersAdminUsersAdminAllGetResponses]
+export type ReadUsersAdminResponse = ReadUsersAdminResponses[keyof ReadUsersAdminResponses]
 
-export type ReadUserAdminUsersAdminAllIdOrUsernameGetData = {
+export type ReadUserAdminData = {
     body?: never
     path: {
         /**
@@ -3783,27 +3707,25 @@ export type ReadUserAdminUsersAdminAllIdOrUsernameGetData = {
     url: "/users/admin/all/{id_or_username}"
 }
 
-export type ReadUserAdminUsersAdminAllIdOrUsernameGetErrors = {
+export type ReadUserAdminErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type ReadUserAdminUsersAdminAllIdOrUsernameGetError =
-    ReadUserAdminUsersAdminAllIdOrUsernameGetErrors[keyof ReadUserAdminUsersAdminAllIdOrUsernameGetErrors]
+export type ReadUserAdminError = ReadUserAdminErrors[keyof ReadUserAdminErrors]
 
-export type ReadUserAdminUsersAdminAllIdOrUsernameGetResponses = {
+export type ReadUserAdminResponses = {
     /**
      * Successful Response
      */
     200: UserAdminRead
 }
 
-export type ReadUserAdminUsersAdminAllIdOrUsernameGetResponse =
-    ReadUserAdminUsersAdminAllIdOrUsernameGetResponses[keyof ReadUserAdminUsersAdminAllIdOrUsernameGetResponses]
+export type ReadUserAdminResponse = ReadUserAdminResponses[keyof ReadUserAdminResponses]
 
-export type DeleteUserAdminUsersAdminAllUserIdDeleteData = {
+export type DeleteUserAdminData = {
     body?: never
     path: {
         /**
@@ -3815,27 +3737,25 @@ export type DeleteUserAdminUsersAdminAllUserIdDeleteData = {
     url: "/users/admin/all/{user_id}"
 }
 
-export type DeleteUserAdminUsersAdminAllUserIdDeleteErrors = {
+export type DeleteUserAdminErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type DeleteUserAdminUsersAdminAllUserIdDeleteError =
-    DeleteUserAdminUsersAdminAllUserIdDeleteErrors[keyof DeleteUserAdminUsersAdminAllUserIdDeleteErrors]
+export type DeleteUserAdminError = DeleteUserAdminErrors[keyof DeleteUserAdminErrors]
 
-export type DeleteUserAdminUsersAdminAllUserIdDeleteResponses = {
+export type DeleteUserAdminResponses = {
     /**
      * Successful Response
      */
     200: OperationResult
 }
 
-export type DeleteUserAdminUsersAdminAllUserIdDeleteResponse =
-    DeleteUserAdminUsersAdminAllUserIdDeleteResponses[keyof DeleteUserAdminUsersAdminAllUserIdDeleteResponses]
+export type DeleteUserAdminResponse = DeleteUserAdminResponses[keyof DeleteUserAdminResponses]
 
-export type UpdateUserAdminUsersAdminAllUserIdPatchData = {
+export type UpdateUserAdminData = {
     body: UserAdminUpdate
     path: {
         /**
@@ -3847,39 +3767,37 @@ export type UpdateUserAdminUsersAdminAllUserIdPatchData = {
     url: "/users/admin/all/{user_id}"
 }
 
-export type UpdateUserAdminUsersAdminAllUserIdPatchErrors = {
+export type UpdateUserAdminErrors = {
     /**
      * Validation Error
      */
     422: HttpValidationError
 }
 
-export type UpdateUserAdminUsersAdminAllUserIdPatchError =
-    UpdateUserAdminUsersAdminAllUserIdPatchErrors[keyof UpdateUserAdminUsersAdminAllUserIdPatchErrors]
+export type UpdateUserAdminError = UpdateUserAdminErrors[keyof UpdateUserAdminErrors]
 
-export type UpdateUserAdminUsersAdminAllUserIdPatchResponses = {
+export type UpdateUserAdminResponses = {
     /**
      * Successful Response
      */
     200: UserAdminRead
 }
 
-export type UpdateUserAdminUsersAdminAllUserIdPatchResponse =
-    UpdateUserAdminUsersAdminAllUserIdPatchResponses[keyof UpdateUserAdminUsersAdminAllUserIdPatchResponses]
+export type UpdateUserAdminResponse = UpdateUserAdminResponses[keyof UpdateUserAdminResponses]
 
-export type ReadFilesPreflightUsersFilesPreflightPostData = {
+export type ReadFilesPreflightData = {
     body?: never
     path?: never
     query?: never
     url: "/users/files/preflight"
 }
 
-export type ReadFilesPreflightUsersFilesPreflightPostResponses = {
+export type ReadFilesPreflightResponses = {
     /**
      * Successful Response
      */
     200: UserFileAccessPreflight
 }
 
-export type ReadFilesPreflightUsersFilesPreflightPostResponse =
-    ReadFilesPreflightUsersFilesPreflightPostResponses[keyof ReadFilesPreflightUsersFilesPreflightPostResponses]
+export type ReadFilesPreflightResponse =
+    ReadFilesPreflightResponses[keyof ReadFilesPreflightResponses]

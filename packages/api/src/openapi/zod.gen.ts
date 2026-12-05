@@ -79,16 +79,16 @@ export const ArtworkUpdateSchema = z.object({
 })
 
 /**
- * Body_ingest_files_libraries__library_id__ingest_files_post
+ * Body_ingest_files
  */
-export const BodyIngestFilesLibrariesLibraryIdIngestFilesPostSchema = z.object({
+export const BodyIngestFilesSchema = z.object({
     files: z.array(z.string()),
 })
 
 /**
- * Body_sign_in_sign_in_post
+ * Body_sign_in
  */
-export const BodySignInSignInPostSchema = z.object({
+export const BodySignInSchema = z.object({
     grant_type: z
         .string()
         .regex(/^password$/)

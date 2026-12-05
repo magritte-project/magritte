@@ -1,4 +1,4 @@
-import type { BodySignInSignInPost } from "@magritte/api"
+import type { BodySignIn } from "@magritte/api"
 import { getErrorMessage } from "@magritte/rpc"
 import { useSuspenseQuery } from "@tanstack/react-query"
 import { createFileRoute, redirect } from "@tanstack/react-router"
@@ -45,7 +45,7 @@ export const Route = createFileRoute("/sign-in")({
                 username: "",
                 password: "",
                 scope: "",
-            } satisfies BodySignInSignInPost,
+            } satisfies BodySignIn,
             onSubmit: async ({ value }) => {
                 try {
                     const token = await signInMutation.mutateAsync(value)

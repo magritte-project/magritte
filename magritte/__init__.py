@@ -5,6 +5,7 @@ from contextlib import asynccontextmanager
 import alembic.command
 from alembic.config import Config
 from fastapi import FastAPI
+from fastapi.routing import APIRoute
 
 from magritte.routes import router
 from magritte.utilities.logging import install_token_redaction
@@ -26,8 +27,13 @@ async def app_lifespan(app: FastAPI):
         yield
 
 
+def custom_generate_unique_id(route: APIRoute) -> str:
+    return route.name
+
+
 app = FastAPI(
     lifespan=app_lifespan,
+    generate_unique_id_function=custom_generate_unique_id,
     description="The API server for a Magritte instance",
 )
 app.include_router(router)

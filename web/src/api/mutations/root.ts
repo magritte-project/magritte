@@ -1,9 +1,4 @@
-import type {
-    BodySignInSignInPost,
-    CompleteResetPassword,
-    ResetPassword,
-    SignUp,
-} from "@magritte/api"
+import type { BodySignIn, CompleteResetPassword, ResetPassword, SignUp } from "@magritte/api"
 import { useMutation } from "@tanstack/react-query"
 
 import useAPI from "@/hooks/apiHook"
@@ -18,7 +13,7 @@ export function useSignUp() {
 export function useSignIn() {
     const { client } = useAPI()
     return useMutation({
-        mutationFn: (body: BodySignInSignInPost) => client.signIn(body),
+        mutationFn: (body: BodySignIn) => client.signIn(body),
     })
 }
 
