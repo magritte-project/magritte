@@ -50,9 +50,14 @@ export default function LibraryAlbumListItem({
                         />
                     }
                 />
-                <span className="text-sm truncate" title={album.title}>
-                    {album.title}
-                </span>
+                <div className="flex flex-col gap-xs">
+                    <span className="text-sm font-bold truncate" title={album.title}>
+                        {album.title}
+                    </span>
+                    <span className="text-xs truncate" title={album.artist_name ?? "--"}>
+                        {album.artist_name ?? "--"}
+                    </span>
+                </div>
             </Link>
         </li>
     )

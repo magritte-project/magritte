@@ -2746,6 +2746,10 @@
                         "anyOf": [{ "type": "integer" }, { "type": "null" }],
                         "title": "Artist Id"
                     },
+                    "artist_name": {
+                        "anyOf": [{ "type": "string" }, { "type": "null" }],
+                        "title": "Artist Name"
+                    },
                     "artworks": {
                         "items": { "$ref": "#/components/schemas/ArtworkRead" },
                         "type": "array",
@@ -2754,7 +2758,7 @@
                     }
                 },
                 "type": "object",
-                "required": ["id", "title", "artist_id"],
+                "required": ["id", "title", "artist_id", "artist_name"],
                 "title": "AlbumRead"
             },
             "AlbumUpdate": {

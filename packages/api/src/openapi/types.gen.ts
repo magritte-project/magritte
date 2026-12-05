@@ -21,6 +21,10 @@ export type AlbumRead = {
      */
     artist_id: number | null
     /**
+     * Artist Name
+     */
+    artist_name: string | null
+    /**
      * Artworks
      *
      * The artworks of this album

@@ -13,7 +13,6 @@ from magritte.model.artist import Artist
 from magritte.model.library import Library
 from magritte.model.user import User
 from magritte.schemas.album import AlbumQuery, AlbumRead, AlbumUpdate
-from magritte.schemas.artwork import ArtworkRead
 from magritte.schemas.auth import OAuth2Scope
 from magritte.schemas.library import LibraryMediaRead
 
@@ -48,12 +47,7 @@ async def read_library_album(
             status_code=status.HTTP_404_NOT_FOUND, detail="Album not found"
         )
 
-    return AlbumRead(
-        **album.model_dump(),
-        artworks=[
-            ArtworkRead(**artwork.model_dump()) for artwork in await album.all_artworks
-        ],
-    )
+    return await AlbumRead.from_sqlmodel(album)
 
 
 @router.patch(
@@ -115,12 +109,7 @@ async def update_library_album(
     album.has_altered_metadata = True
 
     await session.flush()
-    return AlbumRead(
-        **album.model_dump(),
-        artworks=[
-            ArtworkRead(**artwork.model_dump()) for artwork in await album.all_artworks
-        ],
-    )
+    return await AlbumRead.from_sqlmodel(album)
 
 
 @router.delete(
@@ -207,16 +196,7 @@ async def read_library_albums(
         session=session,
     )
     return LibraryMediaRead(
-        items=[
-            AlbumRead(
-                **album.model_dump(),
-                artworks=[
-                    ArtworkRead(**artwork.model_dump())
-                    for artwork in await album.all_artworks
-                ],
-            )
-            for album in albums
-        ],
+        items=[await AlbumRead.from_sqlmodel(album) for album in albums],
         offset=query.offset,
         limit=query.limit,
         total=total,

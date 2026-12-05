@@ -54,6 +54,7 @@ export const AlbumReadSchema = z.object({
     id: z.int(),
     title: z.string(),
     artist_id: z.int().nullable(),
+    artist_name: z.string().nullable(),
     artworks: z.array(ArtworkReadSchema).optional(),
 })
 
