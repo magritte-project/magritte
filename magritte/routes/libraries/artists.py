@@ -27,7 +27,7 @@ router = APIRouter()
 async def read_library_artists_collation(
     library_id: int,
     current_user: Annotated[
-        User, Security(get_current_user, scopes=[OAuth2Scope.LIBRARIES_WRITE])
+        User, Security(get_current_user, scopes=[OAuth2Scope.LIBRARIES_READ])
     ],
     session: Annotated[AsyncSession, Depends(get_db_session)],
 ):
@@ -200,7 +200,7 @@ async def delete_library_artist(
 async def read_library_artists(
     library_id: int,
     current_user: Annotated[
-        User, Security(get_current_user, scopes=[OAuth2Scope.LIBRARIES_WRITE])
+        User, Security(get_current_user, scopes=[OAuth2Scope.LIBRARIES_READ])
     ],
     session: Annotated[AsyncSession, Depends(get_db_session)],
     query: Annotated[ArtistQuery, Query()],

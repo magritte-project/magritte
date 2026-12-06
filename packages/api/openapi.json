@@ -751,7 +751,7 @@
             "get": {
                 "summary": "Read a page of albums in a library",
                 "operationId": "read_library_albums",
-                "security": [{ "OAuth2PasswordBearer": ["library:write"] }],
+                "security": [{ "OAuth2PasswordBearer": ["library:read"] }],
                 "parameters": [
                     {
                         "name": "library_id",
@@ -835,7 +835,7 @@
             "get": {
                 "summary": "Read the offsets of the first artist for each letter",
                 "operationId": "read_library_artists_collation",
-                "security": [{ "OAuth2PasswordBearer": ["library:write"] }],
+                "security": [{ "OAuth2PasswordBearer": ["library:read"] }],
                 "parameters": [
                     {
                         "name": "library_id",
@@ -991,7 +991,7 @@
             "get": {
                 "summary": "Read a page of albums in a library",
                 "operationId": "read_library_artists",
-                "security": [{ "OAuth2PasswordBearer": ["library:write"] }],
+                "security": [{ "OAuth2PasswordBearer": ["library:read"] }],
                 "parameters": [
                     {
                         "name": "library_id",
