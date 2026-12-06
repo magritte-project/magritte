@@ -103,6 +103,9 @@ import type {
     ReadLibraryArtistData,
     ReadLibraryArtistErrors,
     ReadLibraryArtistResponses,
+    ReadLibraryArtistsCollationData,
+    ReadLibraryArtistsCollationErrors,
+    ReadLibraryArtistsCollationResponses,
     ReadLibraryArtistsData,
     ReadLibraryArtistsErrors,
     ReadLibraryArtistsResponses,
@@ -648,6 +651,29 @@ export const readLibraryAlbums = <ThrowOnError extends boolean = false>(
         responseStyle: "data",
         security: [{ scheme: "bearer", type: "http" }],
         url: "/libraries/{library_id}/albums",
+        ...options,
+    })
+
+/**
+ * Read the offsets of the first artist for each letter
+ */
+export const readLibraryArtistsCollation = <ThrowOnError extends boolean = false>(
+    options: Options<ReadLibraryArtistsCollationData, ThrowOnError>,
+): RequestResult<
+    ReadLibraryArtistsCollationResponses,
+    ReadLibraryArtistsCollationErrors,
+    ThrowOnError,
+    "data"
+> =>
+    (options.client ?? client).get<
+        ReadLibraryArtistsCollationResponses,
+        ReadLibraryArtistsCollationErrors,
+        ThrowOnError,
+        "data"
+    >({
+        responseStyle: "data",
+        security: [{ scheme: "bearer", type: "http" }],
+        url: "/libraries/{library_id}/artists/collation",
         ...options,
     })
 

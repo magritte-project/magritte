@@ -10,6 +10,7 @@ import { z } from "zod"
 import { libraryArtists } from "@/api/keys/libraries"
 import { readLibraryArtists } from "@/api/queries/libraries"
 import FindBar from "@/components/chrome/FindBar"
+import LibraryArtistCollationDropdown from "@/components/library/LibraryArtistCollationDropdown"
 import LibraryArtistList from "@/components/library/LibraryArtistList"
 import LibraryArtistListItem from "@/components/library/LibraryArtistListItem"
 import AppForm from "@/components/reusable/AppForm"
@@ -81,10 +82,12 @@ export const Route = createFileRoute("/libraries/$libraryId/artists")({
                             </facetForm.AppField>
                         </AppForm>
                     </FindBar>
+                    {!query && <LibraryArtistCollationDropdown libraryId={Number(libraryId)} />}
                     <LibraryArtistList>
-                        {firstPage.items.map((artist) => (
+                        {firstPage.items.map((artist, index) => (
                             <LibraryArtistListItem
                                 key={`artist[${artist.id}]`}
+                                id={`artist-${index}`}
                                 libraryId={libraryId}
                                 artist={artist}
                                 selected={isSelected(artist.id)}
@@ -134,9 +137,10 @@ function ArtistPageFragment({ isSelected, toggle, offset, limit }: ArtistPageFra
 
     return pageQuery.isSuccess ? (
         <Fragment>
-            {pageQuery.data.items.map((artist) => (
+            {pageQuery.data.items.map((artist, index) => (
                 <LibraryArtistListItem
                     key={`artist[${artist.id}]`}
+                    id={`artist-${offset + index}`}
                     libraryId={libraryId}
                     artist={artist}
                     selected={isSelected(artist.id)}
@@ -146,7 +150,15 @@ function ArtistPageFragment({ isSelected, toggle, offset, limit }: ArtistPageFra
         </Fragment>
     ) : (
         !pageQuery.isError && (
-            <li ref={moreRef} style={{ minHeight: `calc(${limit} * var(--spacing) * 9)` }} />
+            <li ref={moreRef}>
+                {Array.from({ length: limit }).map((_, index) => (
+                    <div
+                        key={`more[${index}]`}
+                        id={`artist-${offset + index}`}
+                        className="px-md py-1 h-9"
+                    />
+                ))}
+            </li>
         )
     )
 }

@@ -33,6 +33,7 @@ import {
     readLibraryAlbums,
     readLibraryArtist,
     readLibraryArtists,
+    readLibraryArtistsCollation,
     readLibraryHomeSubpaths,
     readLibraryIgnoredResources,
     readLibraryPermissions,
@@ -81,6 +82,7 @@ import {
     type ExtensionRead,
     type IngestPlaybackEvent,
     type InstanceStatusRead,
+    type LibraryCollationMarkRead,
     type LibraryCreate,
     type LibraryHomePathRead,
     type LibraryMediaReadAlbumRead,
@@ -477,6 +479,13 @@ export class APIClient {
         return await readLibraryArtist({
             ...this.options,
             path: { library_id, artist_id },
+        })
+    }
+
+    async readLibraryArtistsCollation(library_id: number): Promise<LibraryCollationMarkRead[]> {
+        return await readLibraryArtistsCollation({
+            ...this.options,
+            path: { library_id },
         })
     }
 

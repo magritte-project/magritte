@@ -71,3 +71,8 @@ class LibraryHomePathRead(BaseModel):
 class LibraryIgnoredResourceRead(BaseModel):
     id: int
     url: str
+
+
+class LibraryCollationMarkRead(BaseModel):
+    character: Annotated[str, Field(description="The character of the mark")]
+    offset: Annotated[int, Field(description="The offset of the mark")]

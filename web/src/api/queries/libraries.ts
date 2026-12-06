@@ -114,6 +114,13 @@ export function readLibraryArtists(api: API, criteria: ReadLibraryArtistsCriteri
     })
 }
 
+export function readLibraryArtistsCollation(api: API, libraryId: number) {
+    return queryOptions({
+        queryKey: libraryArtists(libraryId, "collation"),
+        queryFn: () => api.client.readLibraryArtistsCollation(libraryId),
+    })
+}
+
 export function readLibrarySong(api: API, libraryId: number, songId: number) {
     return queryOptions({
         queryKey: librarySong(libraryId, songId),

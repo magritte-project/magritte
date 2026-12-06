@@ -257,6 +257,14 @@ export const InstanceStatusReadSchema = z.object({
 })
 
 /**
+ * LibraryCollationMarkRead
+ */
+export const LibraryCollationMarkReadSchema = z.object({
+    character: z.string(),
+    offset: z.int(),
+})
+
+/**
  * LibraryCreate
  */
 export const LibraryCreateSchema = z.object({

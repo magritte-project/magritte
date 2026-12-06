@@ -1,6 +1,6 @@
 from contextlib import asynccontextmanager, contextmanager
 from dataclasses import dataclass
-from typing import Any, Callable
+from typing import TYPE_CHECKING, Any, Callable
 from unittest.mock import AsyncMock
 
 import pytest
@@ -15,6 +15,9 @@ from magritte.email import EmailClient, get_email_client
 from magritte.model import create_model_tables_if_needed
 from magritte.schemas.auth import Token
 from magritte.testseed import seed_test_data
+
+if TYPE_CHECKING:
+    from magritte.model.user import User
 
 
 @pytest_asyncio.fixture(scope="function")
@@ -159,6 +162,20 @@ class AuthFixture(TestFixture):
         async with self.db_session() as session:
             user_result = await session.execute(
                 select(col(User.id)).where(col(User.username) == self.username)
+            )
+            return user_result.scalar_one()
+
+    @property
+    async def sqlmodel(self) -> "User":
+        """Read the SQL model of the user this fixture is configured for"""
+
+        from sqlmodel import col, select
+
+        from magritte.model.user import User
+
+        async with self.db_session() as session:
+            user_result = await session.execute(
+                select(User).where(col(User.username) == self.username)
             )
             return user_result.scalar_one()
 

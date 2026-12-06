@@ -831,6 +831,45 @@
                 }
             }
         },
+        "/libraries/{library_id}/artists/collation": {
+            "get": {
+                "summary": "Read the offsets of the first artist for each letter",
+                "operationId": "read_library_artists_collation",
+                "security": [{ "OAuth2PasswordBearer": ["library:write"] }],
+                "parameters": [
+                    {
+                        "name": "library_id",
+                        "in": "path",
+                        "required": true,
+                        "schema": { "type": "integer", "title": "Library Id" }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/LibraryCollationMarkRead"
+                                    },
+                                    "title": "Response Read Library Artists Collation"
+                                }
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": { "$ref": "#/components/schemas/HTTPValidationError" }
+                            }
+                        }
+                    }
+                }
+            }
+        },
         "/libraries/{library_id}/artists/{artist_id}": {
             "get": {
                 "summary": "Read an artist",
@@ -3393,6 +3432,23 @@
                     "first_setup_complete"
                 ],
                 "title": "InstanceStatusRead"
+            },
+            "LibraryCollationMarkRead": {
+                "properties": {
+                    "character": {
+                        "type": "string",
+                        "title": "Character",
+                        "description": "The character of the mark"
+                    },
+                    "offset": {
+                        "type": "integer",
+                        "title": "Offset",
+                        "description": "The offset of the mark"
+                    }
+                },
+                "type": "object",
+                "required": ["character", "offset"],
+                "title": "LibraryCollationMarkRead"
             },
             "LibraryCreate": {
                 "properties": {

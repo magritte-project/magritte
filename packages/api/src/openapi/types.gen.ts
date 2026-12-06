@@ -626,6 +626,24 @@ export type InstanceStatusRead = {
 }
 
 /**
+ * LibraryCollationMarkRead
+ */
+export type LibraryCollationMarkRead = {
+    /**
+     * Character
+     *
+     * The character of the mark
+     */
+    character: string
+    /**
+     * Offset
+     *
+     * The offset of the mark
+     */
+    offset: number
+}
+
+/**
  * LibraryCreate
  */
 export type LibraryCreate = {
@@ -2284,6 +2302,40 @@ export type ReadLibraryAlbumsResponses = {
 }
 
 export type ReadLibraryAlbumsResponse = ReadLibraryAlbumsResponses[keyof ReadLibraryAlbumsResponses]
+
+export type ReadLibraryArtistsCollationData = {
+    body?: never
+    path: {
+        /**
+         * Library Id
+         */
+        library_id: number
+    }
+    query?: never
+    url: "/libraries/{library_id}/artists/collation"
+}
+
+export type ReadLibraryArtistsCollationErrors = {
+    /**
+     * Validation Error
+     */
+    422: HttpValidationError
+}
+
+export type ReadLibraryArtistsCollationError =
+    ReadLibraryArtistsCollationErrors[keyof ReadLibraryArtistsCollationErrors]
+
+export type ReadLibraryArtistsCollationResponses = {
+    /**
+     * Response Read Library Artists Collation
+     *
+     * Successful Response
+     */
+    200: Array<LibraryCollationMarkRead>
+}
+
+export type ReadLibraryArtistsCollationResponse =
+    ReadLibraryArtistsCollationResponses[keyof ReadLibraryArtistsCollationResponses]
 
 export type DeleteLibraryArtistData = {
     body?: never
