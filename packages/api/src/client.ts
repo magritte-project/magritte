@@ -1,4 +1,3 @@
-import type { ReadUsersAdminUsersAdminAllGetData } from "../dist"
 import {
     createArtwork,
     createLibrary,
@@ -111,6 +110,7 @@ import {
     type ReadLibrarySongsData,
     type ReadNotificationsData,
     type ReadSourceChangesData,
+    type ReadUsersAdminData,
     type ReadUsersData,
     type ResetPassword,
     type SignUp,
@@ -308,9 +308,7 @@ export class APIClient {
         })
     }
 
-    async readAllUsersAdmin(
-        query?: ReadUsersAdminUsersAdminAllGetData["query"],
-    ): Promise<UserAdminsRead> {
+    async readAllUsersAdmin(query?: ReadUsersAdminData["query"]): Promise<UserAdminsRead> {
         return await readUsersAdmin({ ...this.options, query })
     }
 
